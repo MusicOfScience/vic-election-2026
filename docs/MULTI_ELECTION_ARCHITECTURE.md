@@ -70,7 +70,7 @@ The generated JSON the app reads lives under each election's `outputs/`. Each ro
   - the staged-run outputs;
   - the engine commit.
 - **Build check:** CI fails if any archived file changes. The repo already has this check for provenance, and it would be extended to archives.
-- **Git tags:** `vic-2026-release` (27 Nov forecast) and `vic-2026-review-v1` (review and blind run) pin the code.
+- **Named versions:** `vic-2026-release` (27 Nov forecast) and `vic-2026-review-v1` (review and blind run) are recorded with their commits in the archive manifest (see §7).
 - **No re-runs at build time:** an archived page renders from its frozen files. A re-analysis creates a new review version alongside, and never overwrites.
 
 ## 6. Delivery in pull requests
@@ -92,4 +92,4 @@ The generated JSON the app reads lives under each election's `outputs/`. Each ro
 - `archives/vic-2026.json` freezes 401 tracked files; `npm run archives:check` runs in the build, the quality gates and the Pages deploy.
 - The Pages deploy no longer re-stamps campaign status or refreshes the analyst feed, and its daily schedule is off.
 - **Deferred to PR 2:** physically moving files into `data/<jurisdiction>/<year>/`. More than 20 generators, CI workflows and tests write to today's `app/` and `model/data/` paths, so the move goes with the shared engine and its loaders. The manifest freezes the files where they are.
-- **Tags after merge:** `vic-2026-release` on `0ddd428` (the merge of PR #192), and `vic-2026-review-v1` on the merge of PR #199.
+- **Named versions instead of tags:** git tags can't be pushed from the agent's environment, so `archives/vic-2026.json` records the named versions: `vic-2026-release` on `0ddd428` (merge of PR #192) and `vic-2026-review-v1` on `a129299` (merge of PR #199). A later review adds a new entry and never edits an earlier one.
