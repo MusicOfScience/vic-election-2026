@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 
 const component = readFileSync("app/analyst-evidence-guide.tsx", "utf8");
 const css = readFileSync("app/analyst-evidence.css", "utf8");
-const layout = readFileSync("app/layout.tsx", "utf8");
+const layout = readFileSync("app/vic/2026/layout.tsx", "utf8");
 const externalModels = JSON.parse(readFileSync("metadata/analyst-external-models.json", "utf8"));
 
 test("analyst evidence is exposed through the horizontal navigation", () => {

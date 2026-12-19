@@ -1,0 +1,35 @@
+{
+  "$comment": "One entry per election. The index page, the election switcher and (from PR 2) the engine runner read this file. Adding an election = one entry here + one rules file + one data folder.",
+  "elections": [
+    {
+      "id": "vic-2026",
+      "jurisdiction": "vic",
+      "jurisdiction_name": "Victoria",
+      "name": "Victorian state election 2026",
+      "short_name": "VIC 2026",
+      "polling_day": "2026-11-28",
+      "status": "archived",
+      "houses": ["Legislative Assembly (88 seats, compulsory preferences)", "Legislative Council (40 seats, 8 regions)"],
+      "route": "/vic/2026/",
+      "rules": null,
+      "data_root": null,
+      "archive_manifest": "archives/vic-2026.json",
+      "summary": "Final forecast published 27 November 2026. Frozen for post-election review."
+    },
+    {
+      "id": "nsw-2027",
+      "jurisdiction": "nsw",
+      "jurisdiction_name": "New South Wales",
+      "name": "NSW state election 2027",
+      "short_name": "NSW 2027",
+      "polling_day": "2027-03-13",
+      "status": "planned",
+      "houses": ["Legislative Assembly (93 seats, optional preferences)", "Legislative Council (21 of 42 seats, statewide)"],
+      "route": null,
+      "rules": null,
+      "data_root": null,
+      "archive_manifest": null,
+      "summary": "In preparation. Forecast pages arrive with the NSW build (PRs 3 to 5)."
+    }
+  ]
+}

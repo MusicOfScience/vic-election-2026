@@ -3,9 +3,6 @@ name: Deploy website to GitHub Pages
 on:
   push:
     branches: [main]
-  schedule:
-    # 07:37 AEDT during the 2026 Victorian campaign; follows the source monitor.
-    - cron: "37 20 * * *"
   workflow_dispatch:
 
 permissions:
@@ -56,11 +53,10 @@ jobs:
       - run: python -m pytest model/tests
       - run: npm test
       - run: npm run lint
-      - name: Assess public campaign currency at build time
-        run: node scripts/build-campaign-status.mjs --as-of "$(TZ=Australia/Melbourne date +%F)"
-      - name: Refresh public analyst discovery feed
-        continue-on-error: true
-        run: node scripts/build-analyst-live-feed.mjs --output app/analyst-live.generated.json
+      # VIC 2026 is archived: the published page renders from its frozen files,
+      # so the campaign-time status and analyst-feed rewrites no longer run here.
+      - name: Verify archived elections are unchanged
+        run: npm run archives:check
       - name: Stamp the publicly verifiable build date and source revision
         shell: bash
         run: |
