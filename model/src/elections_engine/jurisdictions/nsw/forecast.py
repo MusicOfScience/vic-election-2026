@@ -47,8 +47,24 @@ def spatial_config(repo_root) -> dict:
             "_sources": {"nsw_2019": nsw, "vic_2010_2022": vic}}
 
 
+PERSONAL_VOTE_CASES = "data/shared/personal_vote/sitting_independents.csv"
+
+
+def personal_vote_retention(repo_root, exclude: tuple = ()) -> float:
+    """Least-squares slope through the origin of a sitting independent's log share change on the
+    statewide Other/Independent log change, over every defence in ``sitting_independents.csv``.
+    1 would mean the full statewide swing; 0 a vote that ignores it."""
+    import pandas as pd
+    c = pd.read_csv(Path(repo_root) / PERSONAL_VOTE_CASES)
+    c = c[~c.cycle.isin(exclude)]
+    x = c.statewide_oth_ind_log_change.to_numpy(float)
+    y = np.log(c.outcome_oth_ind_share.to_numpy(float) / c.prior_oth_ind_share.to_numpy(float))
+    return float((x * y).sum() / (x * x).sum())
+
+
 def config(repo_root) -> dict:
     sp = spatial_config(repo_root)
+    sp["personal_vote"] = {"OTH_IND": round(personal_vote_retention(repo_root), 4)}
     return {"poll": {"mode": "v2", "half_life": 21, "trend": True, "trend_damping": 0.5,
                      "error_sd": POLL_ERROR_SD, "rho_alp_coalition": -0.5},
             "spatial": {k: v for k, v in sp.items() if not k.startswith("_")},
@@ -155,6 +171,7 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20270313) -> dict
         "assumptions": [
             "Nominations are not yet published: the ballot is the 2023 field plus One Nation in every district.",
             "Every 2023 independent or minor-party candidate with at least 3% recontests, except in Kiama, where the 2025 by-election field is used.",
+            "In seats held by an independent, the Ind/Other vote follows 45% of the statewide change (fitted on 7 sitting-independent defences, VIC 2010-2022 and NSW 2019).",
             "One Nation's district pattern is its 2023 Legislative Council vote, damped by 0.92 (VIC persistence).",
             "One Nation preference flows and exhaustion come from its few 2015-2023 NSW counts and are the least certain input.",
         ],

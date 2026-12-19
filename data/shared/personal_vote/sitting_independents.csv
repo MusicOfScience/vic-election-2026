@@ -1,0 +1,8 @@
+cycle,district,prior_year,prior_oth_ind_share,outcome_oth_ind_share,statewide_oth_ind_log_change,source
+VIC2010,Gippsland East,2006,0.428,0.279,0.062,VEC results via the VIC engine cycles (model/src/elections_engine/jurisdictions/vic/cycles.py)
+VIC2018,Shepparton,2014,0.434,0.464,0.287,VEC results via the VIC engine cycles
+VIC2022,Mildura,2018,0.510,0.462,-0.837,VEC results via the VIC engine cycles
+VIC2022,Morwell,2018,0.495,0.259,-0.837,VEC results via the VIC engine cycles
+VIC2022,Shepparton,2018,0.608,0.369,-0.837,VEC results via the VIC engine cycles
+NSW2019,Lake Macquarie,2015,0.476,0.581,0.436,NSWEC results (data/nsw/history)
+NSW2019,Sydney,2015,0.427,0.454,0.436,NSWEC results (data/nsw/history)
