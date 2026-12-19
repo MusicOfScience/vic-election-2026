@@ -181,6 +181,7 @@ class Result:
     pair_counts: list          # per district: {frozenset(fams): [count, sum 2cp for first-sorted fam]}
     state_draws: np.ndarray
     state_centre: np.ndarray
+    exhausted: np.ndarray | None = None  # D: mean share of ballots exhausted by the final pair (optional preferences)
 
 
 def _ballot_tables(cyc: Cycle, cfg: dict):
@@ -189,17 +190,18 @@ def _ballot_tables(cyc: Cycle, cfg: dict):
     gi = {g: i for i, g in enumerate(GROUPS)}
     out = {}
     names = dict(zip(cyc.districts.district_id, cyc.districts.district_name.str.lower()))
+    explicit = "weight" in cyc.ballot.columns   # a loader may give within-family weights directly
     for did, grp in cyc.ballot.groupby("district_id"):
         groups = grp.group.to_numpy()
         famidx = np.array([fam.index(FAMILY_OF[g]) if FAMILY_OF[g] in fam else fam.index("OTH_IND") for g in groups])
         if "ONP" not in fam:
             famidx = np.array([fam.index("OTH_IND") if g == "ONP" else f for g, f in zip(groups, famidx)])
         wts = []
-        for g in groups:
+        for g in (() if explicit else groups):
             mean = cyc.group_priors.get(g, DEFAULT_GROUP_SHARE[g])
             prior = cyc.district_group_priors.get((names.get(did, ""), g))
             wts.append(0.5 * prior + 0.5 * mean if (prior is not None and g != "IND") else mean)
-        wts = np.asarray(wts, float)
+        wts = grp.weight.to_numpy(float).copy() if explicit else np.asarray(wts, float)
         for f in set(famidx):  # normalise within family
             m = famidx == f
             wts[m] = wts[m] / wts[m].sum()
@@ -208,7 +210,8 @@ def _ballot_tables(cyc: Cycle, cfg: dict):
 
 
 def simulate(cyc: Cycle, cfg: dict, *, sims: int = 2000, seed: int = 20260826, oracle_state: np.ndarray | None = None,
-             flow_affinity: np.ndarray | None = None) -> Result:
+             flow_affinity: np.ndarray | None = None, exhaustion: np.ndarray | None = None) -> Result:
+    """``exhaustion`` (per group, optional preferential voting) is passed to the candidate count; None = compulsory."""
     rng = np.random.default_rng(seed)
     fam = list(cyc.families); F = len(fam)
     centre, draws = poll_draws(cyc, cfg, sims, rng)
@@ -235,6 +238,7 @@ def simulate(cyc: Cycle, cfg: dict, *, sims: int = 2000, seed: int = 20260826, o
         prior = prior / prior.sum(axis=1, keepdims=True)
     win = np.zeros((D, F)); psum = np.zeros((D, F)); chamber = np.zeros((sims, F), int)
     pairs = [dict() for _ in range(D)]
+    exhausted = np.zeros(D)
     mask = None
     if ballots is not None:
         mask = np.zeros((D, F), bool)
@@ -262,11 +266,13 @@ def simulate(cyc: Cycle, cfg: dict, *, sims: int = 2000, seed: int = 20260826, o
                 g, fi, wt = ballots[did]
                 shares = pr[k, fi] * wt
                 L = Ls + rng.normal(0, dn, Ls.shape) if dn > 0 else Ls
-                a, b, tcp = _candidate_irv(shares, g, L)
+                a, b, tcp, live = candidate_count(shares, g, L, exhaustion)
+                exhausted[k] += 1.0 - live
                 fa, fb = fi[a], fi[b]
                 win[k, fa] += 1; chamber[s, fa] += 1
                 key = frozenset({fa, fb}); first = min(fa, fb)
                 if fa == fb:
                     tcp = 1.0
                 rec = pairs[k].setdefault(key, [0, 0.0]); rec[0] += 1; rec[1] += tcp if fa == first else 1 - tcp
-    return Result(tuple(fam), list(d.district_id), win / sims, psum / sims, chamber, pairs, draws, centre)
+    return Result(tuple(fam), list(d.district_id), win / sims, psum / sims, chamber, pairs, draws, centre,
+                  exhausted / sims if ballots is not None else None)

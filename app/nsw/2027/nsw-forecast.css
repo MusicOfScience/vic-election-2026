@@ -1,0 +1,39 @@
+/* NSW 2027 forecast page: dense tables, no client JS. */
+.nsw { width: min(1240px, calc(100% - 40px)); margin: auto; padding: 28px 0 72px; font-size: 13px; }
+.nsw h1 { margin: 0 0 4px; font: 600 28px Georgia, serif; }
+.nsw h2 { margin: 26px 0 8px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-ink); }
+.nsw h3 { margin: 16px 0 6px; font-size: 12px; }
+.nsw-meta, .nsw-note { margin: 4px 0; color: var(--muted-ink); font-size: 12px; max-width: 110ch; }
+.nsw-kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; margin-top: 16px; background: var(--line); border: 1px solid var(--line); }
+.nsw-kpis div { padding: 10px 12px; background: var(--white); }
+.nsw-kpis b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; }
+.nsw-kpis span { color: var(--muted-ink); font-size: 11px; }
+.nsw-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: start; }
+.nsw-table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.nsw-table th, .nsw-table td { padding: 4px 8px; text-align: left; border-bottom: 1px solid var(--paper-deep); white-space: nowrap; }
+.nsw-table thead th { color: var(--muted-ink); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.nsw-table tbody th { font-weight: 600; text-transform: none; }
+.nsw-num { text-align: right !important; }
+.nsw-lead { font-weight: 800; }
+.nsw-scroll { overflow-x: auto; }
+.nsw-districts { font-size: 12px; }
+.nsw-dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; }
+.nsw-chip { padding: 0 5px; color: #fff; font-size: 11px; font-weight: 700; }
+.nsw-bars { min-width: 260px; }
+.nsw-bar { display: inline-block; height: 9px; vertical-align: middle; }
+.nsw-bar-text { margin-left: 6px; color: var(--muted-ink); font-size: 11px; }
+.nsw-fig { margin: 0 0 6px; }
+.nsw-fig figcaption { font-size: 11px; color: var(--muted-ink); }
+.nsw-hist { width: 100%; max-width: 420px; height: auto; }
+.nsw-maj { stroke: #111; stroke-width: .8; stroke-dasharray: 2 2; }
+.nsw-hist-label, .nsw-hist-axis { font-size: 7px; fill: #555; }
+.nsw-fill-muted { fill: #b9c3cc; }
+.nsw-ALP { background: #d62d2d; } .nsw-fill-ALP { fill: #d62d2d; }
+.nsw-LIB_NAT { background: #1c4f9c; } .nsw-fill-LIB_NAT { fill: #1c4f9c; }
+.nsw-ONP { background: #e8731a; } .nsw-fill-ONP { fill: #e8731a; }
+.nsw-GRN { background: #2b8a3e; } .nsw-fill-GRN { fill: #2b8a3e; }
+.nsw-OTH_IND { background: #7a7f87; } .nsw-fill-OTH_IND { fill: #7a7f87; }
+.nsw-method ul { margin: 0; padding-left: 18px; max-width: 120ch; }
+.nsw-method li { margin: 3px 0; }
+.nsw-compact { width: auto; }
+@media (max-width: 860px) { .nsw-grid { grid-template-columns: 1fr; } .nsw-kpis { grid-template-columns: repeat(2, 1fr); } }

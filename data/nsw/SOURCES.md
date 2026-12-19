@@ -96,6 +96,19 @@ URLs and SHA-256 of every download are in `census/2021/manifest.json`.
 
 **Known limit:** ABS perturbs every SA1 cell, and summing small cells loses a little. Small groups therefore come out 1–6% below the state total: for example Filipino/Tagalog speakers −5.0%, Judaism −5.7%, Italian speakers −4.6%, social housing −4.3%, born in Lebanon −3.4%. The shortfall is larger where a group is sparse, so the districts where a group is concentrated are least affected. The profiles are not rescaled; `manifest.json` gives the gap for every count.
 
+## Legislative Council and by-elections (PR 5)
+
+All from the NSWEC Virtual Tally Room (`pastvtr.elections.nsw.gov.au`), CC BY 4.0, "© State of New South Wales through the NSW Electoral Commission". Read 19 December 2026.
+
+| File | Source |
+|---|---|
+| `history/<year>/lc_group_votes.csv`, `lc_summary.csv`, `lc_elected.csv` | `/SG2301/LC/state/` (2023), `/SG1901/LC/state/` (2019), `/SGE2015/lc/state/` (2015): first preferences by group and candidate, general statistics, quota, candidates elected. Below-the-line votes are the sum of the candidates' first preferences (not printed separately); they reconcile exactly with the printed group totals. |
+| `history/<year>/lc_count_progress.csv` | Every count page of the Council distribution of preferences (2015: 391 counts; 2019: 343; 2023: 287), summed to group level, with cumulative exhausted ballots. Every count sums to formal. |
+| `history/<year>/lc_votes_by_district.csv` (2019, 2023) | "First Preferences Group and Candidate by Vote Type by District" for each Assembly district. Districts sum exactly to the statewide totals. |
+| `history/by_elections_since_2023.csv` | The six Assembly by-elections of 2024–25 (Northern Tablelands, Epping, Hornsby, Pittwater, Port Macquarie, Kiama). First preferences are counted from NSWEC's ballot-level preference files; the recount to the final pair matches NSWEC's published two-candidate figures exactly in all six. |
+
+Checks: group totals equal formal votes; quota equals formal/22 + 1 and the printed quota; 21 elected each year. The 2023 21st seat went to the Shooters, Fishers and Farmers (Borsak), with Animal Justice the last group excluded.
+
 ## Not yet collected
 
-- **NSWEC 2027 nominations and the Legislative Council counts:** nominations are not yet published. Council counts come with the PR 4 Council work.
+- **NSWEC 2027 nominations:** not yet published.
