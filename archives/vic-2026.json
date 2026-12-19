@@ -2,8 +2,21 @@
   "election": "vic-2026",
   "description": "Victorian state election 2026: the forecast as published, the inputs and model code it was built from, the official results captured after polling day, and the post-election review and blind run.",
   "release_commit": "0ddd428010c17fc1d89874f719c6b7392dee453a",
-  "release_note": "The final election-eve forecast was published by PR #192 (merged as 0ddd428). Tag vic-2026-release should point there.",
-  "review_note": "The post-election review and staged blind run are in PR #199. Tag vic-2026-review-v1 should point at its merge commit.",
+  "versions": [
+    {
+      "name": "vic-2026-release",
+      "commit": "0ddd428010c17fc1d89874f719c6b7392dee453a",
+      "date": "2026-11-27",
+      "description": "Final election-eve forecast as published (merge of PR #192)."
+    },
+    {
+      "name": "vic-2026-review-v1",
+      "commit": "a1292995d9af8abcb47151e8ff95c84acb86d4e9",
+      "date": "2026-12-19",
+      "description": "Post-election review, model audit and staged blind run, version 1 (merge of PR #199)."
+    }
+  ],
+  "versions_note": "These named versions stand in for git tags, which cannot be pushed from the agent's environment. A later review adds a new entry (vic-2026-review-v2, ...) and never edits an earlier one.",
   "include": [
     "app/election-eve-release/",
     "re:^app/[^/]+\\.generated\\.(ts|json)$",

@@ -64,6 +64,13 @@ for (const election of archived) {
     continue;
   }
 
+  const versions = manifest.versions ?? [];
+  const versionProblems = versions.filter((v) => !v.name || !/^[0-9a-f]{40}$/.test(v.commit ?? ""));
+  if (versionProblems.length) {
+    failures += versionProblems.length;
+    console.error(`${election.id}: every named version needs a name and a full 40-character commit SHA`);
+  }
+
   const listed = Object.keys(manifest.files ?? {});
   const problems = [];
   for (const path of listed) {
@@ -78,7 +85,7 @@ for (const election of archived) {
     console.error(`${election.id}: archive is frozen, but ${problems.length} file(s) differ from ${election.archive_manifest}:`);
     for (const line of problems) console.error(`  ${line}`);
   } else {
-    console.log(`${election.id}: ${listed.length} archived files unchanged`);
+    console.log(`${election.id}: ${listed.length} archived files unchanged; versions: ${versions.map((v) => `${v.name}@${v.commit.slice(0, 7)}`).join(", ") || "none"}`);
   }
 }
 
