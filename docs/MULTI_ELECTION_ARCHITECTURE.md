@@ -1,0 +1,86 @@
+# Multi-election app: architecture outline
+
+19 December 2026. Draft for owner review before any restructure.
+
+**Goal:** one app with an election menu, a shared engine behind it, and Victoria 2026 kept frozen and reproducible for later reviews. NSW 2027 comes next, and federal or overseas elections can be added later without reworking the structure.
+
+## 1. Routes and menu
+
+| Route | Content | Status |
+|---|---|---|
+| `/` | Election index: cards for each election with date, status and headline | New |
+| `/vic/2026/` | Today's Victorian dashboard, moved unchanged, plus a Review tab (forecast v outcome, audit, blind run) | Archived |
+| `/nsw/2027/` | NSW forecast dashboard | Live, from February 2027 |
+| `/fed/2028/`, ... | Added by registry entry | Later |
+
+- **Top bar on every page:** an election switcher grouped by jurisdiction, with a status badge (Live, Archived, In review).
+- **Within an election:** the existing section tabs (Forecast, Seats, Upper house, Polls, Count status, Review).
+- **Static export:** each election route is its own static page tree, so the GitHub Pages export keeps working. The base path stays `/vic-election-2026` unless the repo is renamed (§6).
+
+## 2. Election registry
+
+`elections/registry.json` holds one entry per election:
+
+| Field | Example |
+|---|---|
+| `id` | `vic-2026` |
+| `jurisdiction` | `vic` |
+| `name` | — |
+| `polling_day` | — |
+| `status` | `archived`, `live` or `review` |
+| `houses` | — |
+| `rules` | `model/jurisdictions/vic.yml` |
+| `data_root` | `data/vic/2026/` |
+| `archive_manifest` | for archived elections |
+| `route` | — |
+
+The menu, the build and the engine runner all read this one file. Adding an election means one registry entry, one rules file and one data folder.
+
+## 3. Engine and jurisdiction rules
+
+- **Shared engine** (today's `model/src/vicforecast/engine/`, renamed `elections_engine`):
+  - poll layer;
+  - spatial swing and noise;
+  - origin-tracked preference count with an optional exhaustion term;
+  - STV for regional or statewide upper houses;
+  - scoring and staged-run tooling.
+- **Jurisdiction rules files** (`model/jurisdictions/*.yml`): seats and majority; compulsory or optional preferences; upper-house design (regions or statewide, seats up, quota, above-the-line minimum); party-to-group mapping; and which flow sources to use.
+- **Jurisdiction loaders** (`jurisdictions/vic.py`, `nsw.py`): read that jurisdiction's electoral-commission files into the common cycle contract. The engine never sees commission-specific formats.
+- **The 2026 production model stays as it is** (`forecast_2026.py`) so the archived release stays reproducible. New forecasts use the shared engine only.
+
+## 4. Data layout
+
+```
+data/
+  vic/2026/  inputs/ outputs/ results/ review/   (archived; frozen)
+  vic/history/  2010 2014 2018 2022              (backtest inputs)
+  nsw/2027/  inputs/ outputs/
+  nsw/history/  2015 2019 2023
+  shared/aec_flows/ ...
+```
+
+The generated JSON the app reads lives under each election's `outputs/`. Each route imports only its own election's files.
+
+## 5. How archived elections stay frozen
+
+- **Archive manifest:** `archives/vic-2026.json` lists the SHA-256 of:
+  - the 27 November release outputs, with the existing preservation receipt;
+  - the official results captured on 18–19 December;
+  - the review document;
+  - the staged-run outputs;
+  - the engine commit.
+- **Build check:** CI fails if any archived file changes. The repo already has this check for provenance, and it would be extended to archives.
+- **Git tags:** `vic-2026-release` (27 Nov forecast) and `vic-2026-review-v1` (review and blind run) pin the code.
+- **No re-runs at build time:** an archived page renders from its frozen files. A re-analysis creates a new review version alongside, and never overwrites.
+
+## 6. Delivery in pull requests
+
+| PR | Content |
+|---|---|
+| 1 | Restructure with no behaviour change: registry, index page, election switcher, Victorian dashboard moved to `/vic/2026/` with a redirect from the old path, data folders moved, archive manifest and check, tags. |
+| 2 | Shared engine package and jurisdiction rules files. Victoria results reproduce exactly. |
+| 3 | NSW data loaders and history (2015–2023). |
+| 4 | NSW engine features: optional-preference exhaustion, statewide Council, separate LIB/NAT/SFF groups, flows by final-pair type, backtests. |
+| 5 | NSW dashboard route, live poll registry and weekly runs. Frozen final run by 12 March 2027. |
+
+**Later decision:** whether to rename the repo (for example `aus-elections`) once a second state is live. Renaming changes the public URL, so the old path would need a redirect.
