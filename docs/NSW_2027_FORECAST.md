@@ -69,4 +69,4 @@ All settings are fixed in `model/src/elections_engine/jurisdictions/nsw/forecast
 - A weekly run as polls arrive, and the frozen final run before 13 March 2027.
 - The personal vote for sitting independents, tested on 2019.
 - 2015 and 2019 polls for a full backtest.
-- ABS district profiles. A separate session is loading these.
+- Use the ABS district profiles (now in the repo from #207) as district covariates.
