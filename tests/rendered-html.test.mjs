@@ -36,6 +36,19 @@ test("renders the election index with the frozen Victorian forecast linked", asy
   assert.match(html, /13 Mar 2027/);
 });
 
+test("renders the NSW 2027 forecast with both houses and every district", async () => {
+  const response = await render("/nsw/2027");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /<title>NSW Election Forecast 2027<\/title>/);
+  assert.match(html, /Legislative Assembly · 93 seats/);
+  assert.match(html, /Legislative Council · 21 of 42 seats/);
+  assert.match(html, /Labor majority \(47\+\)/);
+  assert.match(html, /Wagga Wagga/);
+  assert.match(html, /Kiama/);
+  assert.match(html, /aria-label="Elections"/);
+});
+
 test("renders the joint experimental forecast dashboard", async () => {
   const response = await render("/vic/2026");
   assert.equal(response.status, 200);
