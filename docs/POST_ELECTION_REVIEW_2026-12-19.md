@@ -7,7 +7,9 @@
 - **Forecast scored:** the 27 November experimental release (`metadata/election-eve-release-2026-11-27.json`, release commit `0ddd428`), rebuilt from its preserved inputs with `model/scripts/postelection_2026/stage_eve_inputs.sh`. The rebuild reproduces the published seat and hung-parliament probabilities exactly. Only floating-point digits in the poll mean differ.
 - **Outcome:** public VEC result pages, read 19 December 2026. The 88 elected members come from the VEC district results index, updated 18 December 16:49 with 88/88 declared. Statewide formal votes reconcile to the VEC's district recheck total within 159 of 4,060,110.
   - **Primaries:** 58 districts come from their district pages and 30 from the voting-centre totals page. For those 30, the district page was served from an election-night cache.
-  - **Final pair (2CP):** final preference-distribution pairs are available for the 58 district-page seats only. Winners are known for all 88.
+  - **Final pair (2CP):** official preference-distribution pairs are available for 76 seats. A second pass on 19 December recovered 18 more, each matching the voting-centre formal total exactly. The other 12 pages are still served from the election-night cache: Berwick, Clarinda, Cranbourne, Croydon, Frankston, Gippsland East, Hastings, Hawthorn, Lara, Oakleigh, Ripon and Tarneit.
+  - **Winners:** known for all 88. Every one of the 76 final pairs agrees with the declared member.
+  - **Labor's 3 seats:** three independent sources agree. The VEC seat table gives Liberal 63, Nationals 11, Greens 9, Labor 3 and One Nation 2. The ABC calls give Coalition 74, Greens 9, Labor 3 and One Nation 2. The 76 official final pairs agree with both.
 - **Data:** `model/data/validation/postelection-2026/vec_2026_assembly_results.csv` holds the results split into nine party groups: ALP, LIB, NAT, ONP, GRN, VS, FF, IND, OTH.
 - **Not used:** the private VEC media feed, because of the terms restriction.
 
@@ -91,14 +93,16 @@ With perfect district primaries, the five-group IRV count still misses 11 seats:
 - **Labor given seats the Coalition won (3):** Ivanhoe, Narre Warren South and Oakleigh.
 - **Coalition seats given to One Nation or an independent (2):** Melton went to ONP and Benambra to OTH.
 
-Final-pair flows were fitted on the 58 seats with official distributions: bounded least squares, in-sample, with a 2CP RMSE of about 0.9pp.
+Fed the actual five-group primaries, the model's count picks the correct final pair in only 54 of 76 seats. Where the pair is right, 2CP MAE is still 5.1pp.
+
+Final-pair flows were fitted on the 76 seats with official distributions: bounded least squares, in-sample, with a 2CP RMSE of about 0.8pp.
 
 | Flow | 2026 observed | Model prior, conditional on the final pair |
 |---|---:|---:|
-| ALP → GRN, Greens v Liberal | 0.78 | 0.47 |
-| ONP → LIB, Labor v Liberal | 0.89 | 0.69 |
-| GRN → LIB, Liberal v One Nation | 0.91 | 0.69 |
-| ALP → LIB, Liberal v One Nation | 0.82 | 0.74 |
+| ALP → GRN, Greens v Liberal | 0.77 | 0.47 |
+| ONP → LIB, Labor v Liberal | 0.91 | 0.69 |
+| GRN → LIB, Liberal v One Nation | ≈1.0 | 0.69 |
+| ALP → LIB, Liberal v One Nation | 0.67 | 0.74 |
 | VS → GRN, Greens v Liberal | ≈1.0 | VS is pooled in OTH, which sends 0.13 to GRN |
 
 Two structural defects explain the Greens and Labor misses:
@@ -117,24 +121,97 @@ Seats out of 40:
 
 The same pooling defect applies. A single OTH group wins seats that fragmented micro-parties cannot win under the 2026 voter-directed rules without group voting tickets, and the Greens lose the quotas they reach on transfers.
 
-## 4. Proposed adjustments for the Phase 3 blind run
 
-Every fit uses data dated on or before 27 November 2026. Hyperparameters are chosen by walk-forward replay on the existing 2010, 2014 and 2022 certifying cycles. 2018 stays diagnostic. The 2026 result is held out entirely and scored once.
+**Council with the actual vote:** fed the actual statewide Council vote (ALP 16.9, Coalition 34.2, ONP 21.1, GRN 15.0, Other 12.8) in every region, the model's STV count with 10% exhaustion returns Greens 0.9 and Other 7.1 of 40 seats. The actual result was 9 and 0. With 35% exhaustion it still gives Greens only 3.2. The Council miss is structural, not a polling problem.
 
-| # | Change | Pre-election evidence used | Expected effect |
-|---|---|---|---|
-| P1 | Calibrate `systematic_floor` to historical final-poll-average errors, with a correlated major-party bias term (ALP and Coalition errors negatively correlated) | VEC 2010–2022 outcomes against the repository's historical poll reconstructions | Calibration: the 2026 result moves inside the 90% range. Little change to the centre. |
-| P2 | Recency: drift or local-linear trend term, or half-life chosen by replay; final-week polls weighted by quality instead of held out | Poll registry only | ALP about −0.7 to −1.3pp. Removes the aggregation share of the error, not the industry bias. |
-| P3 | Candidate-resolved IRV (R1), with Victorian Socialists as their own group | VEC 2022 nomination and primaries structure; R1 protocol | Fixes the counting path behind the Greens misses |
-| P4 | Preference flows conditional on the final pair, anchored to VEC 2022 distributions and AEC 2025 House distributions | VEC 2022 transfers in the repo; AEC 2025 flows, to be fetched | ALP→GRN and ONP→LIB move toward observed levels |
-| P5 | District noise by party, with ONP and OTH wider; ONP regional adjustment from Senate 2025 regional results and August Upper House regional polls | AEC 2025 Senate; existing regional poll | Better ONP geography and honest local uncertainty |
-| P6 | Council: candidate-group STV with voter-directed exhaustion; no pooled OTH group | Rules and 2026 group registrations | Greens and OTH seat error in the Council |
+## 4. Model build audit
 
-**Guards against overfitting:**
+Codes in the second column mark how each 2026 impact was established:
 
-- No parameter is fitted to 2026 flows or residuals. The in-sample 2026 flow fit above is an upper bound only.
-- Each change is scored alone and then combined.
-- Results are reported both as "statewide vote fixed at the poll aggregate" and as "statewide vote fixed at actual", so polling-error luck is separated from structural improvement.
-- Only P1 and P2 can change the published statewide centre, and neither can reach the industry-wide polling bias without a post-hoc adjustment. We are not proposing one.
+- **M:** measured on 2026 in this review.
+- **H:** measured from the repository's own history.
+- **S:** shown by the repository's pre-election research, which was not promoted.
+- **Q:** qualitative.
+
+### 4.1 Poll aggregation (`polling/latent.py`)
+
+| # | Shortcoming | Evidence | 2026 impact | Fix |
+|---|---|---|---|---|
+| B1 | Static exponential-decay average, with no trend or time dynamics. A 45-day half-life lags a moving race. | ALP aggregate fell from 25.4 in March to 22.4 in late November and kept falling. A 21-day half-life gives 21.7. | M: ALP +0.8pp | Local-linear-trend state-space model, or a half-life chosen by replay; add drift variance from the last poll to election day |
+| B2 | House effects are shrunk toward the weighted centre, so they sum to about zero. The shrink constant of 2400 is hard-coded. | By construction an error shared by all pollsters is invisible. All five final polls overstated ALP. | M: ALP +2.8pp (industry bias) | Explicit industry-bias term with a prior from historical misses; house effects anchored to past election outcomes, not to each other |
+| B3 | The uncertainty build is ad hoc: residual covariance divided by `weights.sum()/1000`, plus `systematic_floor` 0.035 in ALR space. There is no horizon term. | Posterior ALP sd 0.93pp, Coalition 1.09pp. The repo's own final-aggregate misses for 2010–2022 have RMS 2.3pp for ALP and 2.7pp for Coalition. | M: P(result) = 0 for ALP; Labor ≤10 seats given 0.5% | Calibrate total error to the historical miss distribution; score 80/90% coverage |
+| B4 | ALR coordinates reference OTH_IND, and the floor is added independently per coordinate. There is no structured ALP↔Coalition trade-off. | The 2026 miss was a near-pure ALP→Coalition swap (+4.4/−4.1). | Q | Covariance over party pairs estimated from historical misses |
+| B5 | Admission governance holds credible polls out of the centre. | Newspoll (ALP 20) and Resolve (ALP 20) were sensitivity-only. Admitting them moves ALP from 22.4 to 21.8. | M: ALP +0.7pp | Admit by default with quality weights; use holds only for provenance failure, not for missing method detail |
+
+### 4.2 Baseline and spatial model (`forecast_2026.build_assembly_seed`, local patterns)
+
+| # | Shortcoming | Evidence | 2026 impact | Fix |
+|---|---|---|---|---|
+| C1 | The 2022 baseline is inconsistent between districts. Official VEC 2022 district primaries get weight 0.78 in only the 39 districts with indicative distributions. The other 49 use the AEC federal surface shrunk 0.62, although official VEC 2022 primaries for all 88 are in the repo. | Baseline vs official 2022 MAE is 1.1pp in the 39 districts and 3.2pp in the 49. Using official 2022 everywhere is worse on 2026 (MAE 3.95 vs 3.52), because 2022 candidate effects don't persist. | M: none, the blend helped | Keep the blend but apply one weight to all 88, chosen by replay |
+| C2 | Swing form | Logit swing beats proportional and uniform: MAE 3.52 vs 4.87 and 6.05 with the right statewide vote. | Positive | Keep |
+| C3 | Region shock too small | Implied 2026 region effects are 0.09–0.27 logit by party; model sd is 0.052. | M: overconfidence | Party-specific region sd, calibrated by replay |
+| C4 | District shock too small and the same for every party | Implied within-region sd: ALP 0.19, LIB 0.17, ONP 0.19, GRN 0.21, OTH 0.40 logit; model sd is 0.145. | M: overconfidence | Party-specific sd; OTH and ONP widest |
+| C5 | One Nation geography from the 2022 federal surface | 43% of ONP residual variance is regional: Eastern and Western Victoria +4 to +6pp, Northern and Western Metro −2.5 to −5. | M, and S: the 11 November 2025-geography shadow moved Coalition +3.1 and ONP −2.2 seats, in the right direction | 2025 House and Senate ONP geography; region adjustment from the regional poll |
+| C6 | No candidate terms: incumbency, retirement or high-profile independents | With the right statewide vote, ALP runs +0.6 in Labor-held seats and −1.9 in Coalition-held seats. Greens run −7.8 in their 4 held seats, where Victorian Socialists took share. Benambra's independent polled 31.7%. | M: about 2.5pp ALP incumbency gap; IND seats unmodelled | Incumbency and retirement covariates fitted on 2010–2022; independent candidates from nominations, with their own vote prior |
+| C7 | Hard-coded constants without a documented fit: `ASSEMBLY_2022_TARGET`, `PREFERENCE_PRIOR`, local logit limits, Greens multiplier 1.28, ONP clip ±1.1/−1.2 | Code inspection | Q | Move to config with provenance; fit by replay |
+
+### 4.3 Count and preferences (`_count_irv`, `PREFERENCE_PRIOR`)
+
+| # | Shortcoming | Evidence | 2026 impact | Fix |
+|---|---|---|---|---|
+| D1 | OTH_IND is counted as one synthetic candidate. This was already found by R1 on 29 October and not promoted. | With actual primaries, the final pair is right in only 54 of 76 seats, 2CP MAE is 5.1pp, and there are 11 wrong winners | M: 6.5 Coalition and 6 Greens seats | Candidate-resolved count; Victorian Socialists and Family First as their own groups |
+| D2 | Flow prior is hand-set, with one draw per simulation shared by every seat and concentration 72 | ALP→GRN conditional 0.47 vs 0.77 observed; ONP→LIB 0.69 vs 0.91 | M: included in D1 | Flows by final pair, anchored to VEC 2022 and AEC 2025 House distributions; seat-level dispersion |
+| D3 | No three-cornered Coalition contests (LIB and NAT collapsed into one group) | Ripon in 2026; more common in NSW | Q: VIC; material for NSW | Split LIB and NAT where both nominate |
+| D4 | No ballot mask in the 2026 engine. The historical engine has one. | Every group contested all 88 seats in 2026, but the gap is real | None in 2026 | Use nominations as the ballot universe |
+
+### 4.4 Council
+
+| # | Shortcoming | Evidence | 2026 impact | Fix |
+|---|---|---|---|---|
+| E1 | A pooled OTH group plus 10% exhaustion under the 2026 voter-directed rules | Fed the actual Council vote: Greens 0.9 and OTH 7.1 seats, against 9 and 0 actual | M: the whole Greens and OTH Council miss | Group-level STV over registered groups; exhaustion from voter-directed evidence |
+| E2 | Anchored to 2022's group-voting-ticket-era result (OTH 25%) | `COUNCIL_2022_TARGET` | Q | Re-anchor on the 2026 rules; use regional polls |
+
+### 4.5 Validation, testing and process
+
+| # | Shortcoming | Evidence | Impact | Fix |
+|---|---|---|---|---|
+| F1 | The backtest engine is not the production engine. `historical_forecast.py` re-implements the count, uses a different poll model (fixed log noise of 0.045, no house effects), has no One Nation group, and hard-codes `2018-11-23` inside its 2018 functions. | Code inspection | The 2026 poll layer, ONP handling and preference prior were never backtested. The certified 0.84 winner accuracy says nothing about them. | One engine, parameterised by election cycle |
+| F2 | The backtest elections are unlike 2026: two-party-dominant contests with about 2pp poll misses | 2010–2022 cycles | Certification gave false comfort | Add the 2025 federal House results in Victoria (five groups, ONP, independents) as a count-model validation set |
+| F3 | Tests are structural only: sums, shapes and reproducibility. There are no coverage or calibration tests. | `model/tests`: 127 pass; 7 fail or error from a missing `azure` dependency and git state | Q | Add coverage tests on replay folds, and make the test environment complete |
+| F4 | Governance outweighs the model. The core model is about 1,900 lines; around it sit 61 docs (about 6,900 lines), 164 metadata files and 146 scripts. Three pre-election improvements, all in the right direction, stayed research-only: R1, the ONP 2025 geography and the preference-uncertainty stress. Two final polls were held out, and the registered final seal was missed. | Repo inventory; documents dated 29 October, 11 November and 27 November | M/S: the unpromoted work bore on about a third of the Coalition seat miss (count 6.5 + ONP geography 3.1 of 29) | Champion/challenger rule: promote automatically when the replay score improves by a pre-set margin; publish the challenger alongside |
+| F5 | Reproducibility is good | The 27 November release rebuilds exactly from preserved inputs | Positive | Keep |
+
+## 5. Revised fix plan for the blind run (awaiting go-ahead)
+
+**Order:**
+
+1. Data: the 12 remaining final pairs, via VEC downloads or a later fetch.
+2. Single engine (F1).
+3. Fixes added one at a time, in this order: count (D1, D2, D3, D4); spatial (C3, C4, C5, C6); polling (B1, B2, B3, B4, B5); Council (E1, E2).
+4. Report each fix's marginal gain and the combined gain.
+
+**Validation design:**
+
+- **Fitting:** walk-forward folds for 2010, 2014, 2018 and 2022. 2018 runs on the v2 engine and is flagged, because its v1 replay had a defect.
+- **Extra count-model fold:** 2025 federal House results in Victoria, all data dated before 27 November 2026.
+- **Hold-out:** 2026 is scored once, at the end.
+
+**Scoring:**
+
+- statewide primary error and 80/90% coverage;
+- district primary MAE;
+- final-pair accuracy and 2CP MAE, over 76 seats until the other 12 are recovered;
+- winner accuracy, Brier and log loss;
+- seat-total coverage.
+
+**Each score is reported in two settings:**
+
+1. Statewide vote set to the pre-election poll aggregate. This shows what the fixed model would have published.
+2. Statewide vote set to actual. This shows conversion quality without polling luck.
+
+**Guards:**
+
+- Nothing is fitted to 2026 flows or residuals. The in-sample 2026 flow fit in §3.3 is an upper bound only.
+- No post-hoc correction for the industry polling bias. B2 and B3 widen uncertainty from historical evidence; they don't shift the centre toward 2026.
 
 **Reproduce:** set `VIC_EVE_STAGE`, run `model/scripts/postelection_2026/stage_eve_inputs.sh`, then `diagnose.py`, `polls.py`, `flows.py` and `regions.py` in the same folder.
