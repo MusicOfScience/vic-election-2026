@@ -21,14 +21,21 @@ def test_vic_rules_match_the_2026_model():
     require_supported(rules)
 
 
-def test_nsw_rules_are_recorded_but_not_yet_runnable():
+def test_nsw_rules_run_with_fitted_exhaustion():
     rules = load_rules("nsw")
     assert rules.assembly["seats"] == 93 and rules.assembly["majority"] == 47
     assert rules.assembly["preferences"] == "optional"
     assert rules.council["seats_per_region"] == 21
     assert rules.council_quota(2200.0, 21) == pytest.approx(100.0)
-    with pytest.raises(NotImplementedError, match="PR 4"):
-        require_supported(rules)
+    require_supported(rules)
+
+
+def test_optional_preferences_without_fitted_exhaustion_are_refused():
+    from elections_engine.rules import Rules
+    raw = dict(load_rules("nsw").raw)
+    raw["assembly"] = dict(raw["assembly"], exhaustion_per_transfer=None)
+    with pytest.raises(NotImplementedError, match="fitted exhaustion"):
+        require_supported(Rules("nsw", "New South Wales", raw))
 
 
 def test_old_engine_imports_resolve_to_the_shared_package():

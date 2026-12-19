@@ -1,0 +1,309 @@
+{
+ "description": "Count rules fed actual district first preferences; flows and exhaustion fitted on earlier NSWEC counts only (2015 is leave-one-out, not blind).",
+ "folds": [
+  {
+   "year": 2015,
+   "blind": false,
+   "train_years": [
+    2019,
+    2023
+   ],
+   "variants": {
+    "V0_federal_flows_compulsory": {
+     "year": 2015,
+     "districts": 93,
+     "winner_accuracy": 0.9462,
+     "final_pair_accuracy": 0.9462,
+     "tcp_mae": 1.88,
+     "tcp_bias": -1.65,
+     "exhausted_mae_pct_formal": 10.07,
+     "exhausted_bias_pct_formal": -10.07
+    },
+    "V1_federal_flows_with_exhaustion": {
+     "year": 2015,
+     "districts": 93,
+     "winner_accuracy": 0.9677,
+     "final_pair_accuracy": 0.9785,
+     "tcp_mae": 0.91,
+     "tcp_bias": -0.33,
+     "exhausted_mae_pct_formal": 1.15,
+     "exhausted_bias_pct_formal": -0.87
+    },
+    "V2_state_flows_with_exhaustion": {
+     "year": 2015,
+     "districts": 93,
+     "winner_accuracy": 0.9785,
+     "final_pair_accuracy": 0.9785,
+     "tcp_mae": 0.83,
+     "tcp_bias": -0.32,
+     "exhausted_mae_pct_formal": 1.15,
+     "exhausted_bias_pct_formal": -0.86
+    }
+   },
+   "exhaustion_rates": {
+    "ALP": 0.4457,
+    "LIB": 0.6083,
+    "NAT": 0.6934,
+    "ONP": 0.598,
+    "GRN": 0.3489,
+    "VS": 0.3031,
+    "RMIN": 0.5416,
+    "LMIN": 0.4841,
+    "IND": 0.4915,
+    "_pooled": 0.454
+   },
+   "state_flow_fit": {
+    "positions": {
+     "ALP": -1.25,
+     "LIB": 1.3574,
+     "NAT": 1.423,
+     "ONP": 2.4488,
+     "GRN": -1.25,
+     "VS": -2.6117,
+     "RMIN": 1.0703,
+     "LMIN": -0.4035,
+     "IND": 0.1973
+    },
+    "appeal": {
+     "ALP": 0.4688,
+     "LIB": -0.0898,
+     "NAT": -0.0566,
+     "ONP": -0.0137,
+     "GRN": -0.0078,
+     "VS": -0.0039,
+     "RMIN": -0.2207,
+     "LMIN": -0.4883,
+     "IND": 0.4043
+    },
+    "tau": 3.0387199550973563,
+    "observations": 459
+   }
+  },
+  {
+   "year": 2019,
+   "blind": true,
+   "train_years": [
+    2015
+   ],
+   "variants": {
+    "V0_federal_flows_compulsory": {
+     "year": 2019,
+     "districts": 93,
+     "winner_accuracy": 0.9785,
+     "final_pair_accuracy": 0.9677,
+     "tcp_mae": 1.78,
+     "tcp_bias": -1.5,
+     "exhausted_mae_pct_formal": 11.54,
+     "exhausted_bias_pct_formal": -11.54
+    },
+    "V1_federal_flows_with_exhaustion": {
+     "year": 2019,
+     "districts": 93,
+     "winner_accuracy": 0.9677,
+     "final_pair_accuracy": 0.9785,
+     "tcp_mae": 1.3,
+     "tcp_bias": -0.07,
+     "exhausted_mae_pct_formal": 1.34,
+     "exhausted_bias_pct_formal": 0.59
+    },
+    "V2_state_flows_with_exhaustion": {
+     "year": 2019,
+     "districts": 93,
+     "winner_accuracy": 0.9677,
+     "final_pair_accuracy": 0.9892,
+     "tcp_mae": 1.11,
+     "tcp_bias": -0.09,
+     "exhausted_mae_pct_formal": 1.36,
+     "exhausted_bias_pct_formal": 0.6
+    }
+   },
+   "exhaustion_rates": {
+    "ALP": 0.4776,
+    "LIB": 0.704,
+    "NAT": 0.5054,
+    "ONP": 0.5054,
+    "GRN": 0.4386,
+    "VS": 0.5054,
+    "RMIN": 0.5559,
+    "LMIN": 0.4899,
+    "IND": 0.5333,
+    "_pooled": 0.5054
+   },
+   "state_flow_fit": {
+    "positions": {
+     "ALP": -1.1406,
+     "LIB": 1.3398,
+     "NAT": 1.382,
+     "ONP": 2.4,
+     "GRN": -1.2949,
+     "VS": -2.5766,
+     "RMIN": 1.3398,
+     "LMIN": -1.2941,
+     "IND": 0.0547
+    },
+    "appeal": {
+     "ALP": 0.2383,
+     "LIB": -0.0664,
+     "NAT": -0.0156,
+     "ONP": 0.0,
+     "GRN": 0.2441,
+     "VS": 0.0039,
+     "RMIN": -0.5645,
+     "LMIN": -0.0195,
+     "IND": 0.1738
+    },
+    "tau": 1.97733278706462,
+    "observations": 354
+   }
+  },
+  {
+   "year": 2023,
+   "blind": true,
+   "train_years": [
+    2015,
+    2019
+   ],
+   "variants": {
+    "V0_federal_flows_compulsory": {
+     "year": 2023,
+     "districts": 93,
+     "winner_accuracy": 0.9355,
+     "final_pair_accuracy": 0.9892,
+     "tcp_mae": 1.79,
+     "tcp_bias": -1.21,
+     "exhausted_mae_pct_formal": 11.44,
+     "exhausted_bias_pct_formal": -11.44
+    },
+    "V1_federal_flows_with_exhaustion": {
+     "year": 2023,
+     "districts": 93,
+     "winner_accuracy": 1.0,
+     "final_pair_accuracy": 0.9892,
+     "tcp_mae": 0.9,
+     "tcp_bias": 0.12,
+     "exhausted_mae_pct_formal": 1.73,
+     "exhausted_bias_pct_formal": 1.38
+    },
+    "V2_state_flows_with_exhaustion": {
+     "year": 2023,
+     "districts": 93,
+     "winner_accuracy": 0.9892,
+     "final_pair_accuracy": 0.9785,
+     "tcp_mae": 1.14,
+     "tcp_bias": -0.01,
+     "exhausted_mae_pct_formal": 1.8,
+     "exhausted_bias_pct_formal": 1.46
+    }
+   },
+   "exhaustion_rates": {
+    "ALP": 0.4674,
+    "LIB": 0.6892,
+    "NAT": 0.4887,
+    "ONP": 0.6429,
+    "GRN": 0.4072,
+    "VS": 0.3281,
+    "RMIN": 0.5583,
+    "LMIN": 0.4849,
+    "IND": 0.5377,
+    "_pooled": 0.4887
+   },
+   "state_flow_fit": {
+    "positions": {
+     "ALP": -1.25,
+     "LIB": 0.8125,
+     "NAT": 1.2277,
+     "ONP": 2.5582,
+     "GRN": -1.25,
+     "VS": -2.557,
+     "RMIN": 0.8125,
+     "LMIN": -0.3723,
+     "IND": -0.248
+    },
+    "appeal": {
+     "ALP": 0.5234,
+     "LIB": -0.1406,
+     "NAT": -0.0371,
+     "ONP": -0.0469,
+     "GRN": 0.1973,
+     "VS": -0.0117,
+     "RMIN": -0.4941,
+     "LMIN": -0.2051,
+     "IND": 0.2207
+    },
+    "tau": 2.893909147574671,
+    "observations": 424
+   }
+  }
+ ],
+ "for_2027": {
+  "train_years": [
+   2015,
+   2019,
+   2023
+  ],
+  "exhaustion_rates": {
+   "ALP": 0.4537,
+   "LIB": 0.6417,
+   "NAT": 0.6934,
+   "ONP": 0.598,
+   "GRN": 0.376,
+   "VS": 0.3128,
+   "RMIN": 0.5477,
+   "LMIN": 0.4842,
+   "IND": 0.506,
+   "_pooled": 0.468
+  },
+  "state_flow_fit": {
+   "positions": {
+    "ALP": -1.0,
+    "LIB": 1.4336,
+    "NAT": 1.3156,
+    "ONP": 2.5504,
+    "GRN": -1.0,
+    "VS": -2.5844,
+    "RMIN": 1.0137,
+    "LMIN": -0.2883,
+    "IND": -0.2891
+   },
+   "appeal": {
+    "ALP": 0.5586,
+    "LIB": -0.0625,
+    "NAT": 0.0078,
+    "ONP": -0.0605,
+    "GRN": 0.0117,
+    "VS": -0.0098,
+    "RMIN": -0.4883,
+    "LMIN": -0.3379,
+    "IND": 0.3633
+   },
+   "tau": 3.9632379660098285,
+   "observations": 479
+  },
+  "federal_flow_fit_2025": {
+   "positions": {
+    "ALP": -1.1367,
+    "LIB": 0.6387,
+    "NAT": 1.6555,
+    "ONP": 2.2496,
+    "GRN": -1.9238,
+    "VS": -2.6,
+    "RMIN": 2.0,
+    "LMIN": -0.3977,
+    "IND": -0.1348
+   },
+   "appeal": {
+    "ALP": 0.002,
+    "LIB": -0.4375,
+    "NAT": -0.0059,
+    "ONP": 0.0215,
+    "GRN": 0.2402,
+    "VS": 0.0,
+    "RMIN": 0.0,
+    "LMIN": 0.0,
+    "IND": 0.1777
+   },
+   "tau": 1.446647570645098,
+   "observations": 22
+  }
+ }
+}

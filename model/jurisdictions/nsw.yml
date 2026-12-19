@@ -1,6 +1,5 @@
-# New South Wales. Rules recorded for the NSW 2027 build; the loaders arrive in
-# PR 3 and the optional-preference count in PR 4, so the engine refuses to run
-# an NSW cycle until then.
+# New South Wales. Optional preferential voting: the Assembly count uses
+# per-source-group exhaustion rates fitted on earlier NSWEC counts (PR 4).
 id: nsw
 name: New South Wales
 electoral_commission: NSW Electoral Commission (NSWEC)
@@ -8,7 +7,8 @@ assembly:
   seats: 93
   majority: 47
   preferences: optional            # a ballot may exhaust before the final pair
-  exhaustion_per_transfer: null    # estimated per source group from 2015-2023 NSWEC counts in PR 4
+  exhaustion_per_transfer: fitted  # per source group, from earlier NSWEC counts (elections_engine.state_flows)
+  flow_model: state_counts         # state_counts | federal; see data/nsw/backtests/count_check.json
 council:
   structure: statewide             # 21 of 42 seats each election
   regions: 1

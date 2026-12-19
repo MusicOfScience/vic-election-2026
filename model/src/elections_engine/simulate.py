@@ -24,10 +24,13 @@ DEFAULT_GROUP_SHARE = {"ALP": .35, "LIB": .38, "NAT": .38, "ONP": .05, "GRN": .1
 
 
 def require_supported(rules) -> None:
-    """Refuse cycles whose counting rules this engine does not model yet."""
-    if rules.assembly["preferences"] != "compulsory":
-        raise NotImplementedError(
-            f"{rules.id}: {rules.assembly['preferences']} preferential counts (ballot exhaustion) arrive in PR 4")
+    """Refuse cycles whose counting rules this engine does not model."""
+    pref = rules.assembly["preferences"]
+    if pref == "compulsory":
+        return
+    if pref == "optional" and rules.assembly.get("exhaustion_per_transfer") == "fitted":
+        return
+    raise NotImplementedError(f"{rules.id}: {pref} preferences need fitted exhaustion rates (exhaustion_per_transfer: fitted)")
 
 
 # --------------------------------------------------------------------------- polls
@@ -132,12 +135,22 @@ def _family_irv(primary: np.ndarray, pref: np.ndarray) -> tuple[int, tuple[int, 
     return a, (a, b), votes[a] / (votes[a] + votes[b])
 
 
-def _candidate_irv(shares: np.ndarray, groups: np.ndarray, L: np.ndarray) -> tuple[int, int, float]:
+def _candidate_irv(shares: np.ndarray, groups: np.ndarray, L: np.ndarray,
+                   exhaustion: np.ndarray | None = None) -> tuple[int, int, float]:
     """Origin-tracked IRV. shares: per candidate; groups: group index per candidate.
 
     V[c, o] holds votes now with candidate c that started with a group-o voter.
     A ballot moving on goes to continuing candidate k with weight exp(L[o, group(k)]).
+    ``exhaustion`` (optional preferential voting) is, per origin group, the share of
+    ballots that stop at each transfer; ``None`` means compulsory preferences.
     """
+    a, b, tcp, _ = candidate_count(shares, groups, L, exhaustion)
+    return a, b, tcp
+
+
+def candidate_count(shares: np.ndarray, groups: np.ndarray, L: np.ndarray,
+                    exhaustion: np.ndarray | None = None) -> tuple[int, int, float, float]:
+    """As ``_candidate_irv``, also returning the share of ballots still live in the final pair."""
     n = len(shares)
     G = L.shape[0]
     V = np.zeros((n, G))
@@ -149,11 +162,13 @@ def _candidate_irv(shares: np.ndarray, groups: np.ndarray, L: np.ndarray) -> tup
         cont.remove(s)
         W = np.exp(L[:, groups[cont]])           # G x k
         W /= W.sum(axis=1, keepdims=True)
-        V[cont] += (V[s][:, None] * W).T
+        moving = V[s] if exhaustion is None else V[s] * (1.0 - exhaustion)
+        V[cont] += (moving[:, None] * W).T
         V[s] = 0.0
     tot = V[cont].sum(axis=1)
     a, b = (cont[0], cont[1]) if tot[0] >= tot[1] else (cont[1], cont[0])
-    return a, b, float(V[a].sum() / (V[a].sum() + V[b].sum()))
+    live = float(V[a].sum() + V[b].sum())
+    return a, b, float(V[a].sum() / live), live / float(np.sum(shares))
 
 
 @dataclass
