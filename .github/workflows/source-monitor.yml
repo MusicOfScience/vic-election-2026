@@ -1,10 +1,9 @@
 name: Source freshness and live-source monitor
 
+# VIC 2026 is archived (see archives/vic-2026.json): its campaign sources are no
+# longer updated, so the monitor no longer runs on pushes or on a schedule.
+# It can still be run by hand. A live election gets its own monitor.
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "17 20 * * *"
   workflow_dispatch:
     inputs:
       as_of:
