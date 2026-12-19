@@ -12,11 +12,11 @@ python3 model/scripts/nsw_forecast.py --cutoff 2026-12-19
 | | Labor | Coalition | One Nation | Greens | Ind/Other |
 |---|---|---|---|---|---|
 | Vote, % (centre) | 30.0 | 23.7 | 23.6 | 14.4 | 8.4 |
-| Assembly seats, mean (10th–90th pct) | 45.2 (35–56) | 23.0 (13–34) | 12.8 (5–21) | 6.3 (3–10) | 5.8 (2–10) |
+| Assembly seats, mean (10th–90th pct) | 45.0 (35–55) | 22.6 (12–33) | 12.1 (5–20) | 6.2 (3–10) | 7.0 (3–11) |
 | Seats held now | 46 | 35 | 0 | 3 | 9 |
 | Council seats won of 21, mean | 6.3 | 4.4 | 5.2 | 3.1 | 2.1 |
 
-Labor majority 44%, no majority 56%, Coalition majority under 1%. The figures in the JSON are the record; this table is a summary.
+Labor majority 43%, no majority 57%, Coalition majority under 1%. The figures in the JSON are the record; this table is a summary.
 
 ## Assembly
 
@@ -41,6 +41,24 @@ All settings are fixed in `model/src/elections_engine/jurisdictions/nsw/forecast
   
   Within a family, a candidate's weight is their 2023 share.
 
+## Sitting independents (personal vote)
+
+In a seat held by an independent, the Ind/Other share follows only part of the statewide change in the Ind/Other vote. Otherwise a sitting member's vote would halve whenever the statewide "Others" poll figure halved, as it has since 2023 (16.2% to about 8%).
+
+- **Model.** In held seats the Ind/Other log share moves by ρ times the statewide log change. ρ = 1 is the old full swing.
+- **Fit.** ρ is the least-squares slope through the origin over every sitting-independent defence the repo can measure: VIC 2010–2022 (five) and NSW 2019 (two). The cases are in `data/shared/personal_vote/sitting_independents.csv`. This gives ρ = 0.45, and leaving out any one case gives 0.33 to 0.57.
+- **2019 test** (ρ fitted on VIC alone, 0.47):
+
+  | Seat | Full swing | Personal vote | Actual |
+  |---|---|---|---|
+  | Lake Macquarie | 73.6 | 58.5 | 58.1 |
+  | Sydney | 66.0 | 52.5 | 45.4 |
+  | Mean error, points | 18.1 | 3.7 | |
+
+- **2023 check** (six seats matched by name, 2019 shares on the old boundaries): mean error 6.6 with the full swing and 7.1 with the personal vote. The statewide change was small (+0.11 in logs), so this check can barely tell the two apart. The boundary changes add noise.
+- **Effect on the first run.** Independents rise from 5.8 to 7.0 seats on average. Each sitting independent except Wollondilly is now favoured, at 53–67%.
+- **Limits.** Seven cases in two states. The term applies only to seats an independent holds now, not to strong challengers.
+
 ## Legislative Council
 
 - **Count.** A group-level count of 21 seats, with quota = formal/22 + 1.
@@ -59,14 +77,12 @@ All settings are fixed in `model/src/elections_engine/jurisdictions/nsw/forecast
 
 ## Known weaknesses of this first run
 
-1. **Sitting independents.** Their vote moves with the statewide "Others" poll figure, which fell from 16.2% in 2023 to about 8%. The model gives independents 5.8 seats against 9 held now, and the sitting members in Sydney, Wakehurst, Orange, Murray, Lake Macquarie, Barwon, Pittwater and Wagga Wagga each sit near 40–50%. A personal vote that holds regardless of the statewide figure is the obvious change. It is not made here: it needs testing on 2019 first.
-2. **One Nation has no NSW Assembly history at this size.** Its flows and exhaustion come from a few small 2015–2023 counts, and its geography comes from a 6% Council vote.
-3. **No full-forecast backtest yet.** The 2015 and 2019 polls are still missing. The count rules and the Council count are checked; the poll-to-seat chain is not.
-4. **Ballot.** The ballot is assumed until nominations are published.
+1. **One Nation has no NSW Assembly history at this size.** Its flows and exhaustion come from a few small 2015–2023 counts, and its geography comes from a 6% Council vote.
+2. **No full-forecast backtest yet.** The 2015 and 2019 polls are still missing. The count rules and the Council count are checked; the poll-to-seat chain is not.
+3. **Ballot.** The ballot is assumed until nominations are published.
 
 ## Next
 
 - A weekly run as polls arrive, and the frozen final run before 13 March 2027.
-- The personal vote for sitting independents, tested on 2019.
 - 2015 and 2019 polls for a full backtest.
 - Use the ABS district profiles (now in the repo from #207) as district covariates.

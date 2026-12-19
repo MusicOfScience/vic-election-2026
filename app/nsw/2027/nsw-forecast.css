@@ -36,4 +36,4 @@
 .nsw-method ul { margin: 0; padding-left: 18px; max-width: 120ch; }
 .nsw-method li { margin: 3px 0; }
 .nsw-compact { width: auto; }
-@media (max-width: 860px) { .nsw-grid { grid-template-columns: 1fr; } .nsw-kpis { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) { .nsw-grid { grid-template-columns: 1fr; } .nsw-kpis { grid-template-columns: repeat(2, 1fr); } .nsw-kpis div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
