@@ -17,5 +17,5 @@ pythonpath = ["src"]
 testpaths = ["tests"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/vicforecast"]
+packages = ["src/vicforecast", "src/elections_engine"]
 
