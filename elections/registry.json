@@ -9,9 +9,12 @@
       "short_name": "VIC 2026",
       "polling_day": "2026-11-28",
       "status": "archived",
-      "houses": ["Legislative Assembly (88 seats, compulsory preferences)", "Legislative Council (40 seats, 8 regions)"],
+      "houses": [
+        "Legislative Assembly (88 seats, compulsory preferences)",
+        "Legislative Council (40 seats, 8 regions)"
+      ],
       "route": "/vic/2026/",
-      "rules": null,
+      "rules": "model/jurisdictions/vic.yml",
       "data_root": null,
       "archive_manifest": "archives/vic-2026.json",
       "summary": "Final forecast published 27 November 2026. Frozen for post-election review."
@@ -24,12 +27,15 @@
       "short_name": "NSW 2027",
       "polling_day": "2027-03-13",
       "status": "planned",
-      "houses": ["Legislative Assembly (93 seats, optional preferences)", "Legislative Council (21 of 42 seats, statewide)"],
+      "houses": [
+        "Legislative Assembly (93 seats, optional preferences)",
+        "Legislative Council (21 of 42 seats, statewide)"
+      ],
       "route": null,
-      "rules": null,
-      "data_root": null,
+      "rules": "model/jurisdictions/nsw.yml",
+      "data_root": "data/nsw/",
       "archive_manifest": null,
-      "summary": "In preparation. Forecast pages arrive with the NSW build (PRs 3 to 5)."
+      "summary": "In preparation. 2015–2023 results, preference counts, federal flows and polls are loaded (PR 3); the count rules and forecast pages follow."
     }
   ]
 }

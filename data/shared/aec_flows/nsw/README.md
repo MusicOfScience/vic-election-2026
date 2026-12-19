@@ -1,0 +1,1 @@
+AEC House of Representatives preference flows for New South Wales (TPP and TCP flows by party), transcribed from results.aec.gov.au. © Commonwealth of Australia (AEC), CC BY 4.0. See data/nsw/SOURCES.md for sources and checks.
