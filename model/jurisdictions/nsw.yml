@@ -1,0 +1,28 @@
+# New South Wales. Rules recorded for the NSW 2027 build; the loaders arrive in
+# PR 3 and the optional-preference count in PR 4, so the engine refuses to run
+# an NSW cycle until then.
+id: nsw
+name: New South Wales
+electoral_commission: NSW Electoral Commission (NSWEC)
+assembly:
+  seats: 93
+  majority: 47
+  preferences: optional            # a ballot may exhaust before the final pair
+  exhaustion_per_transfer: null    # estimated per source group from 2015-2023 NSWEC counts in PR 4
+council:
+  structure: statewide             # 21 of 42 seats each election
+  regions: 1
+  seats_per_region: 21
+  quota: droop                     # formal / 22
+  above_the_line: "optional preferences between groups; no group voting tickets"
+  exhaustion_per_transfer: null
+groups: [ALP, LIB, NAT, ONP, GRN, VS, RMIN, LMIN, IND]   # SFF and LIB/NAT split come in PR 4
+flows:
+  source: AEC NSW two-party and two-candidate preferred flow tables
+  directory: data/shared/aec_flows/nsw
+  state: nsw
+  federal_election_before:
+    2015: 2013
+    2019: 2016
+    2023: 2022
+    2027: 2025

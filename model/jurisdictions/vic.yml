@@ -1,0 +1,27 @@
+# Victoria. Rules used by the shared engine for VIC cycles (2010-2026).
+id: vic
+name: Victoria
+electoral_commission: Victorian Electoral Commission (VEC)
+assembly:
+  seats: 88
+  majority: 45
+  preferences: compulsory          # full preferential: every ballot reaches the final pair
+  exhaustion_per_transfer: 0.0
+council:
+  structure: regions               # eight regions, all seats up each election
+  regions: 8
+  seats_per_region: 5
+  quota: droop                     # formal / (seats + 1)
+  above_the_line: "number at least 5 boxes (2026 rules; no group voting tickets)"
+  exhaustion_per_transfer: 0.15    # stage S4 assumption for optional ATL preferences
+groups: [ALP, LIB, NAT, ONP, GRN, VS, RMIN, LMIN, IND]
+flows:
+  source: AEC Victorian two-party and two-candidate preferred flow tables
+  directory: model/data/engine_v2/aec_flows   # frozen with the VIC 2026 archive
+  state: vic
+  federal_election_before:          # state election -> most recent prior federal election
+    2010: 2010
+    2014: 2013
+    2018: 2016
+    2022: 2022
+    2026: 2025

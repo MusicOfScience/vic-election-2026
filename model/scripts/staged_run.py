@@ -27,13 +27,14 @@ import numpy as np
 MODEL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(MODEL / "src"))
 
-from vicforecast.engine.calibrate import fit_spatial, residuals  # noqa: E402
-from vicforecast.engine.council import simulate_council  # noqa: E402
+from elections_engine.calibrate import fit_spatial, residuals  # noqa: E402
+from elections_engine.flows import affinity_matrix, fit_spatial_flows  # noqa: E402
+from elections_engine.jurisdictions.vic.council import simulate_council  # noqa: E402
+from elections_engine.jurisdictions.vic.cycles import load_cycle  # noqa: E402
+from elections_engine.rules import load_rules  # noqa: E402
+from elections_engine.score import score  # noqa: E402
+from elections_engine.simulate import require_supported, shift_to, simulate  # noqa: E402
 import pandas as pd  # noqa: E402
-from vicforecast.engine.cycles import load_cycle  # noqa: E402
-from vicforecast.engine.flows import FEDERAL_BEFORE, affinity_matrix, fit_spatial_flows  # noqa: E402
-from vicforecast.engine.score import score  # noqa: E402
-from vicforecast.engine.simulate import simulate  # noqa: E402
 
 HISTORICAL = (2010, 2014, 2018, 2022)
 S0 = {"poll": {"mode": "v1", "half_life": 45, "floor": 0.035},
@@ -64,7 +65,6 @@ COUNCIL_FAM = ("ALP", "LIB_NAT", "ONP", "GRN", "OTH_IND")
 
 def council_score(state_draws, stage, oracle, stage_dir, L) -> dict:
     """Council seats under the stage's count (production pooled count before S4)."""
-    from vicforecast.engine.simulate import shift_to
     out = pd.read_csv(MODEL / "data/validation/postelection-2026/vec_2026_council_outcome.csv").set_index("family")
     draws = state_draws[:500]
     if oracle:
@@ -89,6 +89,8 @@ def main() -> None:
     stage_dir = Path(os.environ.get("VIC_EVE_STAGE", "/tmp/vic-eve-stage")) / "model"
     poll_sd = {k: float(v) for k, v in (x.split("=") for x in args.poll_sd.split(",") if x)} or None
     out_dir = Path(args.out); out_dir.mkdir(parents=True, exist_ok=True)
+    rules = load_rules("vic")
+    require_supported(rules)
     hist = {y: load_cycle(MODEL, y, stage_model_dir=stage_dir) for y in HISTORICAL}
     hist_resid = {y: residuals(c, S0) for y, c in hist.items()}
     for year in args.years:
@@ -96,7 +98,7 @@ def main() -> None:
         # Leave-one-out for historical cycles; all four for 2026.
         train = [hist_resid[y] for y in HISTORICAL if y != year]
         spatial_fit = fit_spatial(train, cyc.families)
-        L = affinity_matrix(fit_spatial_flows(MODEL / "data/engine_v2/aec_flows", FEDERAL_BEFORE[year]))
+        L = affinity_matrix(fit_spatial_flows(rules.flow_dir(MODEL), rules.federal_before(year), state=rules.flows["state"]))
         actual = np.array([cyc.outcome["statewide"][f] for f in cyc.families]) / 100
         results = {"year": year, "spatial_fit": spatial_fit, "stages": {}}
         for stage in args.stages:
