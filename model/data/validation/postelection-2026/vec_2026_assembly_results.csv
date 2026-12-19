@@ -8,7 +8,7 @@ benambra,Benambra,Northern Victoria,44048,1753,12206,0,11915,1936,430,572,13964,
 bendigo-east,Bendigo East,Northern Victoria,48776,8216,0,18705,10804,5944,1204,1435,1130,1338,The Nationals,NAT,32516,ALP,16260,district
 bendigo-west,Bendigo West,Northern Victoria,43285,8467,0,11934,10330,7529,2180,892,0,1953,The Nationals,NAT,23605,GRN,19680,district
 bentleigh,Bentleigh,Southern Metropolitan,49906,11673,23026,0,6621,6729,1438,0,0,419,Liberal,LIB,30871,ALP,19035,district
-berwick,Berwick,South-Eastern Metropolitan,58405,8728,27656,0,11269,7631,887,1149,366,719,Liberal,,,,,voting-centre
+berwick,Berwick,South-Eastern Metropolitan,58405,8728,27656,0,11269,7631,887,1149,366,719,Liberal,ALP,16664,LIB,41741,voting-centre
 box-hill,Box Hill,North-Eastern Metropolitan,47032,9877,20375,0,3971,8084,1455,838,2077,355,Liberal,GRN,19990,LIB,27042,district
 brighton,Brighton,Southern Metropolitan,44956,5475,25665,0,3747,8070,1165,254,237,343,Liberal,LIB,30702,GRN,14254,district
 broadmeadows,Broadmeadows,Northern Metropolitan,39506,9997,7597,0,7073,6957,2881,731,1588,2682,The Greens,LIB,17577,GRN,21929,district
@@ -17,9 +17,9 @@ bulleen,Bulleen,North-Eastern Metropolitan,44500,6538,23852,0,5607,5456,1058,656
 bundoora,Bundoora,North-Eastern Metropolitan,42680,10060,13801,0,7706,6789,1733,716,1157,718,Liberal,LIB,23693,ALP,18987,district
 carrum,Carrum,South-Eastern Metropolitan,47289,10046,15812,0,11704,5781,1166,0,0,2780,Liberal,ALP,18645,LIB,28644,district
 caulfield,Caulfield,Southern Metropolitan,44133,6118,23138,0,3657,8519,1793,319,589,0,Liberal,GRN,15601,LIB,28532,voting-centre
-clarinda,Clarinda,South-Eastern Metropolitan,42327,12386,13926,0,5976,4966,1005,0,3247,821,Liberal,,,,,voting-centre
-cranbourne,Cranbourne,South-Eastern Metropolitan,49814,11947,14591,0,12282,6166,1080,1260,0,2488,Liberal,,,,,voting-centre
-croydon,Croydon,North-Eastern Metropolitan,49152,7697,19681,0,9108,7494,1464,1223,2025,460,Liberal,,,,,voting-centre
+clarinda,Clarinda,South-Eastern Metropolitan,42327,12386,13926,0,5976,4966,1005,0,3247,821,Liberal,ALP,19728,LIB,22599,voting-centre
+cranbourne,Cranbourne,South-Eastern Metropolitan,49814,11947,14591,0,12282,6166,1080,1260,0,2488,Liberal,LIB,29699,ALP,20115,voting-centre
+croydon,Croydon,North-Eastern Metropolitan,49152,7697,19681,0,9108,7494,1464,1223,2025,460,Liberal,LIB,31640,GRN,17512,voting-centre
 dandenong,Dandenong,South-Eastern Metropolitan,42605,14650,10868,0,7269,6240,1271,1260,685,362,Australian Labor Party,LIB,19932,ALP,22673,voting-centre
 eildon,Eildon,Northern Victoria,45454,4341,15718,0,14018,5920,841,575,2769,1272,Liberal,LIB,28879,ONP,16575,voting-centre
 eltham,Eltham,North-Eastern Metropolitan,46137,9725,18060,0,7472,7883,1828,0,0,1169,Liberal,LIB,26798,GRN,19339,voting-centre
@@ -28,19 +28,19 @@ eureka,Eureka,Western Victoria,50242,8419,13827,0,15257,7394,1177,1027,2272,869,
 euroa,Euroa,Northern Victoria,46311,4463,0,20107,15643,3438,897,763,0,1000,The Nationals,NAT,29004,ONP,17307,voting-centre
 evelyn,Evelyn,Eastern Victoria,47713,5983,19993,0,12121,6085,1362,1301,0,868,Liberal,LIB,33261,ONP,14452,voting-centre
 footscray,Footscray,Western Metropolitan,42103,9105,8057,0,3813,10280,5840,369,3378,1261,The Greens,GRN,27608,LIB,14495,district
-frankston,Frankston,South-Eastern Metropolitan,42678,8156,13057,0,9005,6568,1291,658,1327,2616,Liberal,,,,,voting-centre
+frankston,Frankston,South-Eastern Metropolitan,42678,8156,13057,0,9005,6568,1291,658,1327,2616,Liberal,LIB,23724,GRN,18954,voting-centre
 geelong,Geelong,Western Victoria,46928,8958,15363,0,9484,9973,1078,829,0,1243,Liberal,LIB,25607,GRN,21321,voting-centre
-gippsland-east,Gippsland East,Eastern Victoria,44674,3532,0,17360,16474,4199,1349,607,0,1153,The Nationals,,,,,voting-centre
+gippsland-east,Gippsland East,Eastern Victoria,44674,3532,0,17360,16474,4199,1349,607,0,1153,The Nationals,NAT,26362,ONP,18312,voting-centre
 gippsland-south,Gippsland South,Eastern Victoria,44444,4820,0,17076,15606,4683,761,0,518,980,The Nationals,NAT,27416,ONP,17028,voting-centre
 glen-waverley,Glen Waverley,North-Eastern Metropolitan,44963,10220,21983,0,4523,5728,1137,876,0,496,Liberal,LIB,28557,ALP,16406,district
 greenvale,Greenvale,Northern Metropolitan,43083,10084,10698,0,10030,4660,2067,783,3266,1495,Liberal,LIB,24220,ALP,18863,voting-centre
 hastings,Hastings,Eastern Victoria,44748,7934,15390,0,13328,5252,993,0,406,1445,Liberal,,,,,voting-centre
-hawthorn,Hawthorn,Southern Metropolitan,46896,3520,22598,0,2598,5186,1466,351,11177,0,Liberal,,,,,voting-centre
+hawthorn,Hawthorn,Southern Metropolitan,46896,3520,22598,0,2598,5186,1466,351,11177,0,Liberal,IND,20046,LIB,26850,voting-centre
 ivanhoe,Ivanhoe,North-Eastern Metropolitan,43636,9206,15622,0,4574,8495,2601,483,2655,0,Liberal,LIB,22345,GRN,21291,district
 kalkallo,Kalkallo,Northern Metropolitan,57288,12179,18602,0,14051,6079,2476,1530,1579,792,Liberal,ALP,22072,LIB,35216,district
 kew,Kew,Southern Metropolitan,45146,2901,24571,0,2483,3596,963,331,9979,322,Liberal,IND,16409,LIB,28737,district
 kororoit,Kororoit,Western Metropolitan,50684,13269,13908,0,10790,5431,2606,1878,0,2802,Liberal,LIB,28340,ALP,22344,district
-lara,Lara,Western Victoria,43442,11528,8929,0,13474,5529,744,1014,0,2224,One Nation Victoria,,,,,voting-centre
+lara,Lara,Western Victoria,43442,11528,8929,0,13474,5529,744,1014,0,2224,One Nation Victoria,ONP,23027,ALP,20415,voting-centre
 laverton,Laverton,Western Metropolitan,45415,12491,11869,0,6728,8666,3033,1063,0,1565,Australian Labor Party,ALP,24205,LIB,21210,district
 lowan,Lowan,Western Victoria,44194,3635,0,18830,14849,3681,534,1010,875,780,The Nationals,NAT,27175,ONP,17019,district
 macedon,Macedon,Northern Victoria,45842,7253,15166,0,10112,6774,1425,515,2351,2246,Liberal,GRN,18957,LIB,26885,district
@@ -61,7 +61,7 @@ narre-warren-south,Narre Warren South,South-Eastern Metropolitan,48321,13197,126
 nepean,Nepean,Eastern Victoria,44518,4137,20278,0,8775,6220,515,458,3389,746,Liberal,GRN,14581,LIB,29937,district
 niddrie,Niddrie,Western Metropolitan,44689,9926,17326,0,9556,4204,1510,655,434,1078,Liberal,ALP,16216,LIB,28473,voting-centre
 northcote,Northcote,Northern Metropolitan,47228,10885,7503,0,2983,17445,6871,440,362,739,The Greens,ALP,18718,GRN,28510,voting-centre
-oakleigh,Oakleigh,Southern Metropolitan,48321,12204,17113,0,6219,9948,1989,848,0,0,Liberal,,,,,voting-centre
+oakleigh,Oakleigh,Southern Metropolitan,48321,12204,17113,0,6219,9948,1989,848,0,0,Liberal,ALP,23075,LIB,25246,voting-centre
 ovens-valley,Ovens Valley,Northern Victoria,42086,2292,0,14573,12331,2037,415,437,8553,1448,The Nationals,NAT,26800,ONP,15286,district
 pakenham,Pakenham,Eastern Victoria,47659,6611,15494,0,15384,5970,1072,0,1480,1648,Liberal,LIB,29485,ONP,18174,district
 pascoe-vale,Pascoe Vale,Northern Metropolitan,44831,10096,8588,0,5649,13223,5172,430,0,1673,The Greens,GRN,29177,LIB,15654,district
@@ -71,7 +71,7 @@ prahran,Prahran,Southern Metropolitan,40760,5141,16289,0,2917,12448,1862,0,879,1
 preston,Preston,Northern Metropolitan,43846,9960,8833,0,5780,9050,6098,618,2350,1157,The Greens,LIB,16953,GRN,26893,district
 richmond,Richmond,Northern Metropolitan,41878,7668,9564,0,2532,15982,4318,0,994,820,The Greens,LIB,14007,GRN,27871,district
 ringwood,Ringwood,North-Eastern Metropolitan,48985,8838,20016,0,5430,8062,1723,980,3038,898,Liberal,LIB,28897,GRN,20088,district
-ripon,Ripon,Western Victoria,45818,7968,11016,3768,15031,4488,795,775,347,1630,Liberal,,,,,voting-centre
+ripon,Ripon,Western Victoria,45818,7968,11016,3768,15031,4488,795,775,347,1630,Liberal,ONP,19424,LIB,26394,voting-centre
 rowville,Rowville,South-Eastern Metropolitan,45067,6820,21988,0,8143,5482,1066,1208,0,360,Liberal,LIB,32587,ALP,12480,district
 sandringham,Sandringham,Southern Metropolitan,45720,6527,25006,0,4740,7773,1674,0,0,0,Liberal,GRN,15258,LIB,30462,district
 shepparton,Shepparton,Northern Victoria,43553,2571,0,19011,13463,1902,522,710,4979,395,The Nationals,NAT,28038,ONP,15515,district
@@ -80,7 +80,7 @@ south-west-coast,South-West Coast,Western Victoria,49033,5842,21359,0,13669,5713
 st-albans,St Albans,Western Metropolitan,38073,11336,9878,0,6908,4555,2702,744,272,1678,Australian Labor Party,ALP,19419,LIB,18654,district
 sunbury,Sunbury,Western Metropolitan,44045,7510,13313,0,13486,4277,2659,842,460,1498,Liberal,ONP,17017,LIB,27028,voting-centre
 sydenham,Sydenham,Western Metropolitan,52884,10884,15195,0,13799,5073,1824,1525,2511,2073,Liberal,LIB,32996,ALP,19888,voting-centre
-tarneit,Tarneit,Western Metropolitan,49258,10767,14073,0,9683,7714,2069,986,1218,2748,Liberal,,,,,voting-centre
+tarneit,Tarneit,Western Metropolitan,49258,10767,14073,0,9683,7714,2069,986,1218,2748,Liberal,ALP,22353,LIB,26905,voting-centre
 thomastown,Thomastown,Northern Metropolitan,47368,12388,13217,0,10044,5104,4611,2004,0,0,Liberal,LIB,25628,ALP,21740,district
 warrandyte,Warrandyte,North-Eastern Metropolitan,47415,6588,26146,0,6208,6539,1501,0,0,433,Liberal,LIB,33705,GRN,13710,district
 wendouree,Wendouree,Western Victoria,46341,11191,12981,0,10808,7487,1490,1272,0,1112,Liberal,ALP,20833,LIB,25508,district
