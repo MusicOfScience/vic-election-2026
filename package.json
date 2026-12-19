@@ -15,6 +15,7 @@
     "data:enrolment:dashboard": "node scripts/refresh-dashboard-enrolment.mjs",
     "data:polls": "node scripts/generate-poll-data.mjs",
     "data:polls:check": "node scripts/generate-poll-data.mjs --check",
+    "archives:check": "node scripts/check-archives.mjs",
     "release:readiness": "node scripts/check-release-readiness.mjs",
     "release:readiness:check": "node scripts/check-release-readiness.mjs --check",
     "sources:live": "node scripts/monitor-live-sources.mjs --report live-source-report.json",

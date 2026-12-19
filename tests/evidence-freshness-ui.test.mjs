@@ -7,7 +7,7 @@ const root = resolve(new URL("..", import.meta.url).pathname);
 
 test("visible freshness status keeps staged evidence separate from the model", () => {
   const component = readFileSync(resolve(root, "app/evidence-freshness-status.tsx"), "utf8");
-  const layout = readFileSync(resolve(root, "app/layout.tsx"), "utf8");
+  const layout = readFileSync(resolve(root, "app/vic/2026/layout.tsx"), "utf8");
   const manual = JSON.parse(readFileSync(resolve(root, "metadata/manual-source-evidence-2026.json"), "utf8"));
 
   assert.match(component, /staged for review, not yet in the model/);

@@ -84,3 +84,12 @@ The generated JSON the app reads lives under each election's `outputs/`. Each ro
 | 5 | NSW dashboard route, live poll registry and weekly runs. Frozen final run by 12 March 2027. |
 
 **Later decision:** whether to rename the repo (for example `aus-elections`) once a second state is live. Renaming changes the public URL, so the old path would need a redirect.
+
+## 7. What PR 1 actually did (19 December 2026)
+
+- Registry, index page at `/`, election switcher on every page, and the Victorian dashboard at `/vic/2026/`. Root links with a `#section` hash forward to the same section under `/vic/2026/`.
+- The dashboard's rendered text, all 524 figures and all 88 seat entries are identical to the old root page (checked by rendering both builds).
+- `archives/vic-2026.json` freezes 401 tracked files; `npm run archives:check` runs in the build, the quality gates and the Pages deploy.
+- The Pages deploy no longer re-stamps campaign status or refreshes the analyst feed, and its daily schedule is off.
+- **Deferred to PR 2:** physically moving files into `data/<jurisdiction>/<year>/`. More than 20 generators, CI workflows and tests write to today's `app/` and `model/data/` paths, so the move goes with the shared engine and its loaders. The manifest freezes the files where they are.
+- **Tags after merge:** `vic-2026-release` on `0ddd428` (the merge of PR #192), and `vic-2026-review-v1` on the merge of PR #199.

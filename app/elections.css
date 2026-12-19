@@ -1,0 +1,32 @@
+/* Multi-election shell: switcher bar and election index. */
+.election-switcher { position: relative; z-index: 60; color: #d9e3eb; background: #07151f; font-size: 12px; }
+.election-switcher-inner { width: min(1240px, calc(100% - 40px)); min-height: 34px; margin: auto; display: flex; align-items: center; gap: 18px; }
+.election-switcher a { text-decoration: none; }
+.election-switcher-home { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 10px; color: #fff; }
+.election-switcher-menu { position: relative; }
+.election-switcher-menu summary { cursor: pointer; list-style: none; padding: 4px 8px; border: 1px solid #2a4053; }
+.election-switcher-menu summary::-webkit-details-marker { display: none; }
+.election-switcher-menu summary::after { content: " ▾"; }
+.election-switcher-panel { position: absolute; top: calc(100% + 4px); left: 0; min-width: 320px; padding: 10px 12px; color: var(--ink); background: var(--white); border: 1px solid var(--line); box-shadow: 0 8px 22px rgba(12,32,52,.18); }
+.election-switcher-group + .election-switcher-group { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--paper-deep); }
+.election-switcher-group p { margin: 0 0 4px; color: var(--muted-ink); font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.election-switcher-group ul { margin: 0; padding: 0; list-style: none; }
+.election-switcher-group li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 10px; padding: 3px 0; }
+.election-switcher-group li a { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.election-switcher-group li [aria-disabled] { color: var(--muted-ink); }
+.election-switcher-date { color: var(--muted-ink); font-variant-numeric: tabular-nums; }
+.election-status { padding: 1px 6px; font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; border: 1px solid currentColor; }
+.election-status-live { color: #127a52; }
+.election-status-archived { color: var(--ink-soft); }
+.election-status-review { color: #9a5a12; }
+.election-status-planned { color: var(--muted-ink); }
+
+.election-index { width: min(1240px, calc(100% - 40px)); margin: auto; padding: 40px 0 72px; }
+.election-index h1 { margin: 0 0 6px; font: 600 30px Georgia, serif; }
+.election-index-lede { margin: 0 0 24px; color: var(--muted-ink); max-width: 70ch; }
+.election-index table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); font-size: 13px; }
+.election-index th, .election-index td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--paper-deep); }
+.election-index th { color: var(--muted-ink); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+.election-index td:nth-child(3) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.election-index td ul { margin: 0; padding-left: 16px; }
+.election-index td a { font-weight: 700; }
