@@ -214,4 +214,79 @@ Codes in the second column mark how each 2026 impact was established:
 - Nothing is fitted to 2026 flows or residuals. The in-sample 2026 flow fit in §3.3 is an upper bound only.
 - No post-hoc correction for the industry polling bias. B2 and B3 widen uncertainty from historical evidence; they don't shift the centre toward 2026.
 
-**Reproduce:** set `VIC_EVE_STAGE`, run `model/scripts/postelection_2026/stage_eve_inputs.sh`, then `diagnose.py`, `polls.py`, `flows.py` and `regions.py` in the same folder.
+## 6. Staged blind run: results (19 December 2026)
+
+Hudson chose the historical polling-error width. Stage 3 and stage 4 were frozen in commit `94310ae` before 2026 was scored, and 2026 was then scored once. Engine: `model/src/vicforecast/engine/`. Runner: `model/scripts/staged_run.py`. Outputs: `model/data/engine_v2/staged_run/*.json`.
+
+**Stages** (each one adds to the one before):
+
+- **S0, production replica:** reproduces the 27 November release (Coalition 45.0, Labor 28.1, ONP 11.8, GRN 3.1).
+- **S1, candidate-level count:** every nominated candidate is counted, with origin-tracked transfers. Flows come from a one-dimensional spatial-choice model fitted to the AEC Victorian flow tables of the federal election before each state one: 2010, 2013, 2016, 2022 and 2025.
+- **S2, spatial noise and incumbency:** region and district noise by family, and an incumbency term, fitted leave-one-cycle-out on 2010–2022. ONP takes the widest major-party value.
+- **S3, polling:** total error at the owner-set historical width (ALP 2.3, Coalition 2.7, ONP 3.0, GRN 2.0, OTH 1.5pp; ALP–Coalition correlation −0.5), a 21-day half-life, a damped trend and all five final polls.
+- **S4, Council:** STV over the registered 2026 groups, with 15% exhaustion per transfer under the "number at least 5 above the line" rule.
+
+### 6.1 2026, polls as they stood (what each stage would have published)
+
+| Stage | Winners right | Brier | Log loss | Coalition | ALP | ONP | GRN | Statewide actual inside 80% band |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| S0 | 58.0% | 0.593 | 1.151 | 45.0 | 28.1 | 11.8 | 3.1 | ALP no, Coalition no |
+| S1 | 46.6% | 0.691 | 1.264 | 38.5 | 34.6 | 8.4 | 6.5 | ALP no, Coalition no |
+| S2 | 47.7% | 0.588 | 0.975 | 37.6 | 32.3 | 9.8 | 7.8 | ALP no, Coalition no |
+| S3 | **60.2%** | **0.488** | **0.832** | 41.7 | 27.4 | 9.1 | 9.3 | **all five yes** |
+| Actual | | | | 74 | 3 | 2 | 9 | |
+
+### 6.2 2026, statewide vote set to actual (vote-to-seat conversion only)
+
+| Stage | Winners right | Brier | Log loss | Final pair right | 2CP MAE | Coalition | ALP | ONP | GRN |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| S0 | 77.3% | 0.296 | 0.650 | 58.6% | 5.94 | 64.9 | 11.2 | 8.3 | 3.5 |
+| S1 | 78.4% | 0.335 | 0.612 | 58.6% | 5.53 | 56.7 | 15.3 | 7.6 | 8.5 |
+| S2 | 77.3% | 0.341 | 0.616 | 57.5% | 5.66 | 51.0 | 17.7 | 9.3 | 9.6 |
+| S3 | 77.3% | 0.345 | 0.623 | 59.8% | 5.72 | 50.4 | 17.8 | 9.6 | 9.8 |
+
+### 6.3 Council (40 seats)
+
+| Stage | Coalition | ONP | GRN | ALP | OTH | Seat MAE |
+|---|---:|---:|---:|---:|---:|---:|
+| S0 production count | 13.6 | 8.8 | 3.4 | 10.4 | 3.8 | 3.29 |
+| S4 | 14.1 | 9.9 | 6.0 | 10.0 | **0.0** | **1.97** |
+| Actual | 16 | 9 | 9 | 6 | 0 | |
+
+### 6.4 Historical folds (polls as they stood; winners right / Brier / log loss)
+
+| Cycle | S0 | S1 | S2 | S3 |
+|---|---|---|---|---|
+| 2010 | 88.6% / 0.135 / 0.203 | 89.8% / 0.157 / 0.248 | 88.6% / 0.170 / 0.287 | 89.8% / 0.172 / 0.292 |
+| 2014 | 80.7% / 0.288 / 0.472 | 81.8% / 0.288 / 0.584 | 84.1% / 0.279 / 0.466 | 83.0% / 0.289 / 0.482 |
+| 2018 | 87.5% / 0.171 / 0.362 | 86.4% / 0.187 / 0.371 | 86.4% / 0.184 / 0.339 | 86.4% / 0.184 / 0.345 |
+| 2022 | 83.9% / 0.243 / 0.497 | 78.2% / 0.289 / 0.481 | 79.3% / 0.253 / 0.423 | 80.5% / 0.241 / 0.412 |
+
+S3 uses the owner-set width, which was derived from these same four cycles, so its historical rows are not fully out of sample.
+
+### 6.5 What the run shows
+
+1. **Uncertainty is now honest.**
+   - S3 is the first version where the actual statewide vote sits inside the forecast's 80% band for every party.
+   - 2026 log loss falls from 1.15 to 0.83, about 28%, and Brier from 0.59 to 0.49.
+   - The central seat count is still far from the result (Coalition 42 against 74), because the shared polling miss remains. That is by design: no correction was tuned to 2026.
+2. **The Greens and "Other" problem is fixed.**
+   - Assembly Greens go from 3.1 to 9.3 seats against 9 actual.
+   - In the Council, "Other" goes from 3.8 seats to 0.0 against 0, and Greens from 3.4 to 6.0 against 9. Council seat MAE falls from 3.3 to 2.0.
+3. **A new error appeared: the flow model is too kind to Labor in Labor-v-Coalition seats.**
+   - With the actual statewide vote, S1–S3 give Labor 15–18 seats against 3, where S0 gave 11.
+   - The cause is One Nation preferences. The 2025 federal flows the model learned from send ONP voters to the Coalition over Labor at 0.68 (raw AEC figure 0.75). The 2026 state count observed about 0.91.
+   - A one-dimensional model also cannot let left-leaning voters favour the Liberals over One Nation more strongly than its geometry allows.
+   - S1's two-candidate error still improves, from 5.9 to 5.5pp, because the Greens contests are now right.
+4. **History:** on two-party-era cycles the stages leave accuracy roughly unchanged. 2022 loses about 3 points of winner accuracy, while 2022 log loss improves from 0.50 to 0.41.
+
+### 6.6 Recommended next changes (not yet run; each needs its own frozen test)
+
+- **One Nation preference flows:** use evidence from state elections and by-elections where One Nation polled strongly, for example the 2024 Queensland state count, instead of federal Victorian tables alone. Fit the flows by final-pair type, not on one dimension. Validate on the 2025 federal Victorian division-level distributions.
+- **Shared polling bias:** keep the width. Separately, test whether a prior on the direction of the error is justified, such as a late swing against a long-serving government. That would have to be tested across Australian state elections, not on 2026.
+- **Historical poll records:** they hold three to seven polls per cycle, so half-life and trend cannot be tuned meaningfully. Rebuild them before relying on S3's recency settings.
+
+**Reproduce:**
+
+- **Phase-2 diagnosis:** set `VIC_EVE_STAGE`, run `model/scripts/postelection_2026/stage_eve_inputs.sh`, then `diagnose.py`, `polls.py`, `flows.py` and `regions.py` in that folder.
+- **Staged run:** `python3 model/scripts/staged_run.py --years 2010 2014 2018 2022 --stages S0 S1 S2 S3 --poll-sd ALP=2.3,LIB_NAT=2.7,ONP=3.0,GRN=2.0,OTH_IND=1.5`, then the same with `--years 2026 --stages S0 S1 S2 S3 S4`.
