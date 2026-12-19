@@ -1,0 +1,94 @@
+district,slug,formal_votes,informal_votes,total_votes,enrolment
+Albury,albury,49788,1795,51583,59834
+Auburn,auburn,46853,3286,50139,59152
+Badgerys Creek,badgerys-creek,52078,2072,54150,60267
+Ballina,ballina,47739,1455,49194,58971
+Balmain,balmain,49997,820,50817,58785
+Bankstown,bankstown,45888,3267,49155,59280
+Barwon,barwon,43837,1384,45221,53735
+Bathurst,bathurst,52399,1400,53799,59476
+Bega,bega,51684,1495,53179,59759
+Blacktown,blacktown,48748,2123,50871,58584
+Blue Mountains,blue-mountains,53056,1143,54199,59088
+Cabramatta,cabramatta,51329,3005,54334,61468
+Camden,camden,54072,2056,56128,61874
+Campbelltown,campbelltown,47728,2358,50086,58129
+Canterbury,canterbury,48283,2386,50669,58548
+Castle Hill,castle-hill,53427,1300,54727,60394
+Cessnock,cessnock,52781,2231,55012,62098
+Charlestown,charlestown,52981,1632,54613,60974
+Clarence,clarence,48933,1911,50844,57265
+Coffs Harbour,coffs-harbour,49229,1416,50645,57830
+Coogee,coogee,49004,930,49934,59486
+Cootamundra,cootamundra,48848,1143,49991,56016
+Cronulla,cronulla,52612,1251,53863,58926
+Davidson,davidson,53319,1196,54515,59865
+Drummoyne,drummoyne,51639,1177,52816,58939
+Dubbo,dubbo,49544,1595,51139,57922
+East Hills,east-hills,50393,2544,52937,59684
+Epping,epping,51985,1279,53264,58728
+Fairfield,fairfield,47598,3625,51223,60115
+Gosford,gosford,49018,1524,50542,58134
+Goulburn,goulburn,50775,1553,52328,57607
+Granville,granville,48687,3074,51761,62236
+Hawkesbury,hawkesbury,53179,2368,55547,61167
+Heathcote,heathcote,52723,1317,54040,58415
+Heffron,heffron,45171,1328,46499,56304
+Holsworthy,holsworthy,48791,2182,50973,58054
+Hornsby,hornsby,54166,1308,55474,60291
+Keira,keira,50026,1589,51615,57630
+Kellyville,kellyville,53193,1273,54466,58999
+Kiama,kiama,52371,1678,54049,60174
+Kogarah,kogarah,50993,2145,53138,59593
+Lake Macquarie,lake-macquarie,50609,1386,51995,59020
+Lane Cove,lane-cove,52060,1026,53086,58580
+Leppington,leppington,50666,2640,53306,60776
+Lismore,lismore,48686,1312,49998,57384
+Liverpool,liverpool,48065,3047,51112,60552
+Londonderry,londonderry,51725,2061,53786,61482
+Macquarie Fields,macquarie-fields,49194,2266,51460,59641
+Maitland,maitland,51633,1890,53523,60409
+Manly,manly,52825,1189,54014,61062
+Maroubra,maroubra,49789,1516,51305,59449
+Miranda,miranda,52864,1601,54465,59774
+Monaro,monaro,50856,1313,52169,59514
+Mount Druitt,mount-druitt,48746,2759,51505,62334
+Murray,murray,49415,1631,51046,59138
+Myall Lakes,myall-lakes,52686,1786,54472,61336
+Newcastle,newcastle,50736,1162,51898,59443
+Newtown,newtown,49502,769,50271,59588
+North Shore,north-shore,48177,945,49122,56443
+Northern Tablelands,northern-tablelands,49655,1039,50694,57880
+Oatley,oatley,50196,1625,51821,57351
+Orange,orange,50518,1377,51895,57960
+Oxley,oxley,52608,1880,54488,62816
+Parramatta,parramatta,48281,1519,49800,57995
+Penrith,penrith,50344,2047,52391,59658
+Pittwater,pittwater,49511,1139,50650,56181
+Port Macquarie,port-macquarie,53330,1559,54889,61078
+Port Stephens,port-stephens,52161,1511,53672,60278
+Prospect,prospect,49699,2375,52074,58840
+Riverstone,riverstone,55575,1793,57368,63427
+Rockdale,rockdale,47071,2378,49449,56797
+Ryde,ryde,53840,1441,55281,61829
+Shellharbour,shellharbour,52395,2049,54444,60799
+South Coast,south-coast,51285,1797,53082,60624
+Strathfield,strathfield,50618,1495,52113,58791
+Summer Hill,summer-hill,49758,1277,51035,57642
+Swansea,swansea,52167,2010,54177,60916
+Sydney,sydney,48740,900,49640,62489
+Tamworth,tamworth,52875,1374,54249,60747
+Terrigal,terrigal,50470,1270,51740,58056
+The Entrance,the-entrance,49191,1688,50879,58657
+Tweed,tweed,46690,1777,48467,57646
+Upper Hunter,upper-hunter,53660,1871,55531,62282
+Vaucluse,vaucluse,48263,1055,49318,59352
+Wagga Wagga,wagga-wagga,49310,1721,51031,57413
+Wahroonga,wahroonga,52959,1116,54075,59086
+Wakehurst,wakehurst,51334,1353,52687,58085
+Wallsend,wallsend,51808,1365,53173,60138
+Willoughby,willoughby,52830,1014,53844,60285
+Winston Hills,winston-hills,53212,1813,55025,61457
+Wollondilly,wollondilly,52369,1698,54067,59758
+Wollongong,wollongong,49062,2011,51073,58845
+Wyong,wyong,47046,1968,49014,56809
