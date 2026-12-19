@@ -60,6 +60,42 @@ The NSW rules file pairs each state election with the federal election before it
 
 Rows that don't sum to 100 are listed in each row's `notes`, or in the PR. None was altered.
 
+## ABS 2021 Census, district profiles on the 2023 boundaries
+
+Built 19 December 2026 by `model/scripts/build_nsw_census_profiles.py`; loaded by `elections_engine.jurisdictions.nsw.census`.
+
+Source: Australian Bureau of Statistics, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). These files re-aggregate ABS data; ABS does not endorse this project. The 2021 Census is the latest available (2026 Census results are not yet released).
+
+| Input (www.abs.gov.au) | Use |
+|---|---|
+| 2021 Census GCP DataPack, SA1 for NSW (`2021_GCP_SA1_for_NSW_short-header.zip`) | All Census counts |
+| 2021 Census GCP DataPack, NSW state (`2021_GCP_STE_for_NSW_short-header.zip`) | Reconciliation and median check |
+| Mesh Block Counts, 2021 (released 28 June 2022) | Persons and dwellings per mesh block, for splitting SA1s |
+| ASGS Edition 3 allocation files `MB_2021_AUST`, `SED_2025_AUST` (checked against `SED_2022_AUST` and `SED_2024_AUST`) | Mesh block to SA1, and mesh block to district |
+
+URLs and SHA-256 of every download are in `census/2021/manifest.json`.
+
+**Why not ABS's own district tables:** ABS's 2021 Census tables by state electoral division use the 2021 ASGS districts, which in NSW predate the 2021 redistribution. ABS's later SED editions (2022, 2024, 2025) carry the 2023 districts; for NSW the three are identical, and their 93 names match NSWEC's 2023 list exactly.
+
+**Method:**
+- Each 2021 mesh block is assigned to its 2023 district.
+- Each SA1 is split in proportion to its mesh blocks' Census counts: persons usually resident for person tables, dwellings for the household and dwelling tables (G33, G35, G36, G37). Only 115 of 19,750 SA1s cross a district boundary.
+- SA1 cells are multiplied by those weights and summed. Medians are interpolated within the published bins.
+
+**Files** in `census/2021/`:
+- `district_profiles.csv`: 93 rows, 74 model variables. Shares are of stated responses (not-stated excluded); `unemployment_rate` and `participation_rate` follow ABS definitions; adult age bands are shares of persons 18+.
+- `district_counts.csv`: the allocated counts behind every share (fractional where an SA1 is split), so other denominators can be used.
+- `sa1_to_district_2023.csv`: SA1 to district weights, for any other SA1 data.
+- `manifest.json`: sources, hashes, method and the reconciliation for every count.
+
+**Checks** (in `model/tests/test_nsw_census.py`):
+- 93 districts; names, slugs and enrolment line up with the NSWEC 2023 files.
+- SA1 weights sum to 1; districts plus the two non-district ABS areas (migratory and no usual address, 11,371 persons) equal the sum of every SA1 cell.
+- Main totals match ABS's published NSW figures within 0.01%: persons 8,061,089 (ABS 8,072,163), citizens, born overseas, labour force, religion, degrees, dwellings and tenure.
+- Interpolated NSW medians equal ABS's published ones: age 39, personal income $813 a week, household income $1,829.
+
+**Known limit:** ABS perturbs every SA1 cell, and summing small cells loses a little. Small groups therefore come out 1–6% below the state total: for example Filipino/Tagalog speakers −5.0%, Judaism −5.7%, Italian speakers −4.6%, social housing −4.3%, born in Lebanon −3.4%. The shortfall is larger where a group is sparse, so the districts where a group is concentrated are least affected. The profiles are not rescaled; `manifest.json` gives the gap for every count.
+
 ## Legislative Council and by-elections (PR 5)
 
 All from the NSWEC Virtual Tally Room (`pastvtr.elections.nsw.gov.au`), CC BY 4.0, "© State of New South Wales through the NSW Electoral Commission". Read 19 December 2026.
@@ -75,5 +111,4 @@ Checks: group totals equal formal votes; quota equals formal/22 + 1 and the prin
 
 ## Not yet collected
 
-- **ABS district profiles** (Census by state electoral district): the ABS site is not reachable from the build environment's shell. Planned with the PR 4 covariates.
 - **NSWEC 2027 nominations:** not yet published.

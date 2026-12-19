@@ -1,0 +1,647 @@
+{
+  "built": "2026-12-19",
+  "census": "2021 Census of Population and Housing (place of usual residence)",
+  "boundaries": "NSW Legislative Assembly districts, 2021 redistribution (used at the 2023 election)",
+  "licence": "CC BY 4.0. Source: Australian Bureau of Statistics. Derived (re-aggregated) by this project; ABS does not endorse it.",
+  "sources": {
+    "sed_2025": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2025_AUST.xlsx",
+      "file": "SED_2025_AUST.xlsx",
+      "description": "ASGS Edition 3 non-ABS structures: MB 2021 to SED 2025 allocation file",
+      "sha256": "f2ba7d1102b6c57844921a64feb9fcbb56ba66d20fde2ad4a7eb186cfb1ae032",
+      "bytes": 14730304
+    },
+    "sed_2024": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2024_AUST.xlsx",
+      "file": "SED_2024_AUST.xlsx",
+      "description": "MB 2021 to SED 2024 allocation file (check only)",
+      "sha256": "d7bb5b2338f4dd87d2779276272334d5df382d9df41f9a86cf3cd402cd9530ad",
+      "bytes": 18501687
+    },
+    "sed_2022": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2022_AUST.xlsx",
+      "file": "SED_2022_AUST.xlsx",
+      "description": "MB 2021 to SED 2022 allocation file (check only)",
+      "sha256": "a2a6e2463933175086d95f6c91e0067e358cb090d9c757611a9d0a920f97a918",
+      "bytes": 16438846
+    },
+    "mb_2021": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/MB_2021_AUST.xlsx",
+      "file": "MB_2021_AUST.xlsx",
+      "description": "ASGS Edition 3 main structure: MB 2021 to SA1 2021",
+      "sha256": "cbfe8b98ed17c3be994f5635bd5fd4cc721b6f798d14f583c41a32c6b6973884",
+      "bytes": 35322985
+    },
+    "mb_counts": {
+      "url": "https://www.abs.gov.au/census/guide-census-data/mesh-block-counts/2021/Mesh%20Block%20Counts%2C%202021.xlsx",
+      "file": "Mesh_Block_Counts_2021.xlsx",
+      "description": "2021 Census mesh block counts (persons usually resident, dwellings), released 28 June 2022",
+      "sha256": "1ab520c2ff0e07ca88729258c30ee9f7a7133df113a81bac94812582f3b540a3",
+      "bytes": 15147466
+    },
+    "gcp_sa1": {
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SA1_for_NSW_short-header.zip",
+      "file": "2021_GCP_SA1_for_NSW_short-header.zip",
+      "description": "2021 Census General Community Profile DataPack, SA1 for NSW (release 2, Jan 2023 build)",
+      "sha256": "c33220ea825e8849affc2024f97fd4c3cdb2d8bdd7431f2c91f6c3ce7965ca93",
+      "bytes": 124600647
+    },
+    "gcp_ste": {
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_STE_for_NSW_short-header.zip",
+      "file": "2021_GCP_STE_for_NSW_short-header.zip",
+      "description": "2021 Census General Community Profile DataPack, state total for NSW",
+      "sha256": "18e3f0b3d5124612b35bc95481c87b22d2e2805e93cbd083d81e4a2bf626b790",
+      "bytes": 4452123
+    }
+  },
+  "method": {
+    "allocation": "MB 2021 -> SED 2025 (identical to SED 2022/2024 for NSW); SA1 split by MB persons (person tables) or MB dwellings (tables G33, G35, G36, G37)",
+    "sa1_count": 19750,
+    "sa1_split_across_districts": 115,
+    "medians": "linear interpolation within the published bins; ABS medians use unbinned data",
+    "median_method_check_nsw": {
+      "median_age": {
+        "interpolated": 39.0,
+        "abs_published": 39.0
+      },
+      "median_personal_income_weekly": {
+        "interpolated": 813,
+        "abs_published": 813.0
+      },
+      "median_household_income_weekly": {
+        "interpolated": 1829,
+        "abs_published": 1829.0
+      }
+    },
+    "perturbation": "ABS perturbs every cell, so summed SA1 cells differ slightly from the published state total"
+  },
+  "reconciliation": {
+    "persons": {
+      "districts": 8061088.6,
+      "all_sa1": 8072460.0,
+      "abs_nsw_total": 8072163.0,
+      "non_district": 11371.4,
+      "sa1_vs_state_pct": 0.004
+    },
+    "indigenous": {
+      "districts": 275488.7,
+      "all_sa1": 276725.0,
+      "abs_nsw_total": 278043.0,
+      "non_district": 1236.3,
+      "sa1_vs_state_pct": -0.474
+    },
+    "born_australia": {
+      "districts": 5271742.4,
+      "all_sa1": 5277654.0,
+      "abs_nsw_total": 5277591.0,
+      "non_district": 5911.6,
+      "sa1_vs_state_pct": 0.001
+    },
+    "born_overseas": {
+      "districts": 2365075.8,
+      "all_sa1": 2366984.0,
+      "abs_nsw_total": 2366948.0,
+      "non_district": 1908.2,
+      "sa1_vs_state_pct": 0.002
+    },
+    "born_china": {
+      "districts": 245283.0,
+      "all_sa1": 245369.0,
+      "abs_nsw_total": 247595.0,
+      "non_district": 86.0,
+      "sa1_vs_state_pct": -0.899
+    },
+    "born_india": {
+      "districts": 206527.9,
+      "all_sa1": 206606.0,
+      "abs_nsw_total": 208962.0,
+      "non_district": 78.1,
+      "sa1_vs_state_pct": -1.127
+    },
+    "born_england": {
+      "districts": 229919.2,
+      "all_sa1": 230237.0,
+      "abs_nsw_total": 231385.0,
+      "non_district": 317.8,
+      "sa1_vs_state_pct": -0.496
+    },
+    "born_new_zealand": {
+      "districts": 116736.1,
+      "all_sa1": 116930.0,
+      "abs_nsw_total": 118527.0,
+      "non_district": 193.9,
+      "sa1_vs_state_pct": -1.347
+    },
+    "born_vietnam": {
+      "districts": 95964.0,
+      "all_sa1": 95998.0,
+      "abs_nsw_total": 97995.0,
+      "non_district": 34.0,
+      "sa1_vs_state_pct": -2.038
+    },
+    "born_philippines": {
+      "districts": 103904.1,
+      "all_sa1": 103954.0,
+      "abs_nsw_total": 106930.0,
+      "non_district": 49.9,
+      "sa1_vs_state_pct": -2.783
+    },
+    "born_lebanon": {
+      "districts": 61091.1,
+      "all_sa1": 61111.0,
+      "abs_nsw_total": 63293.0,
+      "non_district": 19.9,
+      "sa1_vs_state_pct": -3.447
+    },
+    "born_iraq": {
+      "districts": 53814.0,
+      "all_sa1": 53824.0,
+      "abs_nsw_total": 55353.0,
+      "non_district": 10.0,
+      "sa1_vs_state_pct": -2.762
+    },
+    "born_nepal": {
+      "districts": 64076.0,
+      "all_sa1": 64093.0,
+      "abs_nsw_total": 64946.0,
+      "non_district": 17.0,
+      "sa1_vs_state_pct": -1.313
+    },
+    "citizens": {
+      "districts": 6749338.0,
+      "all_sa1": 6755907.0,
+      "abs_nsw_total": 6756031.0,
+      "non_district": 6569.0,
+      "sa1_vs_state_pct": -0.002
+    },
+    "lang_english_only": {
+      "districts": 5451500.9,
+      "all_sa1": 5457918.0,
+      "abs_nsw_total": 5457982.0,
+      "non_district": 6417.1,
+      "sa1_vs_state_pct": -0.001
+    },
+    "lang_other": {
+      "districts": 2144892.7,
+      "all_sa1": 2146043.0,
+      "abs_nsw_total": 2146080.0,
+      "non_district": 1150.3,
+      "sa1_vs_state_pct": -0.002
+    },
+    "lang_mandarin": {
+      "districts": 268813.0,
+      "all_sa1": 268965.0,
+      "abs_nsw_total": 270685.0,
+      "non_district": 152.0,
+      "sa1_vs_state_pct": -0.635
+    },
+    "lang_cantonese": {
+      "districts": 147368.8,
+      "all_sa1": 147420.0,
+      "abs_nsw_total": 148943.0,
+      "non_district": 51.2,
+      "sa1_vs_state_pct": -1.023
+    },
+    "lang_arabic": {
+      "districts": 225317.1,
+      "all_sa1": 225407.0,
+      "abs_nsw_total": 227243.0,
+      "non_district": 89.9,
+      "sa1_vs_state_pct": -0.808
+    },
+    "lang_vietnamese": {
+      "districts": 116017.0,
+      "all_sa1": 116056.0,
+      "abs_nsw_total": 117907.0,
+      "non_district": 39.0,
+      "sa1_vs_state_pct": -1.57
+    },
+    "lang_hindi": {
+      "districts": 78581.9,
+      "all_sa1": 78612.0,
+      "abs_nsw_total": 80051.0,
+      "non_district": 30.1,
+      "sa1_vs_state_pct": -1.798
+    },
+    "lang_punjabi": {
+      "districts": 52718.9,
+      "all_sa1": 52731.0,
+      "abs_nsw_total": 53460.0,
+      "non_district": 12.1,
+      "sa1_vs_state_pct": -1.364
+    },
+    "lang_nepali": {
+      "districts": 67329.0,
+      "all_sa1": 67343.0,
+      "abs_nsw_total": 68148.0,
+      "non_district": 14.0,
+      "sa1_vs_state_pct": -1.181
+    },
+    "lang_greek": {
+      "districts": 76007.9,
+      "all_sa1": 76045.0,
+      "abs_nsw_total": 78691.0,
+      "non_district": 37.1,
+      "sa1_vs_state_pct": -3.363
+    },
+    "lang_italian": {
+      "districts": 61072.9,
+      "all_sa1": 61098.0,
+      "abs_nsw_total": 64039.0,
+      "non_district": 25.1,
+      "sa1_vs_state_pct": -4.593
+    },
+    "lang_korean": {
+      "districts": 60979.9,
+      "all_sa1": 61004.0,
+      "abs_nsw_total": 62319.0,
+      "non_district": 24.1,
+      "sa1_vs_state_pct": -2.11
+    },
+    "lang_filipino_tagalog": {
+      "districts": 78300.0,
+      "all_sa1": 78328.0,
+      "abs_nsw_total": 82469.0,
+      "non_district": 28.0,
+      "sa1_vs_state_pct": -5.021
+    },
+    "rel_total": {
+      "districts": 8061088.6,
+      "all_sa1": 8072460.0,
+      "abs_nsw_total": 8072163.0,
+      "non_district": 11371.4,
+      "sa1_vs_state_pct": 0.004
+    },
+    "rel_not_stated": {
+      "districts": 570245.0,
+      "all_sa1": 574358.0,
+      "abs_nsw_total": 574690.0,
+      "non_district": 4113.0,
+      "sa1_vs_state_pct": -0.058
+    },
+    "rel_christian": {
+      "districts": 3841149.3,
+      "all_sa1": 3844213.0,
+      "abs_nsw_total": 3844453.0,
+      "non_district": 3063.7,
+      "sa1_vs_state_pct": -0.006
+    },
+    "rel_catholic": {
+      "districts": 1806184.1,
+      "all_sa1": 1807398.0,
+      "abs_nsw_total": 1807730.0,
+      "non_district": 1213.9,
+      "sa1_vs_state_pct": -0.018
+    },
+    "rel_anglican": {
+      "districts": 959374.1,
+      "all_sa1": 960272.0,
+      "abs_nsw_total": 960305.0,
+      "non_district": 897.9,
+      "sa1_vs_state_pct": -0.003
+    },
+    "rel_orthodox": {
+      "districts": 229497.9,
+      "all_sa1": 229603.0,
+      "abs_nsw_total": 232816.0,
+      "non_district": 105.1,
+      "sa1_vs_state_pct": -1.38
+    },
+    "rel_pentecostal": {
+      "districts": 69192.1,
+      "all_sa1": 69262.0,
+      "abs_nsw_total": 71624.0,
+      "non_district": 69.9,
+      "sa1_vs_state_pct": -3.298
+    },
+    "rel_islam": {
+      "districts": 347627.9,
+      "all_sa1": 347791.0,
+      "abs_nsw_total": 349240.0,
+      "non_district": 163.1,
+      "sa1_vs_state_pct": -0.415
+    },
+    "rel_hinduism": {
+      "districts": 271865.7,
+      "all_sa1": 271930.0,
+      "abs_nsw_total": 273780.0,
+      "non_district": 64.3,
+      "sa1_vs_state_pct": -0.676
+    },
+    "rel_buddhism": {
+      "districts": 220497.9,
+      "all_sa1": 220632.0,
+      "abs_nsw_total": 222770.0,
+      "non_district": 134.1,
+      "sa1_vs_state_pct": -0.96
+    },
+    "rel_judaism": {
+      "districts": 37945.0,
+      "all_sa1": 37961.0,
+      "abs_nsw_total": 40249.0,
+      "non_district": 16.0,
+      "sa1_vs_state_pct": -5.685
+    },
+    "rel_sikhism": {
+      "districts": 46119.0,
+      "all_sa1": 46125.0,
+      "abs_nsw_total": 47165.0,
+      "non_district": 6.0,
+      "sa1_vs_state_pct": -2.205
+    },
+    "rel_none_secular": {
+      "districts": 2675952.9,
+      "all_sa1": 2679689.0,
+      "abs_nsw_total": 2679783.0,
+      "non_district": 3736.1,
+      "sa1_vs_state_pct": -0.004
+    },
+    "school_yr12": {
+      "districts": 3753557.1,
+      "all_sa1": 3756877.0,
+      "abs_nsw_total": 3757045.0,
+      "non_district": 3319.9,
+      "sa1_vs_state_pct": -0.004
+    },
+    "school_left_stated": {
+      "districts": 6150394.2,
+      "all_sa1": 6157106.0,
+      "abs_nsw_total": 6161416.0,
+      "non_district": 6711.8,
+      "sa1_vs_state_pct": -0.07
+    },
+    "persons_15_plus": {
+      "districts": 6591877.0,
+      "all_sa1": 6601989.0,
+      "abs_nsw_total": 6602157.0,
+      "non_district": 10112.0,
+      "sa1_vs_state_pct": -0.003
+    },
+    "qual_postgrad": {
+      "districts": 484892.0,
+      "all_sa1": 485219.0,
+      "abs_nsw_total": 485845.0,
+      "non_district": 327.0,
+      "sa1_vs_state_pct": -0.129
+    },
+    "qual_graddip": {
+      "districts": 134428.4,
+      "all_sa1": 134537.0,
+      "abs_nsw_total": 135609.0,
+      "non_district": 108.6,
+      "sa1_vs_state_pct": -0.791
+    },
+    "qual_bachelor": {
+      "districts": 1216037.2,
+      "all_sa1": 1217006.0,
+      "abs_nsw_total": 1217048.0,
+      "non_district": 968.8,
+      "sa1_vs_state_pct": -0.003
+    },
+    "qual_adv_diploma": {
+      "districts": 615542.3,
+      "all_sa1": 616156.0,
+      "abs_nsw_total": 616322.0,
+      "non_district": 613.7,
+      "sa1_vs_state_pct": -0.027
+    },
+    "qual_cert_3_4": {
+      "districts": 987030.6,
+      "all_sa1": 988357.0,
+      "abs_nsw_total": 988847.0,
+      "non_district": 1326.4,
+      "sa1_vs_state_pct": -0.05
+    },
+    "lf_employed_full_time": {
+      "districts": 2134756.4,
+      "all_sa1": 2135985.0,
+      "abs_nsw_total": 2136610.0,
+      "non_district": 1228.6,
+      "sa1_vs_state_pct": -0.029
+    },
+    "lf_employed_part_time": {
+      "districts": 1150466.0,
+      "all_sa1": 1151376.0,
+      "abs_nsw_total": 1151660.0,
+      "non_district": 910.0,
+      "sa1_vs_state_pct": -0.025
+    },
+    "lf_unemployed": {
+      "districts": 188230.3,
+      "all_sa1": 188877.0,
+      "abs_nsw_total": 189852.0,
+      "non_district": 646.7,
+      "sa1_vs_state_pct": -0.514
+    },
+    "lf_labour_force": {
+      "districts": 3870813.8,
+      "all_sa1": 3873975.0,
+      "abs_nsw_total": 3874012.0,
+      "non_district": 3161.2,
+      "sa1_vs_state_pct": -0.001
+    },
+    "lf_not_in_labour_force": {
+      "districts": 2337463.0,
+      "all_sa1": 2341093.0,
+      "abs_nsw_total": 2341417.0,
+      "non_district": 3630.0,
+      "sa1_vs_state_pct": -0.014
+    },
+    "occ_managers": {
+      "districts": 536223.1,
+      "all_sa1": 536457.0,
+      "abs_nsw_total": 536820.0,
+      "non_district": 233.9,
+      "sa1_vs_state_pct": -0.068
+    },
+    "occ_professionals": {
+      "districts": 952022.2,
+      "all_sa1": 952522.0,
+      "abs_nsw_total": 952131.0,
+      "non_district": 499.8,
+      "sa1_vs_state_pct": 0.041
+    },
+    "occ_technicians_trades": {
+      "districts": 436217.2,
+      "all_sa1": 436496.0,
+      "abs_nsw_total": 436589.0,
+      "non_district": 278.8,
+      "sa1_vs_state_pct": -0.021
+    },
+    "occ_community_personal": {
+      "districts": 389228.3,
+      "all_sa1": 389562.0,
+      "abs_nsw_total": 390779.0,
+      "non_district": 333.7,
+      "sa1_vs_state_pct": -0.311
+    },
+    "occ_clerical_admin": {
+      "districts": 479949.0,
+      "all_sa1": 480185.0,
+      "abs_nsw_total": 480612.0,
+      "non_district": 236.0,
+      "sa1_vs_state_pct": -0.089
+    },
+    "occ_sales": {
+      "districts": 294460.2,
+      "all_sa1": 294631.0,
+      "abs_nsw_total": 294889.0,
+      "non_district": 170.8,
+      "sa1_vs_state_pct": -0.087
+    },
+    "occ_machinery_drivers": {
+      "districts": 221420.7,
+      "all_sa1": 221674.0,
+      "abs_nsw_total": 222186.0,
+      "non_district": 253.3,
+      "sa1_vs_state_pct": -0.23
+    },
+    "occ_labourers": {
+      "districts": 299939.8,
+      "all_sa1": 300359.0,
+      "abs_nsw_total": 300966.0,
+      "non_district": 419.2,
+      "sa1_vs_state_pct": -0.202
+    },
+    "occ_not_stated": {
+      "districts": 66300.9,
+      "all_sa1": 66378.0,
+      "abs_nsw_total": 69202.0,
+      "non_district": 77.1,
+      "sa1_vs_state_pct": -4.081
+    },
+    "occ_total": {
+      "districts": 3681693.9,
+      "all_sa1": 3684205.0,
+      "abs_nsw_total": 3684158.0,
+      "non_district": 2511.1,
+      "sa1_vs_state_pct": 0.001
+    },
+    "moved_5yr_same": {
+      "districts": 4094968.3,
+      "all_sa1": 4096154.0,
+      "abs_nsw_total": 4095964.0,
+      "non_district": 1185.7,
+      "sa1_vs_state_pct": 0.005
+    },
+    "moved_5yr_different": {
+      "districts": 3027920.0,
+      "all_sa1": 3033802.0,
+      "abs_nsw_total": 3034744.0,
+      "non_district": 5882.0,
+      "sa1_vs_state_pct": -0.031
+    },
+    "families_total": {
+      "districts": 6305669.7,
+      "all_sa1": 6305670.0,
+      "abs_nsw_total": 6305492.0,
+      "non_district": 0.3,
+      "sa1_vs_state_pct": 0.003
+    },
+    "families_one_parent": {
+      "districts": 882921.6,
+      "all_sa1": 882921.0,
+      "abs_nsw_total": 883161.0,
+      "non_district": -0.6,
+      "sa1_vs_state_pct": -0.027
+    },
+    "families_couple_children_u15": {
+      "districts": 2633717.9,
+      "all_sa1": 2633718.0,
+      "abs_nsw_total": 2634236.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.02
+    },
+    "opd_dwellings": {
+      "districts": 2900218.9,
+      "all_sa1": 2900219.0,
+      "abs_nsw_total": 2900468.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.009
+    },
+    "opd_persons": {
+      "districts": 7527227.1,
+      "all_sa1": 7527227.0,
+      "abs_nsw_total": 7527325.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -0.001
+    },
+    "opd_flat_apartment": {
+      "districts": 627799.9,
+      "all_sa1": 627800.0,
+      "abs_nsw_total": 630030.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.354
+    },
+    "hh_total": {
+      "districts": 2900218.9,
+      "all_sa1": 2900219.0,
+      "abs_nsw_total": 2900468.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.009
+    },
+    "hh_lone_person": {
+      "districts": 723554.4,
+      "all_sa1": 723554.0,
+      "abs_nsw_total": 723716.0,
+      "non_district": -0.4,
+      "sa1_vs_state_pct": -0.022
+    },
+    "ten_owned_outright": {
+      "districts": 914347.1,
+      "all_sa1": 914347.0,
+      "abs_nsw_total": 914537.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -0.021
+    },
+    "ten_mortgage": {
+      "districts": 942390.8,
+      "all_sa1": 942391.0,
+      "abs_nsw_total": 942804.0,
+      "non_district": 0.2,
+      "sa1_vs_state_pct": -0.044
+    },
+    "ten_rented": {
+      "districts": 944519.1,
+      "all_sa1": 944519.0,
+      "abs_nsw_total": 944585.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -0.007
+    },
+    "ten_social_housing": {
+      "districts": 115554.0,
+      "all_sa1": 115554.0,
+      "abs_nsw_total": 120787.0,
+      "non_district": 0.0,
+      "sa1_vs_state_pct": -4.332
+    },
+    "ten_total": {
+      "districts": 2900218.9,
+      "all_sa1": 2900219.0,
+      "abs_nsw_total": 2900468.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.009
+    },
+    "ten_not_stated": {
+      "districts": 37647.9,
+      "all_sa1": 37648.0,
+      "abs_nsw_total": 42613.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -11.651
+    },
+    "hhinc_not_fully_stated": {
+      "districts": 177740.3,
+      "all_sa1": 177740.0,
+      "abs_nsw_total": 182539.0,
+      "non_district": -0.3,
+      "sa1_vs_state_pct": -2.629
+    },
+    "hhinc_total": {
+      "districts": 2900218.9,
+      "all_sa1": 2900219.0,
+      "abs_nsw_total": 2900468.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.009
+    }
+  }
+}
