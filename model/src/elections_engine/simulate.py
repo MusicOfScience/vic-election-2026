@@ -228,6 +228,15 @@ def simulate(cyc: Cycle, cfg: dict, *, sims: int = 2000, seed: int = 20260826, o
     for f, beta in (sp.get("incumbency") or {}).items():
         if f in fam:
             inc[:, fam.index(f)] = beta * (d.incumbent.to_numpy() == f)
+    # Personal vote: in seats a family holds, its share follows only ``retention`` of the
+    # statewide log change (1 = full swing, the default; used for sitting independents).
+    pv = []
+    for pf, rho in (sp.get("personal_vote") or {}).items():
+        if pf in fam:
+            j = fam.index(pf)
+            w_ = d.enrolled_electors.to_numpy(float)
+            anchor_j = float((d[pf].to_numpy(float) * w_).sum() / w_.sum())
+            pv.append((j, (d.incumbent.to_numpy() == pf).astype(float), 1.0 - float(rho), np.log(anchor_j)))
     regions = sorted(d.region_name.unique()); ri = {r: i for i, r in enumerate(regions)}
     dr = d.region_name.map(ri).to_numpy()
     count = cfg.get("count", {"mode": "family"})
@@ -248,6 +257,8 @@ def simulate(cyc: Cycle, cfg: dict, *, sims: int = 2000, seed: int = 20260826, o
         st = draws[s]
         lg = (np.log(np.clip(st, 1e-6, None)) + lp + inc
               + rng.normal(0, 1, (len(regions), F))[dr] * rsd + rng.normal(0, 1, (D, F)) * dsd)
+        for j, held, k, log_anchor in pv:
+            lg[:, j] += held * k * (log_anchor - np.log(max(st[j], 1e-6)))
         if mask is not None:
             lg = np.where(mask, lg, -np.inf)
         pr = np.exp(lg - lg.max(axis=1, keepdims=True)); pr /= pr.sum(axis=1, keepdims=True)
