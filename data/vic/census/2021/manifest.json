@@ -1,0 +1,647 @@
+{
+  "built": "2026-12-20",
+  "census": "2021 Census of Population and Housing (place of usual residence)",
+  "boundaries": "VIC Legislative Assembly districts, 2021 redistribution (used at the 2022 and 2026 elections)",
+  "licence": "CC BY 4.0. Source: Australian Bureau of Statistics. Derived (re-aggregated) by this project; ABS does not endorse it.",
+  "sources": {
+    "sed_2025": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2025_AUST.xlsx",
+      "file": "SED_2025_AUST.xlsx",
+      "description": "ASGS Edition 3 non-ABS structures: MB 2021 to SED 2025 allocation file",
+      "sha256": "f2ba7d1102b6c57844921a64feb9fcbb56ba66d20fde2ad4a7eb186cfb1ae032",
+      "bytes": 14730304
+    },
+    "sed_2024": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2024_AUST.xlsx",
+      "file": "SED_2024_AUST.xlsx",
+      "description": "MB 2021 to SED 2024 allocation file (check only)",
+      "sha256": "d7bb5b2338f4dd87d2779276272334d5df382d9df41f9a86cf3cd402cd9530ad",
+      "bytes": 18501687
+    },
+    "sed_2022": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/SED_2022_AUST.xlsx",
+      "file": "SED_2022_AUST.xlsx",
+      "description": "MB 2021 to SED 2022 allocation file (check only)",
+      "sha256": "a2a6e2463933175086d95f6c91e0067e358cb090d9c757611a9d0a920f97a918",
+      "bytes": 16438846
+    },
+    "mb_2021": {
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/allocation-files/MB_2021_AUST.xlsx",
+      "file": "MB_2021_AUST.xlsx",
+      "description": "ASGS Edition 3 main structure: MB 2021 to SA1 2021",
+      "sha256": "cbfe8b98ed17c3be994f5635bd5fd4cc721b6f798d14f583c41a32c6b6973884",
+      "bytes": 35322985
+    },
+    "mb_counts": {
+      "url": "https://www.abs.gov.au/census/guide-census-data/mesh-block-counts/2021/Mesh%20Block%20Counts%2C%202021.xlsx",
+      "file": "Mesh_Block_Counts_2021.xlsx",
+      "description": "2021 Census mesh block counts (persons usually resident, dwellings), released 28 June 2022",
+      "sha256": "1ab520c2ff0e07ca88729258c30ee9f7a7133df113a81bac94812582f3b540a3",
+      "bytes": 15147466
+    },
+    "gcp_sa1": {
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SA1_for_VIC_short-header.zip",
+      "file": "2021_GCP_SA1_for_VIC_short-header.zip",
+      "description": "2021 Census General Community Profile DataPack, SA1 for VIC (release 2, Jan 2023 build)",
+      "sha256": "b0e95b691841b21bf6f6cfc9d9da4b1096576c07577492f486f54e5626875461",
+      "bytes": 101054207
+    },
+    "gcp_ste": {
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_STE_for_VIC_short-header.zip",
+      "file": "2021_GCP_STE_for_VIC_short-header.zip",
+      "description": "2021 Census General Community Profile DataPack, state total for VIC",
+      "sha256": "22079f57aae645dbb1044b86889e99624b0b82c9f5ffa1162296186283dba5c0",
+      "bytes": 4451062
+    }
+  },
+  "method": {
+    "allocation": "MB 2021 -> SED 2025 (identical to SED 2022/2024 for VIC); SA1 split by MB persons (person tables) or MB dwellings (tables G33, G35, G36, G37)",
+    "sa1_count": 15482,
+    "sa1_split_across_districts": 197,
+    "medians": "linear interpolation within the published bins; ABS medians use unbinned data",
+    "median_method_check_vic": {
+      "median_age": {
+        "interpolated": 38.4,
+        "abs_published": 38.0
+      },
+      "median_personal_income_weekly": {
+        "interpolated": 803,
+        "abs_published": 803.0
+      },
+      "median_household_income_weekly": {
+        "interpolated": 1759,
+        "abs_published": 1759.0
+      }
+    },
+    "perturbation": "ABS perturbs every cell, so summed SA1 cells differ slightly from the published state total"
+  },
+  "reconciliation": {
+    "persons": {
+      "districts": 6494199.8,
+      "all_sa1": 6503324.0,
+      "abs_vic_total": 6503491.0,
+      "non_district": 9124.2,
+      "sa1_vs_state_pct": -0.003
+    },
+    "indigenous": {
+      "districts": 62811.0,
+      "all_sa1": 63273.0,
+      "abs_vic_total": 65646.0,
+      "non_district": 462.0,
+      "sa1_vs_state_pct": -3.615
+    },
+    "born_australia": {
+      "districts": 4224162.7,
+      "all_sa1": 4228453.0,
+      "abs_vic_total": 4228686.0,
+      "non_district": 4290.3,
+      "sa1_vs_state_pct": -0.006
+    },
+    "born_overseas": {
+      "districts": 1950387.1,
+      "all_sa1": 1951780.0,
+      "abs_vic_total": 1951837.0,
+      "non_district": 1392.9,
+      "sa1_vs_state_pct": -0.003
+    },
+    "born_china": {
+      "districts": 169964.7,
+      "all_sa1": 170022.0,
+      "abs_vic_total": 171447.0,
+      "non_district": 57.3,
+      "sa1_vs_state_pct": -0.831
+    },
+    "born_india": {
+      "districts": 257159.9,
+      "all_sa1": 257250.0,
+      "abs_vic_total": 258193.0,
+      "non_district": 90.1,
+      "sa1_vs_state_pct": -0.365
+    },
+    "born_england": {
+      "districts": 173975.3,
+      "all_sa1": 174145.0,
+      "abs_vic_total": 174552.0,
+      "non_district": 169.7,
+      "sa1_vs_state_pct": -0.233
+    },
+    "born_new_zealand": {
+      "districts": 98229.6,
+      "all_sa1": 98387.0,
+      "abs_vic_total": 99344.0,
+      "non_district": 157.4,
+      "sa1_vs_state_pct": -0.963
+    },
+    "born_vietnam": {
+      "districts": 91565.0,
+      "all_sa1": 91603.0,
+      "abs_vic_total": 93598.0,
+      "non_district": 38.0,
+      "sa1_vs_state_pct": -2.131
+    },
+    "born_philippines": {
+      "districts": 65916.8,
+      "all_sa1": 65968.0,
+      "abs_vic_total": 68463.0,
+      "non_district": 51.2,
+      "sa1_vs_state_pct": -3.644
+    },
+    "born_lebanon": {
+      "districts": 16606.1,
+      "all_sa1": 16620.0,
+      "abs_vic_total": 18689.0,
+      "non_district": 13.9,
+      "sa1_vs_state_pct": -11.071
+    },
+    "born_iraq": {
+      "districts": 25293.0,
+      "all_sa1": 25304.0,
+      "abs_vic_total": 26083.0,
+      "non_district": 11.0,
+      "sa1_vs_state_pct": -2.987
+    },
+    "born_nepal": {
+      "districts": 19439.0,
+      "all_sa1": 19447.0,
+      "abs_vic_total": 20154.0,
+      "non_district": 8.0,
+      "sa1_vs_state_pct": -3.508
+    },
+    "citizens": {
+      "districts": 5385258.1,
+      "all_sa1": 5389955.0,
+      "abs_vic_total": 5389821.0,
+      "non_district": 4696.9,
+      "sa1_vs_state_pct": 0.002
+    },
+    "lang_english_only": {
+      "districts": 4365175.9,
+      "all_sa1": 4369668.0,
+      "abs_vic_total": 4369804.0,
+      "non_district": 4492.1,
+      "sa1_vs_state_pct": -0.003
+    },
+    "lang_other": {
+      "districts": 1791189.0,
+      "all_sa1": 1792171.0,
+      "abs_vic_total": 1791786.0,
+      "non_district": 982.0,
+      "sa1_vs_state_pct": 0.021
+    },
+    "lang_mandarin": {
+      "districts": 220427.1,
+      "all_sa1": 220535.0,
+      "abs_vic_total": 221798.0,
+      "non_district": 107.9,
+      "sa1_vs_state_pct": -0.569
+    },
+    "lang_cantonese": {
+      "districts": 81081.9,
+      "all_sa1": 81104.0,
+      "abs_vic_total": 82432.0,
+      "non_district": 22.1,
+      "sa1_vs_state_pct": -1.611
+    },
+    "lang_arabic": {
+      "districts": 89833.1,
+      "all_sa1": 89899.0,
+      "abs_vic_total": 91441.0,
+      "non_district": 65.9,
+      "sa1_vs_state_pct": -1.686
+    },
+    "lang_vietnamese": {
+      "districts": 117262.9,
+      "all_sa1": 117305.0,
+      "abs_vic_total": 118801.0,
+      "non_district": 42.1,
+      "sa1_vs_state_pct": -1.259
+    },
+    "lang_hindi": {
+      "districts": 65496.9,
+      "all_sa1": 65532.0,
+      "abs_vic_total": 66930.0,
+      "non_district": 35.1,
+      "sa1_vs_state_pct": -2.089
+    },
+    "lang_punjabi": {
+      "districts": 103927.9,
+      "all_sa1": 103944.0,
+      "abs_vic_total": 104949.0,
+      "non_district": 16.1,
+      "sa1_vs_state_pct": -0.958
+    },
+    "lang_nepali": {
+      "districts": 21480.1,
+      "all_sa1": 21485.0,
+      "abs_vic_total": 21955.0,
+      "non_district": 4.9,
+      "sa1_vs_state_pct": -2.141
+    },
+    "lang_greek": {
+      "districts": 105568.3,
+      "all_sa1": 105595.0,
+      "abs_vic_total": 107158.0,
+      "non_district": 26.7,
+      "sa1_vs_state_pct": -1.459
+    },
+    "lang_italian": {
+      "districts": 90186.2,
+      "all_sa1": 90227.0,
+      "abs_vic_total": 92320.0,
+      "non_district": 40.8,
+      "sa1_vs_state_pct": -2.267
+    },
+    "lang_korean": {
+      "districts": 15937.0,
+      "all_sa1": 15948.0,
+      "abs_vic_total": 16802.0,
+      "non_district": 11.0,
+      "sa1_vs_state_pct": -5.083
+    },
+    "lang_filipino_tagalog": {
+      "districts": 49321.9,
+      "all_sa1": 49356.0,
+      "abs_vic_total": 52655.0,
+      "non_district": 34.1,
+      "sa1_vs_state_pct": -6.265
+    },
+    "rel_total": {
+      "districts": 6494199.8,
+      "all_sa1": 6503324.0,
+      "abs_vic_total": 6503491.0,
+      "non_district": 9124.2,
+      "sa1_vs_state_pct": -0.003
+    },
+    "rel_not_stated": {
+      "districts": 434564.0,
+      "all_sa1": 438446.0,
+      "abs_vic_total": 438497.0,
+      "non_district": 3882.0,
+      "sa1_vs_state_pct": -0.012
+    },
+    "rel_christian": {
+      "districts": 2655878.1,
+      "all_sa1": 2657684.0,
+      "abs_vic_total": 2657748.0,
+      "non_district": 1805.9,
+      "sa1_vs_state_pct": -0.002
+    },
+    "rel_catholic": {
+      "districts": 1334841.0,
+      "all_sa1": 1335618.0,
+      "abs_vic_total": 1335784.0,
+      "non_district": 777.0,
+      "sa1_vs_state_pct": -0.012
+    },
+    "rel_anglican": {
+      "districts": 424487.0,
+      "all_sa1": 424809.0,
+      "abs_vic_total": 425007.0,
+      "non_district": 322.0,
+      "sa1_vs_state_pct": -0.047
+    },
+    "rel_orthodox": {
+      "districts": 233289.0,
+      "all_sa1": 233373.0,
+      "abs_vic_total": 235858.0,
+      "non_district": 84.0,
+      "sa1_vs_state_pct": -1.054
+    },
+    "rel_pentecostal": {
+      "districts": 52689.2,
+      "all_sa1": 52719.0,
+      "abs_vic_total": 54490.0,
+      "non_district": 29.8,
+      "sa1_vs_state_pct": -3.25
+    },
+    "rel_islam": {
+      "districts": 271897.2,
+      "all_sa1": 272108.0,
+      "abs_vic_total": 273028.0,
+      "non_district": 210.8,
+      "sa1_vs_state_pct": -0.337
+    },
+    "rel_hinduism": {
+      "districts": 212505.9,
+      "all_sa1": 212584.0,
+      "abs_vic_total": 214058.0,
+      "non_district": 78.1,
+      "sa1_vs_state_pct": -0.689
+    },
+    "rel_buddhism": {
+      "districts": 202800.8,
+      "all_sa1": 202929.0,
+      "abs_vic_total": 204493.0,
+      "non_district": 128.2,
+      "sa1_vs_state_pct": -0.765
+    },
+    "rel_judaism": {
+      "districts": 44481.0,
+      "all_sa1": 44502.0,
+      "abs_vic_total": 46645.0,
+      "non_district": 21.0,
+      "sa1_vs_state_pct": -4.594
+    },
+    "rel_sikhism": {
+      "districts": 90749.0,
+      "all_sa1": 90764.0,
+      "abs_vic_total": 91745.0,
+      "non_district": 15.0,
+      "sa1_vs_state_pct": -1.069
+    },
+    "rel_none_secular": {
+      "districts": 2550716.2,
+      "all_sa1": 2553660.0,
+      "abs_vic_total": 2553723.0,
+      "non_district": 2943.8,
+      "sa1_vs_state_pct": -0.002
+    },
+    "school_yr12": {
+      "districts": 3169046.6,
+      "all_sa1": 3171502.0,
+      "abs_vic_total": 3171913.0,
+      "non_district": 2455.4,
+      "sa1_vs_state_pct": -0.013
+    },
+    "school_left_stated": {
+      "districts": 5003062.7,
+      "all_sa1": 5007775.0,
+      "abs_vic_total": 5011826.0,
+      "non_district": 4712.3,
+      "sa1_vs_state_pct": -0.081
+    },
+    "persons_15_plus": {
+      "districts": 5326265.9,
+      "all_sa1": 5334247.0,
+      "abs_vic_total": 5334032.0,
+      "non_district": 7981.1,
+      "sa1_vs_state_pct": 0.004
+    },
+    "qual_postgrad": {
+      "districts": 399129.7,
+      "all_sa1": 399369.0,
+      "abs_vic_total": 399612.0,
+      "non_district": 239.3,
+      "sa1_vs_state_pct": -0.061
+    },
+    "qual_graddip": {
+      "districts": 152747.0,
+      "all_sa1": 152845.0,
+      "abs_vic_total": 153446.0,
+      "non_district": 98.0,
+      "sa1_vs_state_pct": -0.392
+    },
+    "qual_bachelor": {
+      "districts": 1003786.2,
+      "all_sa1": 1004490.0,
+      "abs_vic_total": 1004394.0,
+      "non_district": 703.8,
+      "sa1_vs_state_pct": 0.01
+    },
+    "qual_adv_diploma": {
+      "districts": 520779.7,
+      "all_sa1": 521152.0,
+      "abs_vic_total": 521291.0,
+      "non_district": 372.3,
+      "sa1_vs_state_pct": -0.027
+    },
+    "qual_cert_3_4": {
+      "districts": 758734.1,
+      "all_sa1": 759683.0,
+      "abs_vic_total": 759840.0,
+      "non_district": 948.9,
+      "sa1_vs_state_pct": -0.021
+    },
+    "lf_employed_full_time": {
+      "districts": 1870303.7,
+      "all_sa1": 1871234.0,
+      "abs_vic_total": 1871278.0,
+      "non_district": 930.3,
+      "sa1_vs_state_pct": -0.002
+    },
+    "lf_employed_part_time": {
+      "districts": 1075614.8,
+      "all_sa1": 1076261.0,
+      "abs_vic_total": 1076741.0,
+      "non_district": 646.2,
+      "sa1_vs_state_pct": -0.045
+    },
+    "lf_unemployed": {
+      "districts": 167239.8,
+      "all_sa1": 167725.0,
+      "abs_vic_total": 167667.0,
+      "non_district": 485.2,
+      "sa1_vs_state_pct": 0.035
+    },
+    "lf_labour_force": {
+      "districts": 3327731.9,
+      "all_sa1": 3330025.0,
+      "abs_vic_total": 3330560.0,
+      "non_district": 2293.1,
+      "sa1_vs_state_pct": -0.016
+    },
+    "lf_not_in_labour_force": {
+      "districts": 1717028.9,
+      "all_sa1": 1719476.0,
+      "abs_vic_total": 1719644.0,
+      "non_district": 2447.1,
+      "sa1_vs_state_pct": -0.01
+    },
+    "occ_managers": {
+      "districts": 441660.7,
+      "all_sa1": 441835.0,
+      "abs_vic_total": 442109.0,
+      "non_district": 174.3,
+      "sa1_vs_state_pct": -0.062
+    },
+    "occ_professionals": {
+      "districts": 790556.0,
+      "all_sa1": 790890.0,
+      "abs_vic_total": 790960.0,
+      "non_district": 334.0,
+      "sa1_vs_state_pct": -0.009
+    },
+    "occ_technicians_trades": {
+      "districts": 399251.2,
+      "all_sa1": 399501.0,
+      "abs_vic_total": 399460.0,
+      "non_district": 249.8,
+      "sa1_vs_state_pct": 0.01
+    },
+    "occ_community_personal": {
+      "districts": 347077.0,
+      "all_sa1": 347304.0,
+      "abs_vic_total": 347570.0,
+      "non_district": 227.0,
+      "sa1_vs_state_pct": -0.077
+    },
+    "occ_clerical_admin": {
+      "districts": 392303.8,
+      "all_sa1": 392447.0,
+      "abs_vic_total": 392444.0,
+      "non_district": 143.2,
+      "sa1_vs_state_pct": 0.001
+    },
+    "occ_sales": {
+      "districts": 262967.0,
+      "all_sa1": 263096.0,
+      "abs_vic_total": 263317.0,
+      "non_district": 129.0,
+      "sa1_vs_state_pct": -0.084
+    },
+    "occ_machinery_drivers": {
+      "districts": 187167.4,
+      "all_sa1": 187344.0,
+      "abs_vic_total": 187939.0,
+      "non_district": 176.6,
+      "sa1_vs_state_pct": -0.317
+    },
+    "occ_labourers": {
+      "districts": 276862.3,
+      "all_sa1": 277174.0,
+      "abs_vic_total": 277292.0,
+      "non_district": 311.7,
+      "sa1_vs_state_pct": -0.043
+    },
+    "occ_not_stated": {
+      "districts": 60021.5,
+      "all_sa1": 60070.0,
+      "abs_vic_total": 61805.0,
+      "non_district": 48.5,
+      "sa1_vs_state_pct": -2.807
+    },
+    "occ_total": {
+      "districts": 3160980.1,
+      "all_sa1": 3162789.0,
+      "abs_vic_total": 3162893.0,
+      "non_district": 1808.9,
+      "sa1_vs_state_pct": -0.003
+    },
+    "moved_5yr_same": {
+      "districts": 3328463.0,
+      "all_sa1": 3329343.0,
+      "abs_vic_total": 3329653.0,
+      "non_district": 880.0,
+      "sa1_vs_state_pct": -0.009
+    },
+    "moved_5yr_different": {
+      "districts": 2449523.9,
+      "all_sa1": 2453711.0,
+      "abs_vic_total": 2453741.0,
+      "non_district": 4187.1,
+      "sa1_vs_state_pct": -0.001
+    },
+    "families_total": {
+      "districts": 5066608.8,
+      "all_sa1": 5066609.0,
+      "abs_vic_total": 5066639.0,
+      "non_district": 0.2,
+      "sa1_vs_state_pct": -0.001
+    },
+    "families_one_parent": {
+      "districts": 674949.0,
+      "all_sa1": 674949.0,
+      "abs_vic_total": 674780.0,
+      "non_district": 0.0,
+      "sa1_vs_state_pct": 0.025
+    },
+    "families_couple_children_u15": {
+      "districts": 2158990.1,
+      "all_sa1": 2158990.0,
+      "abs_vic_total": 2158928.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": 0.003
+    },
+    "opd_dwellings": {
+      "districts": 2390412.9,
+      "all_sa1": 2390413.0,
+      "abs_vic_total": 2390232.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": 0.008
+    },
+    "opd_persons": {
+      "districts": 6075012.0,
+      "all_sa1": 6075012.0,
+      "abs_vic_total": 6075006.0,
+      "non_district": 0.0,
+      "sa1_vs_state_pct": 0.0
+    },
+    "opd_flat_apartment": {
+      "districts": 287961.9,
+      "all_sa1": 287962.0,
+      "abs_vic_total": 289120.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -0.401
+    },
+    "hh_total": {
+      "districts": 2390412.9,
+      "all_sa1": 2390413.0,
+      "abs_vic_total": 2390232.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": 0.008
+    },
+    "hh_lone_person": {
+      "districts": 619305.1,
+      "all_sa1": 619305.0,
+      "abs_vic_total": 619542.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -0.038
+    },
+    "ten_owned_outright": {
+      "districts": 768566.6,
+      "all_sa1": 768567.0,
+      "abs_vic_total": 768730.0,
+      "non_district": 0.4,
+      "sa1_vs_state_pct": -0.021
+    },
+    "ten_mortgage": {
+      "districts": 862332.6,
+      "all_sa1": 862333.0,
+      "abs_vic_total": 862658.0,
+      "non_district": 0.4,
+      "sa1_vs_state_pct": -0.038
+    },
+    "ten_rented": {
+      "districts": 680887.1,
+      "all_sa1": 680887.0,
+      "abs_vic_total": 681419.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -0.078
+    },
+    "ten_social_housing": {
+      "districts": 56611.9,
+      "all_sa1": 56612.0,
+      "abs_vic_total": 60788.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": -6.87
+    },
+    "ten_total": {
+      "districts": 2390412.9,
+      "all_sa1": 2390413.0,
+      "abs_vic_total": 2390232.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": 0.008
+    },
+    "ten_not_stated": {
+      "districts": 31735.7,
+      "all_sa1": 31736.0,
+      "abs_vic_total": 35676.0,
+      "non_district": 0.3,
+      "sa1_vs_state_pct": -11.044
+    },
+    "hhinc_not_fully_stated": {
+      "districts": 144529.1,
+      "all_sa1": 144529.0,
+      "abs_vic_total": 148153.0,
+      "non_district": -0.1,
+      "sa1_vs_state_pct": -2.446
+    },
+    "hhinc_total": {
+      "districts": 2390412.9,
+      "all_sa1": 2390413.0,
+      "abs_vic_total": 2390232.0,
+      "non_district": 0.1,
+      "sa1_vs_state_pct": 0.008
+    }
+  }
+}

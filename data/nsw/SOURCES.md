@@ -62,7 +62,7 @@ Rows that don't sum to 100 are listed in each row's `notes`, or in the PR. None 
 
 ## ABS 2021 Census, district profiles on the 2023 boundaries
 
-Built 19 December 2026 by `model/scripts/build_nsw_census_profiles.py`; loaded by `elections_engine.jurisdictions.nsw.census`.
+Built 19 December 2026 by `model/scripts/build_census_profiles.py --state nsw`; loaded by `elections_engine.jurisdictions.nsw.census`.
 
 Source: Australian Bureau of Statistics, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). These files re-aggregate ABS data; ABS does not endorse this project. The 2021 Census is the latest available (2026 Census results are not yet released).
 
@@ -112,3 +112,7 @@ Checks: group totals equal formal votes; quota equals formal/22 + 1 and the prin
 ## Not yet collected
 
 - **NSWEC 2027 nominations:** not yet published.
+
+## VIC 2021 Census district profiles (One Nation test, 20 December 2026)
+
+`data/vic/census/2021/`: the same build as the NSW profiles (`model/scripts/build_census_profiles.py --state vic`), for the 88 VIC districts on the 2021 boundaries used in 2022 and 2026. ABS, CC BY 4.0; ABS does not endorse this project. SED 2022, 2024 and 2025 are identical for VIC. Persons match the ABS VIC total within 0.003%; interpolated medians match ABS for incomes and are 0.4 years high for age.

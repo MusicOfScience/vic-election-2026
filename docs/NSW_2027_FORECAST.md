@@ -27,7 +27,7 @@ All settings are fixed in `model/src/elections_engine/jurisdictions/nsw/forecast
   - The local pattern is each district's 2023 first preferences by family, on unchanged boundaries.
   - Kiama uses its 13 September 2025 by-election instead. The 2023 winner, an independent, cannot stand again, and the by-election field is the likelier 2027 field.
   - Incumbents follow the six 2024–25 by-elections. Pittwater is now independent and Kiama is Labor; the other four did not change party.
-- **One Nation geography.** One Nation's share of the 2023 Legislative Council vote in each Assembly district, relative to the state, damped by 0.92. That damping is the mean persistence of established One Nation geography in the VIC calibration (`docs/ONP_SPATIAL_PERSISTENCE_RESULTS_2026-10-28.md`). One Nation stood in only some districts in 2023, so the Council vote is the only statewide map of its support.
+- **One Nation geography.** From 20 December: the 2023 Legislative Council One Nation map combined with five Census measures, weighted as they predicted One Nation's VIC 2026 vote (`docs/NSW_DEMOGRAPHICS.md`). Until then it was the Council map damped by 0.92. One Nation stood in only some districts in 2023, so the Council vote is the only statewide NSW map of its support.
 - **Spread.** For each family, the regional and district noise is the larger of two calibrations:
   - NSW 2019: 2015 to 2019 on the same boundaries, with four regions in `regions.py`, which are a judgement.
   - VIC 2010–2022: four cycles.
@@ -85,4 +85,3 @@ In a seat held by an independent, the Ind/Other share follows only part of the s
 
 - A weekly run as polls arrive, and the frozen final run before 13 March 2027.
 - 2015 and 2019 polls for a full backtest.
-- Use the ABS district profiles (now in the repo from #207) as district covariates.

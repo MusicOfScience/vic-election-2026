@@ -1,4 +1,5 @@
-"""Build 2021 Census profiles for the 93 NSW Legislative Assembly districts (2023 boundaries).
+"""Build 2021 Census profiles for state Legislative Assembly districts: NSW (93 districts, 2023
+boundaries) or VIC (88 districts, the 2021 redistribution used in 2022 and 2026).
 
 ABS publishes Census tables for state electoral divisions only on the 2021 ASGS boundaries,
 which in NSW are the pre-2021-redistribution districts. The 2023 districts are built here
@@ -15,7 +16,8 @@ from SA1 tables instead:
 Inputs (all ABS, CC BY 4.0) are downloaded into --cache if missing and checked by SHA-256
 when a manifest already exists. Outputs go to data/nsw/census/2021/.
 
-Usage: python model/scripts/build_nsw_census_profiles.py --cache /path/to/abs-cache
+Usage: python model/scripts/build_census_profiles.py --state nsw --cache /path/to/abs-cache
+       python model/scripts/build_census_profiles.py --state vic --cache /path/to/abs-cache
 Needs openpyxl (pip install openpyxl) to read the ABS workbooks.
 """
 from __future__ import annotations
@@ -33,8 +35,19 @@ from datetime import date
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-OUT = REPO / "data" / "nsw" / "census" / "2021"
+STATES = {
+    "nsw": {"code": "1", "abbr": "NSW", "out": REPO / "data" / "nsw" / "census" / "2021", "districts": 93,
+            "election": "2023", "boundaries": "NSW Legislative Assembly districts, 2021 redistribution (used at the 2023 election)",
+            "names": "NSWEC 2023"},
+    "vic": {"code": "2", "abbr": "VIC", "out": REPO / "data" / "vic" / "census" / "2021", "districts": 88,
+            "election": "2026", "boundaries": "VIC Legislative Assembly districts, 2021 redistribution (used at the 2022 and 2026 elections)",
+            "names": "VEC 2026"},
+}
+S = STATES["nsw"]
+OUT = S["out"]
 TURNOUT_2023 = REPO / "data" / "nsw" / "history" / "2023" / "la_turnout.csv"
+VIC_RESULTS_2026 = REPO / "model" / "data" / "validation" / "postelection-2026" / "vec_2026_assembly_results.csv"
+VIC_ENROLMENT_2026 = REPO / "model" / "data" / "processed" / "vec_enrolment_district_2026-09-04.csv"
 
 ASGS = ("https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/"
         "edition-3-july-2021-june-2026/access-and-downloads/allocation-files/")
@@ -48,11 +61,19 @@ SOURCES = {
     "mb_counts": ("https://www.abs.gov.au/census/guide-census-data/mesh-block-counts/2021/"
                   "Mesh%20Block%20Counts%2C%202021.xlsx", "Mesh_Block_Counts_2021.xlsx",
                   "2021 Census mesh block counts (persons usually resident, dwellings), released 28 June 2022"),
-    "gcp_sa1": (DATAPACK + "2021_GCP_SA1_for_NSW_short-header.zip", "2021_GCP_SA1_for_NSW_short-header.zip",
-                "2021 Census General Community Profile DataPack, SA1 for NSW (release 2, Jan 2023 build)"),
-    "gcp_ste": (DATAPACK + "2021_GCP_STE_for_NSW_short-header.zip", "2021_GCP_STE_for_NSW_short-header.zip",
-                "2021 Census General Community Profile DataPack, state total for NSW"),
 }
+
+
+def state_sources(abbr: str) -> dict:
+    return {
+        "gcp_sa1": (DATAPACK + f"2021_GCP_SA1_for_{abbr}_short-header.zip", f"2021_GCP_SA1_for_{abbr}_short-header.zip",
+                    f"2021 Census General Community Profile DataPack, SA1 for {abbr} (release 2, Jan 2023 build)"),
+        "gcp_ste": (DATAPACK + f"2021_GCP_STE_for_{abbr}_short-header.zip", f"2021_GCP_STE_for_{abbr}_short-header.zip",
+                    f"2021 Census General Community Profile DataPack, state total for {abbr}"),
+    }
+
+
+SOURCES.update(state_sources("NSW"))
 NON_DISTRICT = {"Migratory - Offshore - Shipping (NSW)", "No usual address (NSW)"}
 
 # GCP tables that count dwellings or households; everything else counts persons.
@@ -176,7 +197,7 @@ def read_sed(path: Path) -> dict[str, tuple[str, str, float]]:
         i_mb, i_code, i_name, i_state, i_area = (header.index(c) for c in (
             "MB_CODE_2021", header[1], header[2], "STATE_CODE_2021", "AREA_ALBERS_SQKM"))
         for r in rows:
-            if r[i_state] == "1":
+            if r[i_state] == S["code"]:
                 out[str(r[i_mb])] = (str(r[i_code]), r[i_name], float(r[i_area] or 0))
     return out
 
@@ -187,7 +208,7 @@ def read_mb_sa1(path: Path) -> dict[str, str]:
         header = next(rows)
         i_mb, i_sa1, i_state = header.index("MB_CODE_2021"), header.index("SA1_CODE_2021"), header.index("STATE_CODE_2021")
         for r in rows:
-            if r[i_state] == "1":
+            if r[i_state] == S["code"]:
                 out[str(r[i_mb])] = str(r[i_sa1])
     return out
 
@@ -218,7 +239,7 @@ def read_gcp(zip_path: Path, level: str) -> dict[str, dict[str, float]]:
     with zipfile.ZipFile(zip_path) as z:
         names = z.namelist()
         for t in TABLES:
-            name = next(n for n in names if n.endswith(f"2021Census_{t}_NSW_{level}.csv"))
+            name = next(n for n in names if n.endswith(f"2021Census_{t}_{S['abbr']}_{level}.csv"))
             with z.open(name) as f:
                 reader = csv.reader(io.TextIOWrapper(f, encoding="utf-8-sig"))
                 header = next(reader)
@@ -259,12 +280,12 @@ def build(cache: Path) -> None:
     for other in ("sed_2022", "sed_2024"):
         o = read_sed(paths[other])
         same = {k: v[1] for k, v in o.items()} == {k: v[1] for k, v in sed.items()}
-        print(f"NSW {other} identical to sed_2025: {same}")
+        print(f"{S['abbr']} {other} identical to sed_2025: {same}")
         if not same:
-            raise SystemExit(f"{other} differs from SED 2025 for NSW: check which edition matches 2023")
+            raise SystemExit(f"{other} differs from SED 2025 for {S['abbr']}: check which edition matches {S['election']}")
     mb_sa1 = read_mb_sa1(paths["mb_2021"])
     counts = read_mb_counts(paths["mb_counts"])
-    assert set(sed) == set(mb_sa1), "SED and MB allocation files list different NSW mesh blocks"
+    assert set(sed) == set(mb_sa1), f"SED and MB allocation files list different {S['abbr']} mesh blocks"
 
     # SA1 -> district weights
     parts: dict[str, dict[str, list[float]]] = defaultdict(lambda: defaultdict(lambda: [0.0, 0.0, 0.0]))
@@ -273,7 +294,8 @@ def build(cache: Path) -> None:
         dw, ps = counts.get(mb, (0.0, 0.0))
         cell = parts[mb_sa1[mb]][code]
         cell[0] += ps; cell[1] += dw; cell[2] += area
-        names[code] = name
+        # ABS prints VIC districts as "Name (Region)"; the commission's files use the bare name.
+        names[code] = name.rsplit(" (", 1)[0] if S["abbr"] == "VIC" and name.endswith(")") and not name.startswith(("Migratory", "No usual")) else name
 
     def weights(sa1: str, primary: int, fallback: int) -> dict[str, float]:
         p = parts[sa1]
@@ -288,7 +310,7 @@ def build(cache: Path) -> None:
 
     gcp, owner = read_gcp(paths["gcp_sa1"], "SA1")
     ste_all, _ = read_gcp(paths["gcp_ste"], "STE")
-    ste = ste_all["1"]
+    ste = ste_all[S["code"]]
     missing = set(gcp) - set(parts)
     assert not missing, f"GCP SA1s with no mesh blocks: {sorted(missing)[:5]}"
 
@@ -306,13 +328,13 @@ def build(cache: Path) -> None:
             for code, share in w.items():
                 agg[code][col] += v * share
 
-    slugs = {}
-    with TURNOUT_2023.open() as f:
-        for r in csv.DictReader(f):
-            slugs[r["district"]] = (r["slug"], int(r["enrolment"]))
-    district_codes = sorted(c for c, n in names.items() if n not in NON_DISTRICT)
-    assert len(district_codes) == 93, len(district_codes)
-    assert {names[c] for c in district_codes} == set(slugs), "district names differ from NSWEC 2023"
+    slugs = district_slugs()
+    district_codes = sorted(c for c, n in names.items()
+                            if n not in NON_DISTRICT and not n.startswith(("Migratory - Offshore", "No usual address")))
+    assert len(district_codes) == S["districts"], len(district_codes)
+    abs_names = {names[c] for c in district_codes}
+    assert abs_names == set(slugs), (f"district names differ from {S['names']}: ABS only {sorted(abs_names - set(slugs))}, "
+                                     f"commission only {sorted(set(slugs) - abs_names)}")
 
     area = defaultdict(float)
     for code, name, a in sed.values():
@@ -320,7 +342,7 @@ def build(cache: Path) -> None:
 
     OUT.mkdir(parents=True, exist_ok=True)
     # 1. SA1 -> district weights
-    with (OUT / "sa1_to_district_2023.csv").open("w", newline="") as f:
+    with (OUT / f"sa1_to_district_{S['election']}.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["sa1_code_2021", "sed_code_2025", "district", "person_weight", "dwelling_weight"])
         for sa1 in sorted(parts):
@@ -342,7 +364,7 @@ def build(cache: Path) -> None:
 
         r = row
         p = {"district": r["district"], "slug": r["slug"], "sed_code_2025": code,
-             "persons": round(r["persons"]), "enrolment_2023": slugs[r["district"]][1],
+             "persons": round(r["persons"]), f"enrolment_{S['election']}": slugs[r["district"]][1],
              "area_sqkm": r["area_sqkm"], "density_per_sqkm": round(r["persons"] / r["area_sqkm"], 1)}
         ages = [a[c] for c, _, _ in AGE_SINGLE]
         adults = sum(n for (c, lo, _), n in zip(AGE_SINGLE, ages) if lo >= 18)
@@ -408,12 +430,12 @@ def build(cache: Path) -> None:
         dist = sum(r[k] for r in count_rows)
         allsa1 = sum(resolve(d, spec) for d in gcp.values())
         state = resolve(ste, spec)
-        recon[k] = {"districts": round(dist, 1), "all_sa1": round(allsa1, 1), "abs_nsw_total": state,
+        recon[k] = {"districts": round(dist, 1), "all_sa1": round(allsa1, 1), f"abs_{S['abbr'].lower()}_total": state,
                     "non_district": round(allsa1 - dist, 1),
                     "sa1_vs_state_pct": round(100 * (allsa1 - state) / state, 3) if state else None}
     ste_medians = {}
     with zipfile.ZipFile(paths["gcp_ste"]) as z:
-        name = next(n for n in z.namelist() if n.endswith("2021Census_G02_NSW_STE.csv"))
+        name = next(n for n in z.namelist() if n.endswith(f"2021Census_G02_{S['abbr']}_STE.csv"))
         with z.open(name) as f:
             ste_medians = next(csv.DictReader(io.TextIOWrapper(f, encoding="utf-8-sig")))
     method_check = {
@@ -428,16 +450,16 @@ def build(cache: Path) -> None:
     manifest = {
         "built": date.today().isoformat(),
         "census": "2021 Census of Population and Housing (place of usual residence)",
-        "boundaries": "NSW Legislative Assembly districts, 2021 redistribution (used at the 2023 election)",
+        "boundaries": S["boundaries"],
         "licence": "CC BY 4.0. Source: Australian Bureau of Statistics. Derived (re-aggregated) by this project; ABS does not endorse it.",
         "sources": {k: {"url": SOURCES[k][0], "file": SOURCES[k][1], "description": SOURCES[k][2],
                         "sha256": sha256(paths[k]), "bytes": paths[k].stat().st_size} for k in SOURCES},
         "method": {
-            "allocation": "MB 2021 -> SED 2025 (identical to SED 2022/2024 for NSW); SA1 split by MB persons "
+            "allocation": f"MB 2021 -> SED 2025 (identical to SED 2022/2024 for {S['abbr']}); SA1 split by MB persons "
                           "(person tables) or MB dwellings (tables " + ", ".join(sorted(DWELLING_TABLES)) + ")",
             "sa1_count": len(parts), "sa1_split_across_districts": split,
             "medians": "linear interpolation within the published bins; ABS medians use unbinned data",
-            "median_method_check_nsw": {k: {"interpolated": v[0], "abs_published": v[1]} for k, v in method_check.items()},
+            f"median_method_check_{S['abbr'].lower()}": {k: {"interpolated": v[0], "abs_published": v[1]} for k, v in method_check.items()},
             "perturbation": "ABS perturbs every cell, so summed SA1 cells differ slightly from the published state total",
         },
         "reconciliation": recon,
@@ -446,7 +468,34 @@ def build(cache: Path) -> None:
     print(json.dumps({"split_sa1": split, "method_check": method_check}, indent=2))
 
 
+def district_slugs() -> dict[str, tuple[str, int]]:
+    """{district name as ABS prints it: (slug, enrolment)} from the electoral commission's files."""
+    slugs = {}
+    if S["abbr"] == "NSW":
+        with TURNOUT_2023.open() as f:
+            for r in csv.DictReader(f):
+                slugs[r["district"]] = (r["slug"], int(r["enrolment"]))
+        return slugs
+    with VIC_ENROLMENT_2026.open() as f:
+        enrol = {r["geography_name"]: int(r["enrolled_electors"]) for r in csv.DictReader(f) if r["geography_type"] == "district"}
+    with VIC_RESULTS_2026.open() as f:
+        for r in csv.DictReader(f):
+            slugs[r["district_name"]] = (r["district_id"], enrol[r["district_name"]])
+    return slugs
+
+
+def select_state(key: str) -> None:
+    global S, OUT, NON_DISTRICT
+    S = STATES[key]
+    OUT = S["out"]
+    SOURCES.update(state_sources(S["abbr"]))
+    NON_DISTRICT = {f"Migratory - Offshore - Shipping ({S['abbr']})", f"No usual address ({S['abbr']})"}
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
+    ap.add_argument("--state", choices=sorted(STATES), default="nsw")
     ap.add_argument("--cache", type=Path, required=True, help="folder for the ABS downloads")
-    build(ap.parse_args().cache)
+    a = ap.parse_args()
+    select_state(a.state)
+    build(a.cache)
