@@ -27,7 +27,7 @@ All settings are fixed in `model/src/elections_engine/jurisdictions/nsw/forecast
   - The local pattern is each district's 2023 first preferences by family, on unchanged boundaries.
   - Kiama uses its 13 September 2025 by-election instead. The 2023 winner, an independent, cannot stand again, and the by-election field is the likelier 2027 field.
   - Incumbents follow the six 2024–25 by-elections. Pittwater is now independent and Kiama is Labor; the other four did not change party.
-- **One Nation geography.** One Nation's share of the 2023 Legislative Council vote in each Assembly district, relative to the state, damped by 0.92. That damping is the mean persistence of established One Nation geography in the VIC calibration (`docs/ONP_SPATIAL_PERSISTENCE_RESULTS_2026-10-28.md`). One Nation stood in only some districts in 2023, so the Council vote is the only statewide map of its support.
+- **One Nation geography.** From 20 December: the 2023 Legislative Council One Nation map combined with five Census measures, weighted as they predicted One Nation's VIC 2026 vote (`docs/NSW_DEMOGRAPHICS.md`). Until then it was the Council map damped by 0.92. One Nation stood in only some districts in 2023, so the Council vote is the only statewide NSW map of its support.
 - **Spread.** For each family, the regional and district noise is the larger of two calibrations:
   - NSW 2019: 2015 to 2019 on the same boundaries, with four regions in `regions.py`, which are a judgement.
   - VIC 2010–2022: four cycles.
@@ -75,14 +75,24 @@ In a seat held by an independent, the Ind/Other share follows only part of the s
   - The rest goes to the 2023 minor groups in their 2023 proportions, with Dirichlet noise.
 - **Chamber of 42.** This adds the 21 members elected in 2023 by the ticket they were elected on. Later changes of party are not tracked.
 
+## Weekly runs and the frozen final run
+
+Workflow: `.github/workflows/nsw-weekly-forecast.yml`. Bookkeeping: `model/src/elections_engine/jurisdictions/nsw/runs.py`.
+
+- **When.** Every Monday at 07:00 AEDT, with that day as the cutoff. It can also be started by hand.
+- **Only when something changed.** Each dated run records `inputs_sha256`, a hash of every file the forecast reads: the NSW and shared data, the engine code, `nsw.yml` and the VIC calibration file. If the hash matches the latest dated run, nothing is written. A new poll, a data fix or a model change triggers a run. Moving the cutoff alone does not, because it shifts the result by at most 0.1 points (tested: 19 and 28 December, same polls).
+- **Review.** A changed run goes up as a pull request titled "NSW 2027 weekly run (date)". Its description lists the polls added since the previous run and the change in each party's vote, seats and the majority chances. The NSW tests run in the workflow first, because a pull request opened by the workflow does not trigger the other checks.
+- **History.** `app/nsw/2027/history.generated.json` has one row per dated run and is rebuilt from the dated files every time. The page shows it as the run history table.
+- **Polls.** The workflow does not collect polls. New polls are added to `data/nsw/polls/nsw_2027_polls.csv` by pull request, and the next Monday run picks them up.
+- **Frozen final run.** On 12 March 2027 at 20:00 AEDT the workflow writes `data/nsw/forecast/2027/final/forecast.json` with 10,000 simulations and a `manifest.json` holding the SHA-256 of every input and of the output. It pushes the tag `nsw-2027-final`, whose time on GitHub is the record of the freeze, and opens a pull request. The script refuses a cutoff after 12 March and refuses a second freeze. Weekly runs stop once the freeze exists. The test suite re-hashes the manifest, so any later change to a frozen input fails the tests.
+- **Reproducibility.** Under the pinned versions in `model/constraints.txt`, re-running 19 December reproduces the committed file byte for byte, apart from the added hash.
+
 ## Known weaknesses of this first run
 
 1. **One Nation has no NSW Assembly history at this size.** Its flows and exhaustion come from a few small 2015–2023 counts, and its geography comes from a 6% Council vote.
-2. **No full-forecast backtest yet.** The 2015 and 2019 polls are still missing. The count rules and the Council count are checked; the poll-to-seat chain is not.
+2. **One full-forecast backtest fold.** NSW 2019 is in `docs/NSW_BACKTEST.md`: seat ranges honest, seat calls underconfident, Labor overstated by the polls. The 2023 fold waits on notional 2019 results on the 2021 boundaries.
 3. **Ballot.** The ballot is assumed until nominations are published.
 
 ## Next
 
-- A weekly run as polls arrive, and the frozen final run before 13 March 2027.
-- 2015 and 2019 polls for a full backtest.
-- Use the ABS district profiles (now in the repo from #207) as district covariates.
+- The 2023 backtest fold (needs notional 2019 results on the 2021 boundaries).
