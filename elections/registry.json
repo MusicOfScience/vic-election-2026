@@ -36,6 +36,24 @@
       "data_root": "data/nsw/",
       "archive_manifest": null,
       "summary": "Experimental forecast, first run 19 December 2026. Nominations close in 2027, so the ballot is assumed until then."
+    },
+    {
+      "id": "federal-next",
+      "jurisdiction": "federal",
+      "jurisdiction_name": "Australia (federal)",
+      "name": "Next Australian federal election",
+      "short_name": "Federal (next)",
+      "polling_day": null,
+      "status": "live",
+      "houses": [
+        "House of Representatives (150 seats, full preferences)",
+        "Senate (40 of 76 seats, by state)"
+      ],
+      "route": "/federal/next/",
+      "rules": "model/jurisdictions/federal.yml",
+      "data_root": "data/federal/",
+      "archive_manifest": null,
+      "summary": "Experimental forecast, first run 20 December 2026. The election has not been called; the final run is frozen once the writs are issued."
     }
   ]
 }

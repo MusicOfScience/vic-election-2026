@@ -157,10 +157,13 @@ def main() -> None:
     ap.add_argument("--cache", type=Path, default=Path("/tmp/federal-polls-wiki"))
     ap.add_argument("--fetch", action="store_true")
     ap.add_argument("--out", type=Path, default=REPO / "data/federal/polls")
+    ap.add_argument("--cycles", type=int, nargs="+", default=list(PAGES),
+                    help="cycles to refresh (the weekly run refreshes only the current term: --cycles 2028)")
     args = ap.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
     args.out.mkdir(parents=True, exist_ok=True)
-    for cycle, page in PAGES.items():
+    for cycle in args.cycles:
+        page = PAGES[cycle]
         path = args.cache / f"{page}.html"
         if args.fetch or not path.exists():
             req = urllib.request.Request(f"https://en.wikipedia.org/wiki/{page}", headers={"User-Agent": "election-model/1.0"})
@@ -168,7 +171,7 @@ def main() -> None:
         df = parse_page(path.read_text(), cycle, f"https://en.wikipedia.org/wiki/{page}")
         df.to_csv(args.out / f"federal_{cycle}_polls.csv", index=False)
         print(cycle, len(df), "polls,", df.fieldwork_end.min(), "to", df.fieldwork_end.max())
-    main_sub(args.cache, args.out, args.fetch)
+    main_sub(args.cache, args.out, args.fetch, args.cycles)
 
 
 # --------------------------------------------------------------------- state and seat polls
@@ -319,8 +322,9 @@ def divisions_for(cycle: int) -> set[str]:
     return set(d.DivisionNm)
 
 
-def main_sub(cache: Path, out: Path, fetch: bool) -> None:
-    for cycle, page in PAGES.items():
+def main_sub(cache: Path, out: Path, fetch: bool, cycles=None) -> None:
+    for cycle in cycles or list(PAGES):
+        page = PAGES[cycle]
         html = (cache / f"{page}.html").read_text()
         sp = parse_state_polls(html, f"https://en.wikipedia.org/wiki/{page}", cycle)
         if sp.empty:
