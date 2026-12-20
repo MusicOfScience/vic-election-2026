@@ -2,6 +2,68 @@
  "year": 2022,
  "polling_day": "2022-05-21",
  "polls_used": 157,
+ "local_information": {
+  "state_shifts": {
+   "ACT": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "ONP": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "NSW": {
+    "ALP": -0.073,
+    "LIB_NAT": 0.023,
+    "ONP": 0.03,
+    "GRN": 0.056,
+    "OTH_IND": 0.073
+   },
+   "NT": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "ONP": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "QLD": {
+    "ALP": 0.028,
+    "LIB_NAT": -0.027,
+    "ONP": -0.093,
+    "GRN": 0.091,
+    "OTH_IND": 0.05
+   },
+   "SA": {
+    "ALP": -0.002,
+    "LIB_NAT": 0.092,
+    "ONP": -0.002,
+    "GRN": -0.013,
+    "OTH_IND": -0.195
+   },
+   "TAS": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "ONP": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "VIC": {
+    "ALP": -0.119,
+    "LIB_NAT": 0.044,
+    "ONP": 0.01,
+    "GRN": -0.038,
+    "OTH_IND": 0.258
+   },
+   "WA": {
+    "ALP": 0.184,
+    "LIB_NAT": -0.043,
+    "ONP": -0.052,
+    "GRN": 0.002,
+    "OTH_IND": -0.25
+   }
+  },
+  "seat_polls_used": 161,
+  "divisions_with_seat_polls": 150
+ },
  "train_years": [
   2019
  ],
@@ -29,20 +91,20 @@
    "GRN": true,
    "OTH_IND": true
   },
-  "district_primary_mae": 3.24,
-  "winner_accuracy": 0.8609,
-  "brier": 0.2184,
-  "log_loss": 0.5542,
-  "final_pair_accuracy": 0.8808,
+  "district_primary_mae": 2.7,
+  "winner_accuracy": 0.8874,
+  "brier": 0.1839,
+  "log_loss": 0.3849,
+  "final_pair_accuracy": 0.894,
   "final_pairs_scored": 151,
-  "tcp_mae": 3.64,
-  "tcp_scored": 149,
+  "tcp_mae": 3.28,
+  "tcp_scored": 150,
   "seats_mean": {
-   "ALP": 78.8,
-   "LIB_NAT": 65.1,
-   "ONP": 0.7,
-   "GRN": 2.2,
-   "OTH_IND": 4.1
+   "ALP": 79.5,
+   "LIB_NAT": 63.1,
+   "ONP": 0.6,
+   "GRN": 2.7,
+   "OTH_IND": 5.0
   },
   "seats_actual": {
    "ALP": 77,
@@ -81,20 +143,20 @@
    "GRN": true,
    "OTH_IND": true
   },
-  "district_primary_mae": 3.37,
-  "winner_accuracy": 0.8609,
-  "brier": 0.2435,
-  "log_loss": 0.5767,
-  "final_pair_accuracy": 0.8543,
+  "district_primary_mae": 2.85,
+  "winner_accuracy": 0.8808,
+  "brier": 0.2052,
+  "log_loss": 0.4003,
+  "final_pair_accuracy": 0.9007,
   "final_pairs_scored": 151,
-  "tcp_mae": 4.05,
-  "tcp_scored": 150,
+  "tcp_mae": 3.96,
+  "tcp_scored": 151,
   "seats_mean": {
-   "ALP": 67.5,
-   "LIB_NAT": 73.1,
-   "ONP": 2.9,
-   "GRN": 2.7,
-   "OTH_IND": 4.9
+   "ALP": 66.7,
+   "LIB_NAT": 72.3,
+   "ONP": 2.8,
+   "GRN": 3.2,
+   "OTH_IND": 6.0
   },
   "seats_actual": {
    "ALP": 77,
@@ -112,27 +174,23 @@
   }
  },
  "as_was_misses": [
-  "Bennelong: ALP won, forecast LIB_NAT (0.54)",
-  "Fowler: OTH_IND won, forecast ALP (0.99)",
-  "Mackellar: OTH_IND won, forecast LIB_NAT (0.96)",
-  "North Sydney: OTH_IND won, forecast LIB_NAT (0.80)",
-  "Robertson: ALP won, forecast LIB_NAT (0.53)",
-  "Wentworth: OTH_IND won, forecast LIB_NAT (0.82)",
-  "Brisbane: GRN won, forecast LIB_NAT (0.57)",
-  "Griffith: GRN won, forecast ALP (0.64)",
-  "Leichhardt: LIB_NAT won, forecast ALP (0.52)",
-  "Ryan: GRN won, forecast LIB_NAT (0.64)",
-  "Mayo: OTH_IND won, forecast LIB_NAT (0.79)",
-  "Bass: LIB_NAT won, forecast ALP (0.62)",
-  "Braddon: LIB_NAT won, forecast ALP (0.55)",
-  "Goldstein: OTH_IND won, forecast LIB_NAT (0.68)",
-  "Higgins: ALP won, forecast LIB_NAT (0.48)",
-  "Kooyong: OTH_IND won, forecast LIB_NAT (0.80)",
-  "Curtin: OTH_IND won, forecast LIB_NAT (0.93)",
-  "Pearce: ALP won, forecast LIB_NAT (0.55)",
-  "Tangney: ALP won, forecast LIB_NAT (0.79)",
-  "Longman: LIB_NAT won, forecast ALP (0.61)",
-  "Hasluck: ALP won, forecast LIB_NAT (0.56)"
+  "Fowler: OTH_IND won, forecast ALP (0.97)",
+  "Mackellar: OTH_IND won, forecast LIB_NAT (0.78)",
+  "North Sydney: OTH_IND won, forecast LIB_NAT (0.71)",
+  "Wentworth: OTH_IND won, forecast LIB_NAT (0.63)",
+  "Brisbane: GRN won, forecast ALP (0.39)",
+  "Griffith: GRN won, forecast ALP (0.72)",
+  "Leichhardt: LIB_NAT won, forecast ALP (0.56)",
+  "Ryan: GRN won, forecast LIB_NAT (0.53)",
+  "Mayo: OTH_IND won, forecast LIB_NAT (0.59)",
+  "Bass: LIB_NAT won, forecast ALP (0.61)",
+  "Braddon: LIB_NAT won, forecast ALP (0.51)",
+  "Goldstein: OTH_IND won, forecast LIB_NAT (0.66)",
+  "Kooyong: OTH_IND won, forecast LIB_NAT (0.73)",
+  "Curtin: OTH_IND won, forecast LIB_NAT (0.64)",
+  "Tangney: ALP won, forecast LIB_NAT (0.53)",
+  "Longman: LIB_NAT won, forecast ALP (0.65)",
+  "Corangamite: ALP won, forecast LIB_NAT (0.53)"
  ],
  "national_vote_set_to_actual_misses": [
   "Bennelong: ALP won, forecast LIB_NAT",
@@ -140,22 +198,19 @@
   "Gilmore: ALP won, forecast LIB_NAT",
   "Mackellar: OTH_IND won, forecast LIB_NAT",
   "North Sydney: OTH_IND won, forecast LIB_NAT",
-  "Reid: ALP won, forecast LIB_NAT",
   "Robertson: ALP won, forecast LIB_NAT",
   "Wentworth: OTH_IND won, forecast LIB_NAT",
   "Brisbane: GRN won, forecast LIB_NAT",
   "Griffith: GRN won, forecast ALP",
   "Ryan: GRN won, forecast LIB_NAT",
-  "Boothby: ALP won, forecast LIB_NAT",
   "Mayo: OTH_IND won, forecast LIB_NAT",
   "Goldstein: OTH_IND won, forecast LIB_NAT",
   "Higgins: ALP won, forecast LIB_NAT",
   "Kooyong: OTH_IND won, forecast LIB_NAT",
   "Curtin: OTH_IND won, forecast LIB_NAT",
-  "Pearce: ALP won, forecast LIB_NAT",
-  "Swan: ALP won, forecast LIB_NAT",
   "Tangney: ALP won, forecast LIB_NAT",
-  "Hasluck: ALP won, forecast LIB_NAT"
+  "Hasluck: ALP won, forecast LIB_NAT",
+  "Corangamite: ALP won, forecast LIB_NAT"
  ],
  "config": {
   "poll": {

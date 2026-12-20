@@ -27,6 +27,7 @@ from ...flows import affinity_matrix, conditional
 from ...score import score
 from ...simulate import simulate
 from . import cycles as C
+from . import local_info as LI
 from . import results as R
 from .count_check import full_count_params
 
@@ -158,9 +159,12 @@ def hold_baseline(cyc) -> float:
     return float(np.mean([w[i] == inc for i, inc in zip(d.district_id, d.incumbent)]))
 
 
-def backtest(repo_root, year: int, sims: int = 2000, seed: int = 20280501) -> dict:
+def backtest(repo_root, year: int, sims: int = 2000, seed: int = 20280501, local: bool = True) -> dict:
     cyc = C.load_fold(repo_root, year)
     cfg = config(repo_root, year)
+    local_summary = None
+    if local:
+        cyc, local_summary = LI.apply(repo_root, cyc, cfg["spatial"])
     flows = full_count_params(repo_root, C.PREVIOUS[year])
     L = affinity_matrix(flows)
     res = simulate(cyc, _cfg(cfg), sims=sims, seed=seed, flow_affinity=L)
@@ -178,6 +182,7 @@ def backtest(repo_root, year: int, sims: int = 2000, seed: int = 20280501) -> di
             name = cyc.districts.set_index("district_id").loc[did, "district_name"]
             misses.append(f"{name}: {act} won, forecast {pred} ({res.win[k].max():.2f})")
     return {"year": year, "polling_day": C.POLLING_DAY[year].isoformat(), "polls_used": int(len(cyc.polls)),
+            "local_information": local_summary,
             "train_years": cfg["_train_years"], "sims": sims,
             "hold_baseline_winner_accuracy": round(hold_baseline(cyc), 4),
             "as_was": as_was, "national_vote_set_to_actual": score(cyc, ores), "as_was_misses": misses,
@@ -192,6 +197,7 @@ def _pct(x, q):
 def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20280501) -> dict:
     cyc = C.load_forecast_cycle(repo_root, cutoff)
     cfg = config(repo_root, 2028)
+    cyc, local_summary = LI.apply(repo_root, cyc, cfg["spatial"], cycle=2028)
     flows = full_count_params(repo_root, 2025)
     L = affinity_matrix(flows)
     res = simulate(cyc, _cfg(cfg), sims=sims, seed=seed, flow_affinity=L)
@@ -233,6 +239,7 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20280501) -> dict
             "most_seats": {f: round(float((ch[:, j] > np.max(np.delete(ch, j, 1), axis=1)).mean()), 3) for j, f in enumerate(FAM)},
         },
         "divisions": divisions,
+        "local_information": local_summary,
         "flows": {"source": "AEC 2025 distributions of preferences, every exclusion", "implied": flows_out},
         "config": _cfg(cfg), "train_years": cfg["_train_years"], "personal_vote_cases": cfg["_personal_vote_cases"],
         "assumptions": [

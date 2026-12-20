@@ -62,7 +62,7 @@ The 2022 blind misses are the 2022 independent wave: in 2019 few independents re
 - Whether a federal redistribution applies for the next election (the entitlement determination falls about a year into the parliament). The rules file assumes 150 divisions on the 2025 boundaries.
 - The election date. It has not been called; the freeze in step 4 waits for the writs.
 
-## Step 2: House forecast (draft, backtests not yet passing)
+## Step 2: House forecast (draft)
 
 20 December 2026. The pipeline runs end to end; the step 2 test does not pass yet, so no federal forecast is published.
 
@@ -96,3 +96,24 @@ The model ties the baseline in 2022 and trails it in 2025, so it fails the step 
 - **Greens seats in 2025:** Brisbane, Griffith and Melbourne were forecast Greens and went Labor.
 
 Not tuned against the 2022 or 2025 results: every setting above comes from earlier elections, so the folds stay honest tests.
+
+### Round 2: state polls and seat polls (Hudson chose both, 20 December)
+
+| Piece | How |
+|---|---|
+| State polls | The state voting-intention tables on the same Wikipedia pages (`federal_<cycle>_state_polls.csv`: 79 rows for the 2022 term, 222 for 2025). Each state's deviation from the national polls, less the deviation its previous result already implies, becomes a state shift, weighted by tau^2/(tau^2+se^2) with tau the fitted state spread and se from sample size plus a 2-point floor (half-life 90 days, last 365 days). |
+| Seat polls and MRPs | The electorate polling pages (`federal_<cycle>_seat_polls.csv`: 2022 YouGov seat estimates and seat polls, 161 rows used; 2025 YouGov and Accent/RedBridge MRPs and seat polls, 258 rows used; every division has at least one). The latest row per pollster in the last 120 days; deviation from what the model already expects, weighted with the fitted division spread and a 3-point floor; MRP rows count as 400 respondents. Where a seat poll prints independents, the independents' share of Other/Independent moves the same way. |
+| Engine | `simulate.local_pattern` adds optional `lp_adj_<family>` columns. VIC and NSW have none, so they are unchanged. |
+
+No weight was chosen by looking at the 2022 or 2025 results.
+
+| | 2022 | 2025 |
+|---|---|---|
+| Winners right, model (round 1 → round 2) | 86.1% → **88.7%** | 84.0% → **86.0%** |
+| Winners right, "stays put" baseline | 86.1% | 87.3% |
+| Winners right, national vote set to actual | 88.1% | 90.0% |
+| Brier score, model (lower is better) | 0.184 | 0.180 |
+| Brier score, "stays put" as a certainty | 0.278 | 0.253 |
+| Seat totals in 80% range | all but Ind/Other (5 forecast, 12 won) | all but Greens (4.1 forecast, 1 won) |
+
+2022 now beats the baseline on winners. 2025 is two seats short of it as the polls stood (the polls had the Coalition 3.7 points too high), and three seats ahead of it with the national vote set to actual. On probability scores the model beats the baseline in both years.

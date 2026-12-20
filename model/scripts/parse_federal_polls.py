@@ -15,6 +15,10 @@ without primary votes are dropped. Where a poll prints separate Liberal and Nati
 figures they are summed. "Others" is everything not Labor, Coalition, Greens or One Nation
 (independents, UAP/Trumpet, others); undecided is left out and the rest rescaled to 100.
 Rows a table repeats (one per two-party-preferred variant) are kept once.
+
+Also written: state voting intention (``federal_<cycle>_state_polls.csv``, the state tables on
+the same pages) and seat polls and MRP seat estimates (``federal_<cycle>_seat_polls.csv``, from
+the electorate polling pages), with the same family columns.
 """
 from __future__ import annotations
 
@@ -164,6 +168,170 @@ def main() -> None:
         df = parse_page(path.read_text(), cycle, f"https://en.wikipedia.org/wiki/{page}")
         df.to_csv(args.out / f"federal_{cycle}_polls.csv", index=False)
         print(cycle, len(df), "polls,", df.fieldwork_end.min(), "to", df.fieldwork_end.max())
+    main_sub(args.cache, args.out, args.fetch)
+
+
+# --------------------------------------------------------------------- state and seat polls
+STATE_NAMES = {"New South Wales": "NSW", "Victoria": "VIC", "Queensland": "QLD", "Western Australia": "WA",
+               "South Australia": "SA", "Tasmania": "TAS", "Australian Capital Territory": "ACT", "Northern Territory": "NT"}
+COALITION = {"LIB", "NAT", "L/NP", "LNP", "CLP", "LP", "NP"}
+ELECTORATE_PAGES = {2022: "Electorate_opinion_polling_for_the_2022_Australian_federal_election",
+                    2025: "Electorate_opinion_polling_and_projections_for_the_2025_Australian_federal_election",
+                    2028: "Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election"}
+
+
+def _family_of_column(name: str) -> str:
+    n = re.sub(r"\[.*?\]|\.\d+$|\.", "", name).strip().upper()
+    n = n.split(" | ")[-1].strip()
+    if n == "ALP":
+        return "alp"
+    if n in COALITION or n in {"L/NP | LIB", "L/NP | NAT"}:
+        return "lnp"
+    if n == "GRN":
+        return "grn"
+    if n in {"ON", "ONP", "PHON"}:
+        return "onp"
+    if n in {"UND", "UNDECIDED"}:
+        return "und"
+    raw = re.sub(r"\[.*?\]|\.\d+$", "", name).split(" | ")[-1].strip()
+    if n in {"IND", "INDEPENDENT"} or (raw and not raw.isupper()):   # "IND", or a candidate's name such as "Pocock"
+        return "ind"
+    return "oth"
+
+
+def _primaries(row, cols) -> dict | None:
+    """Family primaries from one row, or None when the poll printed no full set (Labor and Coalition needed,
+    printed total within 4 of 100). Repeated values from a cell merged across two columns of one family are
+    counted once when that brings the total closer to 100."""
+    by = {"alp": [], "lnp": [], "grn": [], "onp": [], "ind": [], "oth": [], "und": []}
+    for c in cols:
+        v = _num(row[c])
+        if v is not None:
+            by[_family_of_column(c.split(" | ", 1)[1] if " | " in c else c)].append(v)
+    if not by["alp"] or not by["lnp"]:
+        return None
+    out = {}
+    for f, vals in by.items():
+        tot = sum(vals)
+        if len(vals) == 2 and vals[0] == vals[1]:
+            alt = tot - vals[0]
+            rest = sum(sum(v) for k, v in by.items() if k not in (f, "und"))
+            if abs(rest + alt - 100) < abs(rest + tot - 100):
+                tot = alt
+        out[f] = tot if vals else None
+    total = sum(v for k, v in out.items() if k != "und" and v is not None)
+    if abs(total - 100) > 4:
+        return None
+    out["printed_total"] = round(total, 2)
+    return out
+
+
+def _read_table(t) -> pd.DataFrame:
+    """read_html on one table, after repairing span attributes written like rowspan="2;"."""
+    html = re.sub(r'(rowspan|colspan)="(\d+)[^"]*"', r'\1="\2"', str(t))
+    df = pd.read_html(io.StringIO(html))[0]
+    df.columns = [_flat(c) for c in df.columns]
+    return df
+
+
+def _heading_match(t, names, limit=2):
+    for h in t.find_all_previous(["h2", "h3", "h4"], limit=limit):
+        txt = h.get_text(" ", strip=True)
+        if txt in names:
+            return txt
+    return None
+
+
+def parse_state_polls(html: str, source: str, default_year: int) -> pd.DataFrame:
+    """State voting-intention tables (a "Primary vote" table under a state heading, on the national polling page)."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "lxml")
+    rows = []
+    for t in soup.find_all("table"):
+        if "Primary vote" not in t.get_text():
+            continue
+        st = _heading_match(t, STATE_NAMES)
+        if st is None:
+            continue
+        df = _read_table(t)
+        if "Seat" in df.columns:
+            continue
+        firm_col = next((c for c in df.columns if c in ("Polling firm", "Brand", "Firm")), None)
+        pv = [c for c in df.columns if c.startswith("Primary vote")]
+        for _, r in df.iterrows():
+            firm = re.sub(r"\[[^\]]*\]", "", str(r[firm_col])).strip()
+            if not firm or firm == "nan" or any(k in firm.upper() for k in SKIP_FIRMS):
+                continue
+            dt = _dates(r["Date"], default_year)
+            p = _primaries(r, pv)
+            if dt is None or p is None:
+                continue
+            rows.append({"state": STATE_NAMES[st], "fieldwork_start": dt[0], "fieldwork_end": dt[1], "pollster": firm,
+                         "sample_size": _num(r.get("Sample size")), **p, "source_page": source})
+    out = pd.DataFrame(rows)
+    if len(out):
+        out = out.drop_duplicates(subset=["state", "fieldwork_end", "pollster", "alp", "lnp"]).sort_values(
+            ["state", "fieldwork_end"], ascending=[True, False])
+    return out.reset_index(drop=True)
+
+
+def parse_seat_polls(html: str, source: str, default_year: int, divisions: set[str]) -> pd.DataFrame:
+    """Seat polls and MRP seat estimates: per-state tables with a Seat column (2022 page) or one table per
+    division under the division's heading (2025 and next-election pages). Election-result rows are dropped."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "lxml")
+    rows = []
+    for t in soup.find_all("table"):
+        if "Primary vote" not in t.get_text():
+            continue
+        df = _read_table(t)
+        heading = _heading_match(t, divisions, limit=1)
+        if "Seat" not in df.columns and heading is None:
+            continue
+        firm_col = next((c for c in df.columns if c in ("Polling firm", "Brand", "Firm")), None)
+        if firm_col is None:
+            continue
+        pv = [c for c in df.columns if c.startswith("Primary vote")]
+        for _, r in df.iterrows():
+            firm = re.sub(r"\[[^\]]*\]", "", str(r[firm_col])).strip()
+            if not firm or firm == "nan" or "ELECTION" in firm.upper():
+                continue
+            div = re.sub(r"\[[^\]]*\]", "", str(r["Seat"])).strip() if "Seat" in df.columns else heading
+            if div not in divisions:
+                continue
+            dt = _dates(r["Date"], default_year)
+            p = _primaries(r, pv)
+            if dt is None or p is None:
+                continue
+            rows.append({"division": div, "fieldwork_start": dt[0], "fieldwork_end": dt[1], "pollster": firm,
+                         "mrp": "MRP" in firm.upper() or "MRP" in str(r.get("Sample size", "")).upper(),
+                         "sample_size": _num(r.get("Sample size")), **p, "source_page": source})
+    out = pd.DataFrame(rows)
+    if len(out):
+        out = out.drop_duplicates(subset=["division", "fieldwork_end", "pollster", "alp", "lnp"]).sort_values(
+            ["division", "fieldwork_end"], ascending=[True, False])
+    return out.reset_index(drop=True)
+
+
+def divisions_for(cycle: int) -> set[str]:
+    year = {2022: 2022, 2025: 2025, 2028: 2025}[cycle]
+    d = pd.read_csv(REPO / f"data/federal/aec/{year}/HouseMembersElectedDownload.csv", skiprows=1)
+    return set(d.DivisionNm)
+
+
+def main_sub(cache: Path, out: Path, fetch: bool) -> None:
+    for cycle, page in PAGES.items():
+        html = (cache / f"{page}.html").read_text()
+        sp = parse_state_polls(html, f"https://en.wikipedia.org/wiki/{page}", cycle)
+        sp.to_csv(out / f"federal_{cycle}_state_polls.csv", index=False)
+        epage = ELECTORATE_PAGES[cycle]
+        path = cache / f"{epage}.html"
+        if fetch or not path.exists():
+            req = urllib.request.Request(f"https://en.wikipedia.org/wiki/{epage}", headers={"User-Agent": "election-model/1.0"})
+            path.write_bytes(urllib.request.urlopen(req, timeout=120).read())
+        seat = parse_seat_polls(path.read_text(), f"https://en.wikipedia.org/wiki/{epage}", cycle, divisions_for(cycle))
+        seat.to_csv(out / f"federal_{cycle}_seat_polls.csv", index=False)
+        print(cycle, len(sp), "state polls,", len(seat), "seat polls in", seat.division.nunique() if len(seat) else 0, "divisions")
 
 
 if __name__ == "__main__":

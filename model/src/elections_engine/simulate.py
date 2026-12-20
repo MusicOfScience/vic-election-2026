@@ -116,7 +116,12 @@ def local_pattern(cyc: Cycle, cfg: dict) -> np.ndarray:
         lp[:, fam.index("ONP")] = d.onp_local_log.to_numpy(float)
     g = fam.index("GRN")
     lp[:, g] = np.clip(lp[:, g] * float(cfg.get("spatial", {}).get("grn_local_coef", 1.28)), -1.5, 1.5)
-    return lp * float(cfg.get("spatial", {}).get("local_coef", 1.0))
+    lp = lp * float(cfg.get("spatial", {}).get("local_coef", 1.0))
+    # Optional per-division shifts from local information (state or seat polls), as ``lp_adj_<family>`` columns.
+    for j, f in enumerate(fam):
+        if f"lp_adj_{f}" in d:
+            lp[:, j] += d[f"lp_adj_{f}"].to_numpy(float)
+    return lp
 
 
 def _sd_vector(value, fam) -> np.ndarray:

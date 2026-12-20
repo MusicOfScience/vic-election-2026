@@ -80,3 +80,28 @@ def test_saved_backtests_record_the_baseline():
         assert b["train_years"] == list(F.TRAIN[y])
         assert 0 < b["hold_baseline_winner_accuracy"] < 1
         assert "winner_accuracy" in b["as_was"]
+
+
+def test_state_and_seat_poll_files():
+    for cycle, min_state, min_seat_divs in ((2022, 50, 140), (2025, 150, 140)):
+        st = pd.read_csv(REPO / f"data/federal/polls/federal_{cycle}_state_polls.csv")
+        seat = pd.read_csv(REPO / f"data/federal/polls/federal_{cycle}_seat_polls.csv")
+        assert len(st) >= min_state and set(st.state) <= set(R.STATES)
+        assert seat.division.nunique() >= min_seat_divs
+        assert ((seat.printed_total - 100).abs() <= 4).all()
+
+
+def test_local_information_keeps_national_vote_and_stops_at_polling_day():
+    from elections_engine.jurisdictions.federal import local_info as LI
+    cfg = F.config(REPO, 2022)
+    cyc = C.load_fold(REPO, 2022)
+    c2, s = LI.apply(REPO, cyc, cfg["spatial"])
+    d = c2.districts
+    for f in C.FAMILIES:
+        assert abs(np.average(d[f"lp_adj_{f}"], weights=d.enrolled_electors)) < 1e-9
+    assert s["state_shifts"]["WA"]["ALP"] > 0.1          # WA's 2022 swing to Labor shows in the state polls
+    sp = LI.seat_poll_table(REPO, 2022, cyc.cutoff)
+    assert sp.date.max() < pd.Timestamp(C.POLLING_DAY[2022])
+    k = d.index[d.district_name == "Kooyong"][0]
+    assert d.loc[k, "lp_adj_OTH_IND"] > 0.3              # the teal vote shows in the seat estimate
+    assert np.allclose(c2.ballot.groupby("district_id").weight.sum(), cyc.ballot.groupby("district_id").weight.sum())
