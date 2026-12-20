@@ -64,7 +64,7 @@ The 2022 blind misses are the 2022 independent wave: in 2019 few independents re
 
 ## Step 2: House forecast (draft, backtests not yet passing)
 
-21 December 2026 (AEDT). The pipeline runs end to end; the step 2 test does not pass yet, so no federal forecast is published.
+20 December 2026. The pipeline runs end to end; the step 2 test does not pass yet, so no federal forecast is published.
 
 ### What was built
 
