@@ -8,7 +8,7 @@ export type Election = {
   jurisdiction_name: string;
   name: string;
   short_name: string;
-  polling_day: string;
+  polling_day: string | null;
   status: ElectionStatus;
   houses: string[];
   route: string | null;
@@ -37,6 +37,7 @@ export function electionsByJurisdiction(): [string, Election[]][] {
   return [...groups.entries()];
 }
 
-export function formatPollingDay(iso: string): string {
+export function formatPollingDay(iso: string | null): string {
+  if (!iso) return "Not yet set";
   return new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
 }

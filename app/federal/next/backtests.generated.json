@@ -1,0 +1,50 @@
+[
+ {
+  "year": 2022,
+  "polls_used": 157,
+  "winner_accuracy": 0.8874,
+  "hold_baseline": 0.8609,
+  "brier": 0.1839,
+  "oracle_winner_accuracy": 0.8808,
+  "seats_mean": {
+   "ALP": 79.5,
+   "LIB_NAT": 63.1,
+   "ONP": 0.6,
+   "GRN": 2.7,
+   "OTH_IND": 5.0
+  },
+  "seats_actual": {
+   "ALP": 77,
+   "LIB_NAT": 58,
+   "ONP": 0,
+   "GRN": 4,
+   "OTH_IND": 12
+  },
+  "senate_seats_right": 35,
+  "senate_seats": 40
+ },
+ {
+  "year": 2025,
+  "polls_used": 289,
+  "winner_accuracy": 0.86,
+  "hold_baseline": 0.8733,
+  "brier": 0.18,
+  "oracle_winner_accuracy": 0.9,
+  "seats_mean": {
+   "ALP": 79.6,
+   "LIB_NAT": 53.9,
+   "ONP": 0.2,
+   "GRN": 4.1,
+   "OTH_IND": 12.2
+  },
+  "seats_actual": {
+   "ALP": 94,
+   "LIB_NAT": 43,
+   "ONP": 0,
+   "GRN": 1,
+   "OTH_IND": 12
+  },
+  "senate_seats_right": 35,
+  "senate_seats": 40
+ }
+]

@@ -1,0 +1,89 @@
+name: Federal weekly forecast
+
+# Every Monday at 08:00 AEDT (an hour after the NSW run): refresh the current term's polls from
+# Wikipedia's opinion-polling pages, then re-run the federal forecast. When the inputs (polls, data
+# or model code) have changed since the latest dated run, the polls and the new run go up as a pull
+# request for review; when nothing changed, nothing is written.
+# The election date is not set, so there is no scheduled freeze. Once the writs are issued, run this
+# workflow by hand with "freeze" ticked: it writes the frozen final run with a manifest of input
+# hashes, tags it federal-final, and raises it as a pull request. Later weekly runs then do nothing.
+on:
+  schedule:
+    - cron: "0 21 * * 0"   # Sunday 21:00 UTC = Monday 08:00 AEDT
+  workflow_dispatch:
+    inputs:
+      freeze:
+        description: Write the frozen final run (once, after the writs are issued)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: federal-weekly-forecast
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -c model/constraints.txt -e './model[dev]'
+      - run: python -m pip install beautifulsoup4 lxml html5lib
+      - name: Decide the mode and cutoff
+        id: mode
+        shell: bash
+        run: |
+          cutoff="$(TZ=Australia/Melbourne date +%F)"
+          mode=weekly
+          if [[ "${{ inputs.freeze }}" == "true" ]]; then mode=freeze; fi
+          echo "cutoff=$cutoff" >> "$GITHUB_OUTPUT"
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Refresh this term's polls
+        run: python model/scripts/parse_federal_polls.py --fetch --cycles 2028
+      - name: Run the forecast
+        shell: bash
+        run: |
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            python model/scripts/federal_forecast.py --cutoff "${{ steps.mode.outputs.cutoff }}" --freeze --sims 10000 --summary run-summary.md
+          else
+            python model/scripts/federal_forecast.py --cutoff "${{ steps.mode.outputs.cutoff }}" --skip-if-unchanged --summary run-summary.md
+          fi
+      - name: Check for a new run
+        id: changed
+        shell: bash
+        run: |
+          if [[ -n "$(git status --porcelain -- data/federal/forecast app/federal/next)" ]]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      # Pull requests opened with the workflow token do not trigger other workflows, so the federal tests run here.
+      - name: Test
+        if: steps.changed.outputs.changed == 'true'
+        run: python -m pytest model/tests/test_federal_*.py -q
+      - name: Open the pull request
+        if: steps.changed.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          cutoff="${{ steps.mode.outputs.cutoff }}"
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            branch="federal-final-run"; title="Federal frozen final run ($cutoff)"
+          else
+            branch="federal-weekly/$cutoff"; title="Federal weekly run ($cutoff)"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A data/federal/polls data/federal/forecast app/federal/next
+          git commit -m "$title"
+          git push origin "$branch"
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            git tag -a federal-final -m "Federal frozen final run, cutoff $cutoff"
+            git push origin federal-final
+          fi
+          gh pr create --base main --head "$branch" --title "$title" --body-file run-summary.md

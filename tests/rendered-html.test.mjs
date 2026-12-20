@@ -34,6 +34,8 @@ test("renders the election index with the frozen Victorian forecast linked", asy
   assert.match(html, /href="\/vic\/2026\/?"/);
   assert.match(html, /data-election="nsw-2027"/);
   assert.match(html, /13 Mar 2027/);
+  assert.match(html, /data-election="federal-next"/);
+  assert.match(html, /Not yet set/);
 });
 
 test("renders the NSW 2027 forecast with both houses and every district", async () => {
@@ -46,6 +48,18 @@ test("renders the NSW 2027 forecast with both houses and every district", async 
   assert.match(html, /Labor majority \(47\+\)/);
   assert.match(html, /Wagga Wagga/);
   assert.match(html, /Kiama/);
+  assert.match(html, /aria-label="Elections"/);
+});
+
+test("renders the federal forecast with both chambers and every division", async () => {
+  const response = await render("/federal/next");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /<title>Australian Federal Election Forecast \(next election\)<\/title>/);
+  assert.match(html, /House of Representatives · 150 seats/);
+  assert.match(html, /Senate · 40 of 76 seats/);
+  assert.match(html, /Hunter/);
+  assert.match(html, /Lingiari/);
   assert.match(html, /aria-label="Elections"/);
 });
 

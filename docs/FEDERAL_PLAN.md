@@ -167,3 +167,24 @@ The Senate from polls is one seat behind simply repeating the last result. The m
 | Chamber of 76, mean | 26.6 | 21.2 | 13.7 | 12.0 | 2.5 |
 
 Continuing senators are counted by the party they were elected for in 2025, not by any later change of party.
+
+## Step 4: weekly runs and the federal page
+
+### Runs
+- `model/scripts/federal_forecast.py --cutoff YYYY-MM-DD` writes the dated run `data/federal/forecast/<cutoff>.json` and the page files in
+  `app/federal/next/` (`forecast.generated.json`, `history.generated.json` with one row per dated run, `backtests.generated.json`).
+- Each run records `inputs_sha256`: a SHA-256 over every tracked file in `data/federal`, the shared engine and `model/jurisdictions/federal.yml`
+  (dated runs, backtests and the NSW and VIC code excluded). `--skip-if-unchanged` writes nothing when it matches the latest run.
+- `--summary FILE` writes the pull request text: polls added since the previous run and how the vote, House seats and Senate chamber moved.
+- Freeze: the election date is not set, so there is no scheduled freeze. `--freeze` writes `data/federal/forecast/final/`
+  (the forecast and a manifest of every input's hash) once; a second freeze is refused, and `runs.verify_freeze` reports any input that changed after.
+  Bookkeeping is in `elections_engine/jurisdictions/federal/runs.py`, on the NSW pattern.
+
+### Workflow (`.github/workflows/federal-weekly-forecast.yml`)
+- Mondays 08:00 AEDT: refresh the current term's polls from Wikipedia (`parse_federal_polls.py --fetch --cycles 2028`; the 2022 and 2025 pages are
+  left alone so the backtest inputs stay fixed), run with `--skip-if-unchanged`, run the federal tests, and open a pull request with the polls and the run.
+- After the writs are issued: run the workflow by hand with "freeze" ticked (10,000 simulations, tag `federal-final`).
+
+### Page
+`/federal/next/`: headline probabilities, House vote and seats with 80% ranges, seat distributions, Senate (elected, continuing, chamber, by state),
+run history, all 150 divisions, method and the 2022/2025 backtest scores. The election menu lists it with the polling day "Not yet set".
