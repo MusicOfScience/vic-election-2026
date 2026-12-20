@@ -1,0 +1,33 @@
+# Australian federal elections. House of Representatives: 150 single-member divisions
+# (151 in 2019), full preferential voting. Senate: half-Senate elections, 6 seats per
+# state (quota formal / 7) and 2 per territory (quota formal / 3), above-the-line
+# optional preferences (at least 6 boxes asked, 1 formal) with no group voting tickets
+# since 2016. The Senate count arrives in step 3 of docs/FEDERAL_PLAN.md.
+id: federal
+name: Australia (federal)
+electoral_commission: Australian Electoral Commission (AEC)
+assembly:
+  seats: 150
+  majority: 76
+  preferences: compulsory          # every formal House ballot reaches the final pair
+  exhaustion_per_transfer: 0.0
+council:
+  structure: states                # each state and territory is its own Senate count
+  regions: 8
+  seats_per_region: {NSW: 6, VIC: 6, QLD: 6, WA: 6, SA: 6, TAS: 6, ACT: 2, NT: 2}
+  quota: droop                     # formal / (seats + 1)
+  above_the_line: "optional preferences between groups (number at least 6, a single 1 is formal); no group voting tickets"
+  exhaustion_per_transfer: null    # fitted from AEC Senate distributions in step 3
+groups: [ALP, LIB, NAT, ONP, GRN, VS, RMIN, LMIN, IND]   # LNP (Qld) and CLP (NT) count as LIB
+states: [NSW, VIC, QLD, WA, SA, TAS, ACT, NT]
+flows:
+  source: AEC two-party and two-candidate preferred flow tables by state (HouseTcpFlowByStateByParty, HouseTppFlowByStateByParty)
+  directory: data/federal/aec_flows  # one folder per state, written by elections_engine.jurisdictions.federal.flows
+  by_state: true
+  federal_election_before:          # election -> the federal election whose flows are known in advance
+    2022: 2019
+    2025: 2022
+    2028: 2025
+data:
+  results: data/federal/aec         # raw AEC downloads, one folder per year (model/scripts/fetch_aec_federal.py)
+  events: {2019: 24310, 2022: 27966, 2025: 31496}

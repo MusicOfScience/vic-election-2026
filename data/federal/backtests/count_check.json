@@ -1,0 +1,59 @@
+{
+  "2022_blind": {
+    "divisions": 151,
+    "pair_right": 148,
+    "winner_right": 141,
+    "tcp_mae": 1.49,
+    "tcp_bias": -0.65,
+    "winner_misses": [
+      "Fowler (NSW): IND won, count gave ALP",
+      "Gilmore (NSW): ALP won, count gave LIB",
+      "Mackellar (NSW): IND won, count gave LIB",
+      "North Sydney (NSW): IND won, count gave LIB",
+      "Wentworth (NSW): IND won, count gave LIB",
+      "Brisbane (QLD): GRN won, count gave ALP",
+      "Ryan (QLD): GRN won, count gave LIB",
+      "Goldstein (VIC): IND won, count gave LIB",
+      "Kooyong (VIC): IND won, count gave LIB",
+      "Curtin (WA): IND won, count gave LIB"
+    ]
+  },
+  "2022_same_year": {
+    "divisions": 151,
+    "pair_right": 149,
+    "winner_right": 148,
+    "tcp_mae": 0.98,
+    "tcp_bias": -0.34,
+    "winner_misses": [
+      "Casey (VIC): LIB won, count gave ALP",
+      "Deakin (VIC): LIB won, count gave ALP",
+      "Curtin (WA): IND won, count gave LIB"
+    ]
+  },
+  "2025_blind": {
+    "divisions": 150,
+    "pair_right": 146,
+    "winner_right": 146,
+    "tcp_mae": 1.69,
+    "tcp_bias": -0.31,
+    "winner_misses": [
+      "Cowper (NSW): NAT won, count gave IND",
+      "Kooyong (VIC): IND won, count gave LIB",
+      "Longman (QLD): LIB won, count gave ALP",
+      "Monash (VIC): LIB won, count gave ALP"
+    ]
+  },
+  "2025_same_year": {
+    "divisions": 150,
+    "pair_right": 143,
+    "winner_right": 146,
+    "tcp_mae": 1.34,
+    "tcp_bias": -0.53,
+    "winner_misses": [
+      "Petrie (QLD): ALP won, count gave LIB",
+      "Ryan (QLD): GRN won, count gave ALP",
+      "Melbourne (VIC): ALP won, count gave GRN",
+      "Forrest (WA): LIB won, count gave IND"
+    ]
+  }
+}
