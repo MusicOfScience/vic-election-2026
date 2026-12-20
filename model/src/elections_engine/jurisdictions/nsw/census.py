@@ -1,6 +1,6 @@
 """ABS 2021 Census profiles for the 93 NSW districts on the 2023 boundaries.
 
-Built by ``model/scripts/build_nsw_census_profiles.py`` from SA1 tables and mesh-block
+Built by ``model/scripts/build_census_profiles.py --state nsw`` from SA1 tables and mesh-block
 weights; sources, licence and the reconciliation to ABS state totals are in
 ``data/nsw/census/2021/manifest.json`` and ``data/nsw/SOURCES.md``. Read-only.
 """

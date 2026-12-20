@@ -1,0 +1,84 @@
+{
+ "districts": 88,
+ "statewide_share_pct": 20.47,
+ "models": {
+  "M0_fixed_0.92_old_map": {
+   "rmse_log": 0.2811,
+   "rmse_pts": 5.16,
+   "mae_pts": 3.92,
+   "coefficients": null
+  },
+  "M1_old_map": {
+   "rmse_log": 0.2776,
+   "rmse_pts": 4.98,
+   "mae_pts": 3.92,
+   "coefficients": {
+    "old": {
+     "full_sample_std_coef": 0.4629,
+     "same_sign_all_folds": true
+    }
+   }
+  },
+  "M2_old_map_plus_demographics": {
+   "rmse_log": 0.1575,
+   "rmse_pts": 2.78,
+   "mae_pts": 2.16,
+   "coefficients": {
+    "old": {
+     "full_sample_std_coef": 0.1119,
+     "same_sign_all_folds": true
+    },
+    "pct_bachelor_or_higher": {
+     "full_sample_std_coef": -0.4267,
+     "same_sign_all_folds": true
+    },
+    "pct_born_overseas": {
+     "full_sample_std_coef": -0.0269,
+     "same_sign_all_folds": true
+    },
+    "log_density": {
+     "full_sample_std_coef": -0.0866,
+     "same_sign_all_folds": true
+    },
+    "pct_blue_collar": {
+     "full_sample_std_coef": -0.0861,
+     "same_sign_all_folds": true
+    },
+    "median_age": {
+     "full_sample_std_coef": -0.0703,
+     "same_sign_all_folds": true
+    }
+   }
+  },
+  "M3_demographics_only": {
+   "rmse_log": 0.1517,
+   "rmse_pts": 3.12,
+   "mae_pts": 2.37,
+   "coefficients": {
+    "pct_bachelor_or_higher": {
+     "full_sample_std_coef": -0.5219,
+     "same_sign_all_folds": true
+    },
+    "pct_born_overseas": {
+     "full_sample_std_coef": -0.0206,
+     "same_sign_all_folds": true
+    },
+    "log_density": {
+     "full_sample_std_coef": -0.1061,
+     "same_sign_all_folds": true
+    },
+    "pct_blue_collar": {
+     "full_sample_std_coef": -0.0895,
+     "same_sign_all_folds": true
+    },
+    "median_age": {
+     "full_sample_std_coef": -0.0935,
+     "same_sign_all_folds": true
+    }
+   }
+  }
+ },
+ "improvement_m2_over_m1_pct": 44.2,
+ "adopt": true,
+ "rule": "adopt if M2 beats M1 by >= 10% held-out RMSE (points) and every demographic coefficient keeps its sign in all 8 folds"
+}

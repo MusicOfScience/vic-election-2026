@@ -172,7 +172,7 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20270313) -> dict
             "Nominations are not yet published: the ballot is the 2023 field plus One Nation in every district.",
             "Every 2023 independent or minor-party candidate with at least 3% recontests, except in Kiama, where the 2025 by-election field is used.",
             "In seats held by an independent, the Ind/Other vote follows 45% of the statewide change (fitted on 7 sitting-independent defences, VIC 2010-2022 and NSW 2019).",
-            "One Nation's district pattern is its 2023 Legislative Council vote, damped by 0.92 (VIC persistence).",
+            "One Nation's district pattern combines its 2023 Legislative Council vote with five Census measures, weighted as they predicted One Nation's VIC 2026 vote.",
             "One Nation preference flows and exhaustion come from its few 2015-2023 NSW counts and are the least certain input.",
         ],
     }

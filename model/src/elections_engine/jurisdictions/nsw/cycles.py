@@ -5,9 +5,10 @@
   2023 first preferences by family as the local pattern. Kiama uses its September 2025
   by-election first preferences, because the 2023 winner (an independent) cannot recontest
   and the 2027 field resembles the by-election's. Incumbents follow the 2024-25 by-elections.
-* One Nation geography: the 2023 Legislative Council One Nation share in each Assembly
-  district relative to the state, damped by 0.92 -- the mean persistence of established
-  One Nation geography in the VIC 2026 calibration (docs/ONP_SPATIAL_PERSISTENCE_RESULTS_2026-10-28.md).
+* One Nation geography: the 2023 Legislative Council One Nation map combined with five Census
+  measures, with weights fitted on where One Nation's vote landed in VIC 2026
+  (jurisdictions/nsw/demographics.py; docs/NSW_DEMOGRAPHICS.md). The earlier rule, the Council map
+  damped by 0.92, stays available as ONP_PATTERN = "council_map".
 * ballot (assumed until NSWEC publishes nominations in 2027): every 2023 Labor, Liberal,
   National and Greens candidate's party; One Nation in all 93 districts; every other 2023
   candidate with at least 3% of first preferences, as their group. Within a family, a
@@ -34,6 +35,10 @@ from .regions import region_of
 
 FAMILIES = ("ALP", "LIB_NAT", "ONP", "GRN", "OTH_IND")
 ONP_PERSISTENCE = 0.92
+# One Nation's district pattern: "demographics" = the VIC 2026-fitted model of
+# elections_engine.jurisdictions.nsw.demographics (2023 Council map plus five Census measures),
+# adopted 20 December 2026 under that module's rule; "council_map" = the 2023 Council map damped by 0.92.
+ONP_PATTERN = "demographics"
 MIN_OTHER_SHARE = 0.03
 # Seats that changed hands at a by-election since March 2023 (data/nsw/history/by_elections_since_2023.csv).
 BY_ELECTION_INCUMBENT = {"pittwater": "OTH_IND", "kiama": "ALP"}
@@ -109,8 +114,12 @@ def load_cycle_2027(repo_root, cutoff: date) -> Cycle:
         d.loc[d.district_id == slug, list(FAMILIES)] = sh.to_numpy()
     for slug, fam in BY_ELECTION_INCUMBENT.items():
         d.loc[d.district_id == slug, "incumbent"] = fam
-    onp = onp_local_log(repo_root)
-    d["onp_local_log"] = ONP_PERSISTENCE * d.district_id.map(onp).astype(float)
+    if ONP_PATTERN == "demographics":
+        from .demographics import nsw_onp_pattern
+        d["onp_local_log"] = d.district_id.map(nsw_onp_pattern(repo_root)).astype(float)
+    else:
+        onp = onp_local_log(repo_root)
+        d["onp_local_log"] = ONP_PERSISTENCE * d.district_id.map(onp).astype(float)
     # ONP stood in only some 2023 districts; give the uncontested ones a floor share so the
     # local pattern is driven by onp_local_log, not by a zero.
     d["ONP"] = d.ONP.clip(lower=0.01)
