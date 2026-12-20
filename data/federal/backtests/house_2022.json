@@ -1,0 +1,256 @@
+{
+ "year": 2022,
+ "polling_day": "2022-05-21",
+ "polls_used": 157,
+ "train_years": [
+  2019
+ ],
+ "sims": 2000,
+ "hold_baseline_winner_accuracy": 0.8609,
+ "as_was": {
+  "statewide_error_pp": {
+   "ALP": 3.33,
+   "LIB_NAT": -0.48,
+   "ONP": -0.44,
+   "GRN": -0.1,
+   "OTH_IND": -2.31
+  },
+  "statewide_in_80": {
+   "ALP": false,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": false
+  },
+  "statewide_in_90": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "district_primary_mae": 3.24,
+  "winner_accuracy": 0.8609,
+  "brier": 0.2184,
+  "log_loss": 0.5542,
+  "final_pair_accuracy": 0.8808,
+  "final_pairs_scored": 151,
+  "tcp_mae": 3.64,
+  "tcp_scored": 149,
+  "seats_mean": {
+   "ALP": 78.8,
+   "LIB_NAT": 65.1,
+   "ONP": 0.7,
+   "GRN": 2.2,
+   "OTH_IND": 4.1
+  },
+  "seats_actual": {
+   "ALP": 77,
+   "LIB_NAT": 58,
+   "ONP": 0,
+   "GRN": 4,
+   "OTH_IND": 12
+  },
+  "seats_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": false
+  }
+ },
+ "national_vote_set_to_actual": {
+  "statewide_error_pp": {
+   "ALP": 0.0,
+   "LIB_NAT": 0.0,
+   "ONP": 0.0,
+   "GRN": 0.0,
+   "OTH_IND": 0.0
+  },
+  "statewide_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "statewide_in_90": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "district_primary_mae": 3.37,
+  "winner_accuracy": 0.8609,
+  "brier": 0.2435,
+  "log_loss": 0.5767,
+  "final_pair_accuracy": 0.8543,
+  "final_pairs_scored": 151,
+  "tcp_mae": 4.05,
+  "tcp_scored": 150,
+  "seats_mean": {
+   "ALP": 67.5,
+   "LIB_NAT": 73.1,
+   "ONP": 2.9,
+   "GRN": 2.7,
+   "OTH_IND": 4.9
+  },
+  "seats_actual": {
+   "ALP": 77,
+   "LIB_NAT": 58,
+   "ONP": 0,
+   "GRN": 4,
+   "OTH_IND": 12
+  },
+  "seats_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": false
+  }
+ },
+ "as_was_misses": [
+  "Bennelong: ALP won, forecast LIB_NAT (0.54)",
+  "Fowler: OTH_IND won, forecast ALP (0.99)",
+  "Mackellar: OTH_IND won, forecast LIB_NAT (0.96)",
+  "North Sydney: OTH_IND won, forecast LIB_NAT (0.80)",
+  "Robertson: ALP won, forecast LIB_NAT (0.53)",
+  "Wentworth: OTH_IND won, forecast LIB_NAT (0.82)",
+  "Brisbane: GRN won, forecast LIB_NAT (0.57)",
+  "Griffith: GRN won, forecast ALP (0.64)",
+  "Leichhardt: LIB_NAT won, forecast ALP (0.52)",
+  "Ryan: GRN won, forecast LIB_NAT (0.64)",
+  "Mayo: OTH_IND won, forecast LIB_NAT (0.79)",
+  "Bass: LIB_NAT won, forecast ALP (0.62)",
+  "Braddon: LIB_NAT won, forecast ALP (0.55)",
+  "Goldstein: OTH_IND won, forecast LIB_NAT (0.68)",
+  "Higgins: ALP won, forecast LIB_NAT (0.48)",
+  "Kooyong: OTH_IND won, forecast LIB_NAT (0.80)",
+  "Curtin: OTH_IND won, forecast LIB_NAT (0.93)",
+  "Pearce: ALP won, forecast LIB_NAT (0.55)",
+  "Tangney: ALP won, forecast LIB_NAT (0.79)",
+  "Longman: LIB_NAT won, forecast ALP (0.61)",
+  "Hasluck: ALP won, forecast LIB_NAT (0.56)"
+ ],
+ "national_vote_set_to_actual_misses": [
+  "Bennelong: ALP won, forecast LIB_NAT",
+  "Fowler: OTH_IND won, forecast ALP",
+  "Gilmore: ALP won, forecast LIB_NAT",
+  "Mackellar: OTH_IND won, forecast LIB_NAT",
+  "North Sydney: OTH_IND won, forecast LIB_NAT",
+  "Reid: ALP won, forecast LIB_NAT",
+  "Robertson: ALP won, forecast LIB_NAT",
+  "Wentworth: OTH_IND won, forecast LIB_NAT",
+  "Brisbane: GRN won, forecast LIB_NAT",
+  "Griffith: GRN won, forecast ALP",
+  "Ryan: GRN won, forecast LIB_NAT",
+  "Boothby: ALP won, forecast LIB_NAT",
+  "Mayo: OTH_IND won, forecast LIB_NAT",
+  "Goldstein: OTH_IND won, forecast LIB_NAT",
+  "Higgins: ALP won, forecast LIB_NAT",
+  "Kooyong: OTH_IND won, forecast LIB_NAT",
+  "Curtin: OTH_IND won, forecast LIB_NAT",
+  "Pearce: ALP won, forecast LIB_NAT",
+  "Swan: ALP won, forecast LIB_NAT",
+  "Tangney: ALP won, forecast LIB_NAT",
+  "Hasluck: ALP won, forecast LIB_NAT"
+ ],
+ "config": {
+  "poll": {
+   "mode": "v2",
+   "half_life": 21,
+   "trend": true,
+   "trend_damping": 0.5,
+   "error_sd": {
+    "ALP": 2.3,
+    "LIB_NAT": 2.7,
+    "ONP": 3.0,
+    "GRN": 2.0,
+    "OTH_IND": 1.5
+   },
+   "rho_alp_coalition": -0.5
+  },
+  "spatial": {
+   "incumbency": {
+    "ALP": 0.006263374832467592,
+    "LIB_NAT": 0.006816349718655383,
+    "GRN": 0.24528416610993697
+   },
+   "region_sd": {
+    "ALP": 0.1410328631154007,
+    "LIB_NAT": 0.15510856031556902,
+    "GRN": 0.17603437105359065,
+    "OTH_IND": 0.43095024580354535,
+    "ONP": 0.17603437105359065
+   },
+   "district_sd": {
+    "ALP": 0.17603370613158276,
+    "LIB_NAT": 0.14097627853421207,
+    "GRN": 0.19339494639265584,
+    "OTH_IND": 0.41510434048884026,
+    "ONP": 0.19339494639265584
+   },
+   "grn_local_coef": 0.8,
+   "personal_vote": {
+    "OTH_IND": 0.2297
+   }
+  },
+  "count": {
+   "mode": "candidate",
+   "state_noise": 0.25,
+   "district_noise": 0.25
+  }
+ },
+ "personal_vote_cases": [
+  {
+   "cycle": "FED2019",
+   "district": "Kennedy",
+   "member": "KATTER",
+   "prior_oth_ind_share": 0.4269,
+   "outcome_oth_ind_share": 0.5038,
+   "national_oth_ind_log_change": 0.0045
+  },
+  {
+   "cycle": "FED2019",
+   "district": "Mayo",
+   "member": "SHARKIE",
+   "prior_oth_ind_share": 0.3835,
+   "outcome_oth_ind_share": 0.3943,
+   "national_oth_ind_log_change": 0.0045
+  },
+  {
+   "cycle": "VIC2010",
+   "district": "Gippsland East",
+   "member": "",
+   "prior_oth_ind_share": 0.428,
+   "outcome_oth_ind_share": 0.279,
+   "national_oth_ind_log_change": 0.062
+  },
+  {
+   "cycle": "VIC2018",
+   "district": "Shepparton",
+   "member": "",
+   "prior_oth_ind_share": 0.434,
+   "outcome_oth_ind_share": 0.464,
+   "national_oth_ind_log_change": 0.287
+  },
+  {
+   "cycle": "NSW2019",
+   "district": "Lake Macquarie",
+   "member": "",
+   "prior_oth_ind_share": 0.476,
+   "outcome_oth_ind_share": 0.581,
+   "national_oth_ind_log_change": 0.436
+  },
+  {
+   "cycle": "NSW2019",
+   "district": "Sydney",
+   "member": "",
+   "prior_oth_ind_share": 0.427,
+   "outcome_oth_ind_share": 0.454,
+   "national_oth_ind_log_change": 0.436
+  }
+ ]
+}

@@ -61,3 +61,38 @@ The 2022 blind misses are the 2022 independent wave: in 2019 few independents re
 
 - Whether a federal redistribution applies for the next election (the entitlement determination falls about a year into the parliament). The rules file assumes 150 divisions on the 2025 boundaries.
 - The election date. It has not been called; the freeze in step 4 waits for the writs.
+
+## Step 2: House forecast (draft, backtests not yet passing)
+
+21 December 2026 (AEDT). The pipeline runs end to end; the step 2 test does not pass yet, so no federal forecast is published.
+
+### What was built
+
+| Piece | How |
+|---|---|
+| Polls | `model/scripts/parse_federal_polls.py` reads the national tables of the three Wikipedia polling pages into `data/federal/polls/federal_{2022,2025,2028}_polls.csv` (158, 292 and 194 polls). Separate Liberal and National figures are summed; a cell merged across "Ind" and "Others" is counted once; rows whose printed total is more than 3 from 100 are dropped when loading. |
+| Seats | `federal/cycles.py`: previous result on the election's boundaries by family, states as regions, sitting member's party as holder, One Nation pattern from its previous Senate vote by division (it stood for the Senate everywhere, for the House in only 59 seats in 2019). Backtest ballots are the actual nominations; the next-election ballot is the 2025 field plus One Nation everywhere. |
+| Flows | Fitted to every exclusion in the previous election's AEC distributions of preferences (`results.transfers`, about 900 exclusions per election). This is the only source that sees what Coalition voters do when Labor and One Nation are left: in Hunter 2025, 80% of Nationals preferences went to One Nation. The flow tables alone implied Liberal voters favour Labor 60:40 over One Nation; the full counts give 23:77. Count check with full-count flows: 145/151 winners (2022), 146/150 (2025). |
+| State and seat spread | Fitted on the training elections only, with One Nation folded into Other (its House coverage changed too much between elections). One Nation takes the widest major-party value. State swing sd about 0.12-0.15 in log-ratio units for Labor and the Coalition, division sd 0.14-0.19 (VIC: 0.11-0.16 and 0.24-0.29). |
+| Greens pattern | The VIC engine multiplies the Greens' local pattern by 1.28. On the federal training elections 0.80-0.85 fits better, so the federal model fits this coefficient on its training elections (`grn_local_coef`); VIC and NSW keep 1.28. |
+| Personal vote | Sitting Ind/Other members who won as Ind/Other last time (members elected as Liberal or National who later sat as independents are left out), pooled with the VIC and NSW state cases from earlier years. Retention 0.23 (2022 fold), 0.42 (2025 fold). |
+
+### Backtests (as-was: polls to the day before polling day, settings from earlier elections only)
+
+| | 2022 | 2025 |
+|---|---|---|
+| Training elections | 2019 | 2019, 2022 |
+| Winners right, model | 86.1% | 84.0% |
+| Winners right, "every seat stays put" | 86.1% | 87.3% |
+| Winners right, national vote set to actual | 86.1% | 85.3% |
+| Poll error, Labor / Coalition (points) | +3.3 / -0.5 | -1.5 / +3.7 |
+| Seat totals inside 80% range | all but Ind/Other (4 forecast, 12 won) | all but Labor (78 forecast, 94 won) and Greens (4.8 forecast, 1 won) |
+| Final pair right | 88% | 89% |
+
+The model ties the baseline in 2022 and trails it in 2025, so it fails the step 2 test. The misses that remain with the national vote set to actual are:
+
+- **State swings:** WA swung hard to Labor in 2022 (Pearce, Swan, Tangney, Hasluck); Tasmania and Queensland outer suburbs in 2025. A random state shock can't know the direction. State poll breakdowns (on the same Wikipedia pages) could.
+- **New independents:** the 2022 teals and Bradfield and Calare in 2025 had no prior vote to work from. Seat polls and MRPs (the engine's MRP blend, weight set on VIC 2026) are the as-was source for these.
+- **Greens seats in 2025:** Brisbane, Griffith and Melbourne were forecast Greens and went Labor.
+
+Not tuned against the 2022 or 2025 results: every setting above comes from earlier elections, so the folds stay honest tests.

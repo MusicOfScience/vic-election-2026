@@ -25,9 +25,10 @@ flows:
   directory: data/federal/aec_flows  # one folder per state, written by elections_engine.jurisdictions.federal.flows
   by_state: true
   federal_election_before:          # election -> the federal election whose flows are known in advance
+    2019: 2016
     2022: 2019
     2025: 2022
     2028: 2025
 data:
   results: data/federal/aec         # raw AEC downloads, one folder per year (model/scripts/fetch_aec_federal.py)
-  events: {2019: 24310, 2022: 27966, 2025: 31496}
+  events: {2016: 20499, 2019: 24310, 2022: 27966, 2025: 31496}

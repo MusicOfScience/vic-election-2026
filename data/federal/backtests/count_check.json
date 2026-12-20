@@ -1,5 +1,5 @@
 {
-  "2022_blind": {
+  "2022_blind_state_tables": {
     "divisions": 151,
     "pair_right": 148,
     "winner_right": 141,
@@ -18,7 +18,39 @@
       "Curtin (WA): IND won, count gave LIB"
     ]
   },
-  "2022_same_year": {
+  "2022_blind_national_tables": {
+    "divisions": 151,
+    "pair_right": 148,
+    "winner_right": 143,
+    "tcp_mae": 1.31,
+    "tcp_bias": -0.68,
+    "winner_misses": [
+      "Fowler (NSW): IND won, count gave ALP",
+      "Gilmore (NSW): ALP won, count gave LIB",
+      "North Sydney (NSW): IND won, count gave LIB",
+      "Brisbane (QLD): GRN won, count gave ALP",
+      "Ryan (QLD): GRN won, count gave LIB",
+      "Lyons (TAS): ALP won, count gave LIB",
+      "Goldstein (VIC): IND won, count gave LIB",
+      "Curtin (WA): IND won, count gave LIB"
+    ]
+  },
+  "2022_blind_full_counts": {
+    "divisions": 151,
+    "pair_right": 149,
+    "winner_right": 145,
+    "tcp_mae": 1.79,
+    "tcp_bias": -0.83,
+    "winner_misses": [
+      "Gilmore (NSW): ALP won, count gave LIB",
+      "Brisbane (QLD): GRN won, count gave ALP",
+      "Lyons (TAS): ALP won, count gave LIB",
+      "Higgins (VIC): ALP won, count gave LIB",
+      "Curtin (WA): IND won, count gave LIB",
+      "Nicholls (VIC): NAT won, count gave IND"
+    ]
+  },
+  "2022_same_year_state_tables": {
     "divisions": 151,
     "pair_right": 149,
     "winner_right": 148,
@@ -30,7 +62,7 @@
       "Curtin (WA): IND won, count gave LIB"
     ]
   },
-  "2025_blind": {
+  "2025_blind_state_tables": {
     "divisions": 150,
     "pair_right": 146,
     "winner_right": 146,
@@ -43,7 +75,36 @@
       "Monash (VIC): LIB won, count gave ALP"
     ]
   },
-  "2025_same_year": {
+  "2025_blind_national_tables": {
+    "divisions": 150,
+    "pair_right": 146,
+    "winner_right": 143,
+    "tcp_mae": 1.76,
+    "tcp_bias": -0.68,
+    "winner_misses": [
+      "Bradfield (NSW): IND won, count gave LIB",
+      "Calare (NSW): IND won, count gave NAT",
+      "Fowler (NSW): IND won, count gave ALP",
+      "Ryan (QLD): GRN won, count gave ALP",
+      "Kooyong (VIC): IND won, count gave LIB",
+      "Curtin (WA): IND won, count gave LIB",
+      "Longman (QLD): LIB won, count gave ALP"
+    ]
+  },
+  "2025_blind_full_counts": {
+    "divisions": 150,
+    "pair_right": 147,
+    "winner_right": 146,
+    "tcp_mae": 1.62,
+    "tcp_bias": -0.94,
+    "winner_misses": [
+      "Melbourne (VIC): ALP won, count gave GRN",
+      "Menzies (VIC): ALP won, count gave LIB",
+      "Wills (VIC): ALP won, count gave GRN",
+      "Monash (VIC): LIB won, count gave IND"
+    ]
+  },
+  "2025_same_year_state_tables": {
     "divisions": 150,
     "pair_right": 143,
     "winner_right": 146,

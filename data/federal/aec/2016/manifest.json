@@ -1,0 +1,85 @@
+{
+  "year": 2016,
+  "event": 20499,
+  "licence": "CC BY 4.0, (c) Commonwealth of Australia (AEC)",
+  "files": {
+    "HouseCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseCandidatesDownload-20499.csv",
+      "bytes": 63721,
+      "sha256": "e26f4237ba7cad658d413b11d028c372e56129e0d29b0090fc325055796409d3",
+      "aec_stamp": "2016 Federal Election House of Representatives Candidates [Event:20499 Phase:FinalResults Generated:2017-05-11T17:34:36 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseMembersElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseMembersElectedDownload-20499.csv",
+      "bytes": 8995,
+      "sha256": "f82d50a8a211a4705a59b88b8b004379e1fb871a6cc5f0c509f59ca34a0c8458",
+      "aec_stamp": "2016 Federal Election House of Representatives Members Elected [Event:20499 Phase:FinalResults Generated:2017-05-11T17:34:37 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-20499.csv",
+      "bytes": 109411,
+      "sha256": "376f84e713fdf0836c1cc5a41b23919da2f2f8234b8c53c8ea33a18f7905c310",
+      "aec_stamp": "2016 Federal Election House of Representatives First Preferences By Candidate By Vote Type [Event:20499 Phase:FinalResults Generated:2017-05-11T17:34:43 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseTcpByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-20499.csv",
+      "bytes": 30125,
+      "sha256": "0c6df7a28b756c36b556399b7b4fb4fc7eed9e81566c6e8a046180c3946e9d9a",
+      "aec_stamp": "2016 Federal Election House of Representatives Two Candidate Preferred By Candidate By Vote Type [Event:20499 Phase:FinalResults Generated:2017-05-11T17:34:47 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseTppByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTppByDivisionDownload-20499.csv",
+      "bytes": 8890,
+      "sha256": "0375626f85197221b54f52f29a3737ae374d37ec4ae739867706708037006a9b",
+      "aec_stamp": "2016 Federal Election House of Representatives Two Party Preferred By Division [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:06 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseTcpFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTcpFlowByStateByPartyDownload-20499.csv",
+      "bytes": 38617,
+      "sha256": "b84437a146f53cc595a60d971196957debecc5d33150a7a19d9c2f4100c4cf8a",
+      "aec_stamp": "2016 Federal Election House of Representatives Two Candidate Preferred Preference Flow By State By Party [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:18 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseTppFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseTppFlowByStateByPartyDownload-20499.csv",
+      "bytes": 7157,
+      "sha256": "e5d06d2fa4e722f64fd24771ac4d9a295d6c0a7b3989eba4dcf75c91ab6fa001",
+      "aec_stamp": "2016 Federal Election House of Representatives Two Party Preferred Flow of Preferences By State By Party [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:05 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "HouseDopByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/HouseDopByDivisionDownload-20499.csv",
+      "bytes": 2168980,
+      "sha256": "ac72d05d7f6dedbcc4121330a3ac9a63ede306e100c4f2512b47d2f071d4befc",
+      "aec_stamp": "2016 Federal Election House of Representatives Distribution of Preferences By Division [Event:20499 Phase:FinalResults Generated:2017-05-11T17:35:53 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "GeneralEnrolmentByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/GeneralEnrolmentByDivisionDownload-20499.csv",
+      "bytes": 7193,
+      "sha256": "949c50fbff56dd066f991c034b638086876e739a4d311bdf058e8ae640f71439",
+      "aec_stamp": "2016 Federal Election Enrolment By Division [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:57 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "SenateCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateCandidatesDownload-20499.csv",
+      "bytes": 34401,
+      "sha256": "eb6e07c63511eef331f9a0239f9f4d55a3907049e139fe3fdc5da635147d4a94",
+      "aec_stamp": "2016 Federal Election Senate Candidates [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:27 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "SenateSenatorsElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateSenatorsElectedDownload-20499.csv",
+      "bytes": 3535,
+      "sha256": "157aaf2bb57669bfd96fd794016c82fdf18a5d79b3444c846d89ef6e1be8a5c9",
+      "aec_stamp": "2016 Federal Election Senators Elected [Event:20499 Phase:FinalResults Generated:2017-05-16T15:44:14 Cycle:1c16bc24-2305-4e98-b136-89dead4ad909 Created:2016-09-05T17:43:14 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-20499.csv",
+      "bytes": 19776,
+      "sha256": "0ccebdc5a8035eea8053f078e31c082db81e70d90ccd644bde933081f8729c33",
+      "aec_stamp": "2016 Federal Election Senate First Preferences By Group By Vote Type By State [Event:20499 Phase:FinalResults Generated:2017-05-11T17:36:31 Cycle:a45ea4bc-bff6-48cb-94c5-1bbaae0c7c0d Created:2017-05-11T17:29:15 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    },
+    "SenateFirstPrefsByDivisionByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/20499/Website/Downloads/SenateFirstPrefsByDivisionByVoteTypeDownload-20499.csv",
+      "bytes": 2002098,
+      "sha256": "cbd8d0d47ffb0e33b94ca313be99f48662f766d869a28071b8a8146d784f0c9f",
+      "aec_stamp": "2016 Federal Election Senate First Preferences By Division By Candidate By Vote Type  [Event:20499 Phase:FinalResults Generated:2017-05-16T15:44:16 Cycle:1c16bc24-2305-4e98-b136-89dead4ad909 Created:2016-09-05T17:43:14 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.5.84.43192]"
+    }
+  }
+}

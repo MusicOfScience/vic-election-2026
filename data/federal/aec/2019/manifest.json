@@ -74,6 +74,12 @@
       "bytes": 16225,
       "sha256": "7f83bad440862ef42e1a75a86eb696dff898ac6d45aecc34b5f457d3c3480b69",
       "aec_stamp": "2019 Federal Election Senate First Preferences By Group By Vote Type By State [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:32 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "SenateFirstPrefsByDivisionByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateFirstPrefsByDivisionByVoteTypeDownload-24310.csv",
+      "bytes": 1529376,
+      "sha256": "71c9f372ad2f55f04e62084ed789e00606019d8ac5802756168d0405aaba8f4b",
+      "aec_stamp": "2019 Federal Election Senate First Preferences By Division By Candidate By Vote Type  [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:32 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
     }
   }
 }

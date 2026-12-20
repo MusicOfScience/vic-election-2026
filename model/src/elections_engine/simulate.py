@@ -115,7 +115,7 @@ def local_pattern(cyc: Cycle, cfg: dict) -> np.ndarray:
     if "ONP" in fam and "onp_local_log" in d:
         lp[:, fam.index("ONP")] = d.onp_local_log.to_numpy(float)
     g = fam.index("GRN")
-    lp[:, g] = np.clip(lp[:, g] * 1.28, -1.5, 1.5)
+    lp[:, g] = np.clip(lp[:, g] * float(cfg.get("spatial", {}).get("grn_local_coef", 1.28)), -1.5, 1.5)
     return lp * float(cfg.get("spatial", {}).get("local_coef", 1.0))
 
 

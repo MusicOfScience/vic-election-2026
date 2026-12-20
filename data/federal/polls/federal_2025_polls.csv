@@ -1,0 +1,293 @@
+fieldwork_start,fieldwork_end,pollster,sample_size,mode,alp,lnp,grn,onp,oth,und,tpp_alp,tpp_lnp,printed_total,source_page
+2025-04-28,2025-05-02,Roy Morgan,1368.0,Online,33.0,34.5,13.5,6.5,12.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-29,2025-05-01,Freshwater Strategy,2055.0,Online,33.0,37.0,12.0,8.0,10.0,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-28,2025-05-01,Ipsos,2574.0,Online,28.0,33.0,12.0,8.0,14.0,5.0,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-28,2025-05-01,Newspoll,1270.0,Online,33.0,34.0,13.0,8.0,12.0,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-24,2025-05-01,YouGov,3003.0,Online,31.1,31.4,14.6,8.5,14.4,,52.2,47.8,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-27,2025-04-30,DemosAU,4100.0,Online,31.0,33.0,12.0,9.0,15.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-27,2025-04-29,DemosAU,1974.0,Online,29.0,32.0,12.0,9.0,18.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-24,2025-04-29,Redbridge,1011.0,Online,34.0,34.0,12.0,8.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-23,2025-04-28,Resolve Strategic,2010.0,Telephone /Online,31.0,35.0,14.0,7.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-24,2025-04-28,Spectre Strategy,2000.0,Online,31.0,34.0,14.5,9.5,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-24,2025-04-27,Essential,2163.0,Online,32.0,34.0,13.0,10.0,11.0,,52.1,47.9,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-21,2025-04-27,Roy Morgan,1524.0,Online,34.0,34.5,13.0,7.5,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-21,2025-04-25,Newspoll,1254.0,Online,34.0,35.0,11.0,8.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-01,2025-04-25,YouGov MRP,10822.0,Online,31.4,31.1,12.6,9.1,15.7,,52.9,47.1,99.9,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-22,2025-04-23,DemosAU,1073.0,Online,29.0,31.0,14.0,9.0,17.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-17,2025-04-22,YouGov,1500.0,Online,33.5,31.0,14.0,10.5,11.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-14,2025-04-20,Roy Morgan,1605.0,Online,34.5,34.0,14.5,6.0,11.5,,55.5,44.5,100.5,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-14,2025-04-17,Newspoll,1263.0,Online,34.0,35.0,12.0,7.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-14,2025-04-16,Freshwater Strategy,1062.0,Online,32.0,39.0,12.0,,17.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-11,2025-04-15,YouGov,1506.0,Online,33.0,33.0,13.0,7.0,14.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-09,2025-04-14,Essential,2142.0,Online,31.0,32.0,13.0,9.0,11.0,4.0,50.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-09,2025-04-13,Resolve Strategic,1642.0,Online,31.0,34.0,13.0,6.0,17.0,,53.5,46.5,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-07,2025-04-13,Roy Morgan,1708.0,Online,32.0,33.5,14.5,6.0,14.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-07,2025-04-10,Newspoll,1271.0,Online,33.0,35.0,12.0,8.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-04-04,2025-04-10,YouGov,1505.0,Online,32.0,33.5,13.0,8.5,13.0,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-31,2025-04-04,Newspoll,1250.0,Online,33.0,36.0,12.0,7.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-31,2025-04-04,Roy Morgan,1481.0,Online,32.5,33.0,13.5,6.0,15.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-28,2025-04-03,YouGov,1622.0,Online,30.0,35.0,13.0,7.0,15.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-28,2025-04-01,Redbridge,1006.0,Online,33.0,36.0,12.0,,19.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-26,2025-03-30,Essential,1100.0,Online,30.0,34.0,12.0,9.0,10.0,5.0,48.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-28,2025-03-30,Freshwater Strategy,1059.0,Online,32.0,39.0,12.0,,17.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-26,2025-03-30,Resolve Strategic,3237.0,Online,29.0,37.0,13.0,7.0,14.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-24,2025-03-30,Roy Morgan,1377.0,Online,32.0,35.0,13.0,5.5,14.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-27,2025-03-29,Newspoll,1249.0,Online,33.0,37.0,12.0,6.0,12.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-27,2025-03-26,YouGov MRP,10217.0,Online,29.8,35.5,13.2,9.3,12.2,,50.2,49.8,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-13,2025-03-24,Redbridge,2039.0,Online,34.0,38.0,11.0,,17.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-17,2025-03-23,Roy Morgan,1683.0,Online,33.5,35.5,12.5,4.0,14.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-14,2025-03-19,YouGov,1500.0,Online,31.0,37.0,13.0,7.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-12,2025-03-16,Essential,2256.0,Online,29.0,35.0,12.0,8.0,10.0,6.0,47.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-10,2025-03-16,Roy Morgan,2097.0,Online,32.5,34.0,13.5,5.0,15.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-13,2025-03-15,Freshwater Strategy,1051.0,Online,31.0,39.0,14.0,,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-07,2025-03-13,YouGov,1526.0,Online,31.0,36.0,13.5,7.5,12.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-03,2025-03-11,Redbridge,2007.0,Online,32.0,37.0,12.0,,19.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-03,2025-03-09,Roy Morgan,1719.0,Online,30.0,37.0,13.5,5.0,14.5,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-03-03,2025-03-07,Newspoll,1255.0,Online,32.0,39.0,12.0,7.0,10.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-28,2025-03-06,YouGov,1504.0,Online,31.0,36.0,13.0,7.0,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-26,2025-03-02,Essential,1150.0,Online,29.0,35.0,13.0,8.0,11.0,5.0,47.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-24,2025-03-02,Roy Morgan,1673.0,Online,28.5,40.0,13.5,4.0,14.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-21,2025-02-27,YouGov,1501.0,Online,28.0,37.0,14.0,8.0,13.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-20,2025-02-25,RedBridge,1002.0,Online,34.0,41.0,12.0,,13.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-21,2025-02-23,Freshwater Strategy,1038.0,Online,31.0,41.0,13.0,,15.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-18,2025-02-23,Resolve Strategic,1506.0,Online,25.0,39.0,13.0,9.0,13.0,,45.0,55.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-17,2025-02-23,Roy Morgan,1666.0,Online,31.5,36.5,13.5,5.0,13.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-12,2025-02-16,Essential,1146.0,Online,30.0,35.0,12.0,9.0,10.0,4.0,48.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-10,2025-02-16,Roy Morgan,1666.0,Online,28.0,39.5,12.5,5.5,14.5,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-10,2025-02-14,Newspoll,1244.0,Online,31.0,38.0,12.0,7.0,12.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-22,2025-02-12,YouGov MRP,8732.0,Online,29.1,37.4,12.7,9.1,11.7,,48.9,51.1,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-04,2025-02-11,RedBridge,1002.0,Online,33.0,43.0,12.0,,12.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-03,2025-02-09,Roy Morgan,1688.0,Online,29.0,40.5,11.0,4.0,15.5,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-02-03,2025-02-07,RedBridge Group,1013.0,Online,31.0,40.0,11.0,,18.0,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-29,2025-02-03,Essential,1150.0,Online,30.0,36.0,12.0,8.0,10.0,4.0,47.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-27,2025-02-02,Roy Morgan,1694.0,Online,30.0,38.5,11.5,5.5,14.5,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-28,2025-02-01,DemosAU,1238.0,Online,33.0,38.0,12.0,7.0,10.0,5.0,50.0,50.0,105.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-20,2025-01-26,Roy Morgan,1567.0,Online,29.5,40.5,11.5,6.0,12.5,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-20,2025-01-24,Newspoll,1259.0,Online,31.0,39.0,12.0,7.0,11.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-15,2025-01-21,Resolve Strategic,1616.0,Online,27.0,38.0,13.0,7.0,16.0,,48.0,52.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-15,2025-01-19,Essential,1132.0,Online,30.0,37.0,12.0,7.0,9.0,5.0,47.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-17,2025-01-19,Freshwater Strategy,1063.0,Online,32.0,40.0,13.0,,15.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-13,2025-01-19,Roy Morgan,1564.0,Online,28.5,42.0,13.0,4.0,12.5,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-09,2025-01-15,YouGov,1504.0,Online,32.0,39.0,12.0,7.0,10.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2025-01-06,2025-01-12,Roy Morgan,1721.0,Online,30.0,40.5,12.5,4.5,12.5,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-30,2025-01-05,Roy Morgan,1446.0,Online,31.0,40.5,12.0,3.5,13.0,,47.0,53.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-12,2024-12-15,Essential,1151.0,Online,30.0,35.0,13.0,6.0,12.0,5.0,47.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-13,2024-12-15,Freshwater Strategy,1051.0,Online,30.0,40.0,14.0,,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-09,2024-12-15,Roy Morgan,1672.0,Online,27.5,41.0,12.5,5.0,14.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-04,2024-12-08,Resolve Strategic,1604.0,Online,27.0,38.0,12.0,7.0,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-02,2024-12-08,Roy Morgan,1653.0,Online,28.0,38.0,13.0,6.5,14.5,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-12-02,2024-12-06,Newspoll,1258.0,Online,33.0,39.0,11.0,7.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-27,2024-12-01,Essential,1123.0,Online,32.0,35.0,11.0,8.0,10.0,5.0,47.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-25,2024-12-01,Roy Morgan,1666.0,Online,30.0,38.5,12.5,6.5,12.5,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-18,2024-11-24,Roy Morgan,1663.0,Online,31.5,37.0,12.5,6.5,12.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-19,2024-11-21,DemosAU,1038.0,Online,32.0,38.0,12.0,7.0,11.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-15,2024-11-21,YouGov,1515.0,Online,30.0,38.0,13.0,9.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-29,2024-11-20,RedBridge Group,4909.0,Online,31.0,39.0,11.0,,19.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-13,2024-11-18,Essential,1206.0,Online,30.0,35.0,13.0,7.0,10.0,5.0,48.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-15,2024-11-17,Freshwater Strategy,1046.0,Online,30.0,40.0,14.0,,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-11,2024-11-17,Roy Morgan,1675.0,Online,29.0,39.0,13.5,6.5,12.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-06,2024-11-13,RedBridge Group,2011.0,Online,34.0,39.0,11.0,,16.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-05,2024-11-10,Resolve Strategic,1621.0,Online,30.0,39.0,11.0,5.0,15.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-04,2024-11-10,Roy Morgan,1665.0,Online,30.5,37.5,12.5,6.5,13.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-11-04,2024-11-08,Newspoll,1261.0,Online,33.0,40.0,11.0,5.0,11.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-30,2024-11-03,Essential,1131.0,Online,31.0,34.0,12.0,9.0,10.0,5.0,47.0,49.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-28,2024-11-03,Roy Morgan,1651.0,Online,30.5,38.0,14.0,6.0,11.5,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-21,2024-10-27,Roy Morgan,1687.0,Online,30.0,37.5,14.0,5.5,13.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-14,2024-10-25,ANU,3622.0,Online,31.8,38.2,11.8,,0.0,9.5,50.0,50.0,91.3,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-16,2024-10-20,Essential,1140.0,Online,28.0,35.0,12.0,7.0,11.0,6.0,46.0,48.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-18,2024-10-20,Freshwater Strategy,1034.0,Online,30.0,41.0,13.0,,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-14,2024-10-20,Roy Morgan,1687.0,Online,32.0,36.5,13.5,5.5,12.5,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-07,2024-10-13,Roy Morgan,1697.0,Online,30.0,37.5,14.0,6.0,12.5,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-07,2024-10-11,Newspoll,1258.0,Online,31.0,38.0,12.0,7.0,12.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-02,2024-10-06,Essential,1139.0,Online,32.0,34.0,12.0,8.0,10.0,5.0,49.0,47.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-30,2024-10-06,Roy Morgan,1697.0,Online,31.5,37.5,12.5,5.5,13.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-10-01,2024-10-05,Resolve Strategic,1606.0,Online,30.0,38.0,12.0,5.0,15.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-23,2024-09-29,Roy Morgan,1668.0,Online,30.0,38.0,13.5,4.5,14.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-18,2024-09-22,Essential,1117.0,Online,29.0,35.0,12.0,8.0,11.0,5.0,47.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-16,2024-09-22,Roy Morgan,1662.0,Online,32.0,37.5,12.5,5.0,13.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-16,2024-09-20,Newspoll,1249.0,Online,31.0,38.0,13.0,6.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-13,2024-09-19,YouGov,1619.0,Online,30.0,39.0,14.0,7.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-13,2024-09-15,Freshwater Strategy,1057.0,Online,30.0,42.0,13.0,,15.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-09,2024-09-15,Roy Morgan,1634.0,Online,30.5,37.5,12.5,5.5,14.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-02,2024-09-08,Roy Morgan,1703.0,Online,30.0,36.5,14.5,6.0,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-03,2024-09-07,Essential,1132.0,Online,30.0,35.0,13.0,8.0,9.0,5.0,48.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-09-03,2024-09-07,Resolve Strategic,1614.0,Online,28.0,37.0,13.0,6.0,16.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-26,2024-09-01,Roy Morgan,1697.0,Online,30.5,36.0,13.0,6.0,14.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-26,2024-08-30,Newspoll,1263.0,Online,32.0,38.0,12.0,7.0,11.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-06,2024-08-29,Wolf & Smith,10239.0,Online,29.0,36.0,13.0,6.0,15.0,,51.0,49.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-23,2024-08-28,YouGov,1543.0,Online,32.0,37.0,13.0,8.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-20,2024-08-27,RedBridge Group,2017.0,Online,33.0,38.0,12.0,,17.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-10,2024-08-27,RedBridge Group,5976.0,Online,32.0,38.0,12.0,,18.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-19,2024-08-25,Roy Morgan,1701.0,Online,29.5,39.5,13.0,4.0,14.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-20,2024-08-24,Essential,1129.0,Online,29.0,33.0,13.0,7.0,12.0,6.0,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-16,2024-08-18,Freshwater Strategy,1061.0,Online,32.0,41.0,12.0,,15.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-12,2024-08-18,Roy Morgan,1698.0,Online,30.5,38.5,13.5,4.0,13.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-08,2024-08-11,Essential,1132.0,Online,28.0,34.0,14.0,7.0,10.0,6.0,47.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-07,2024-08-11,Resolve Strategic,1607.0,Online,29.0,37.0,13.0,6.0,15.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-05,2024-08-11,Roy Morgan,1671.0,Online,29.5,38.0,14.0,5.0,13.5,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-08-05,2024-08-09,Newspoll,1266.0,Online,32.0,39.0,12.0,6.0,11.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-29,2024-08-04,Roy Morgan,1655.0,Online,30.5,37.0,12.0,5.5,15.0,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-24,2024-07-28,Essential,1137.0,Online,32.0,34.0,11.0,7.0,11.0,6.0,47.0,46.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-22,2024-07-28,Roy Morgan,1652.0,Online,30.5,37.5,13.0,6.5,12.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-19,2024-07-21,Freshwater Strategy,1060.0,Online,31.0,40.0,13.0,,16.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-15,2024-07-21,Roy Morgan,1752.0,Online,31.5,39.5,13.0,5.0,11.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-15,2024-07-19,Newspoll,1258.0,Online,33.0,38.0,13.0,6.0,10.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-10,2024-07-19,RedBridge Group,1505.0,Online,32.0,41.0,11.0,,16.0,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-12,2024-07-17,YouGov,1528.0,Online,31.0,38.0,13.0,7.0,11.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-10,2024-07-14,Essential,1122.0,Online,29.0,33.0,13.0,8.0,12.0,6.0,46.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-08,2024-07-14,Roy Morgan,1758.0,Online,31.0,37.5,12.5,5.0,14.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-10,2024-07-13,Resolve Strategic,1603.0,Online,28.0,38.0,13.0,6.0,14.0,,50.0,50.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-07-01,2024-07-07,Roy Morgan,1723.0,Online,28.5,39.5,13.5,5.0,13.5,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-26,2024-06-30,Essential,1141.0,Online,30.0,33.0,12.0,7.0,11.0,7.0,46.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-24,2024-06-30,Roy Morgan,1708.0,Online,31.5,36.5,13.0,4.5,14.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-24,2024-06-28,Newspoll,1260.0,Online,32.0,36.0,13.0,7.0,12.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-17,2024-06-23,Roy Morgan,1696.0,Online,31.5,37.0,13.0,6.0,12.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-12,2024-06-16,Essential,1181.0,Online,31.0,32.0,13.0,8.0,10.0,6.0,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-14,2024-06-16,Freshwater Strategy,1060.0,Online,32.0,40.0,13.0,,15.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-10,2024-06-16,Roy Morgan,1724.0,Online,29.5,38.0,13.5,5.0,14.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-11,2024-06-15,Resolve Strategic,1607.0,Online,28.0,36.0,14.0,6.0,16.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-03,2024-06-09,Roy Morgan,1687.0,Online,30.5,35.0,15.5,5.5,13.5,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-06-03,2024-06-07,Newspoll,1232.0,Online,33.0,39.0,11.0,7.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-31,2024-06-04,YouGov,1500.0,Online,30.0,38.0,14.0,8.0,10.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-29,2024-06-02,Essential,1160.0,Online,32.0,36.0,13.0,5.0,11.0,4.0,48.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-27,2024-06-02,Roy Morgan,1579.0,Online,31.0,36.0,14.0,4.5,14.5,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-20,2024-05-26,Roy Morgan,1488.0,Online,28.5,37.0,15.0,6.0,13.5,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-16,2024-05-19,Essential,1149.0,Online,31.0,34.0,10.0,8.0,9.0,6.0,46.0,47.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-17,2024-05-19,Freshwater Strategy,1056.0,Online,32.0,40.0,14.0,,14.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-15,2024-05-19,Resolve Strategic,1602.0,Online,29.0,36.0,12.0,7.0,16.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-13,2024-05-19,Roy Morgan,1674.0,Online,30.5,37.0,14.5,5.5,12.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-16,2024-05-18,Newspoll,1280.0,Online,34.0,37.0,13.0,7.0,9.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-10,2024-05-14,YouGov,1506.0,Online,30.0,38.0,13.0,8.0,11.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-06,2024-05-12,Roy Morgan,1654.0,Online,32.0,37.0,13.5,5.5,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-05-01,2024-05-05,Essential,1150.0,Online,31.0,34.0,13.0,7.0,8.0,7.0,46.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-29,2024-05-05,Roy Morgan,1666.0,Online,30.0,37.0,13.0,6.0,14.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-22,2024-04-28,Roy Morgan,1719.0,Online,31.5,36.5,14.0,5.5,12.5,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-19,2024-04-23,YouGov,1514.0,Online,33.0,36.0,13.0,8.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-17,2024-04-21,Essential,1145.0,Online,31.0,35.0,11.0,9.0,10.0,4.0,47.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-12,2024-04-21,RedBridge Group,1529.0,Online,33.0,37.0,12.0,7.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-17,2024-04-21,Resolve Strategic,1610.0,Online,30.0,36.0,13.0,5.0,16.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-15,2024-04-21,Roy Morgan,1617.0,Online,30.5,35.5,16.0,5.5,12.5,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-15,2024-04-18,Newspoll,1236.0,Online,33.0,38.0,12.0,7.0,10.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-12,2024-04-14,Freshwater Strategy,1055.0,Online,31.0,40.0,13.0,,16.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-08,2024-04-14,Roy Morgan,1706.0,Online,30.0,38.5,13.5,5.5,12.5,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-03,2024-04-07,Essential,1165.0,Online,29.0,34.0,14.0,6.0,10.0,6.0,48.0,46.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-04-01,2024-04-07,Roy Morgan,1731.0,Online,29.5,38.0,13.5,6.0,13.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-25,2024-03-31,Roy Morgan,1677.0,Online,30.0,37.5,15.5,3.5,13.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-22,2024-03-27,YouGov,1513.0,Online,32.0,38.0,13.0,7.0,10.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-20,2024-03-24,Essential,1150.0,Online,29.0,36.0,11.0,7.0,10.0,6.0,44.0,50.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-21,2024-03-24,Resolve Strategic,1610.0,Online,32.0,35.0,13.0,5.0,15.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-18,2024-03-24,Roy Morgan,1633.0,Online,31.5,38.0,14.0,4.5,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-18,2024-03-22,Newspoll,1223.0,Online,32.0,37.0,13.0,7.0,11.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-11,2024-03-17,Roy Morgan,1710.0,Online,31.5,37.0,12.5,5.5,13.5,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-08,2024-03-10,Freshwater Strategy,1051.0,Online,31.0,39.0,14.0,,16.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-04,2024-03-10,Roy Morgan,1714.0,Online,32.0,38.0,13.0,4.0,13.0,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-03-05,2024-03-09,Essential,1126.0,Online,32.0,35.0,11.0,8.0,10.0,5.0,48.0,47.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-24,2024-03-05,YouGov,1539.0,Online,32.0,37.0,15.0,6.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-26,2024-03-03,Roy Morgan,1679.0,Online,34.0,36.5,13.5,3.5,12.5,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-21,2024-02-25,Essential,1145.0,Online,30.0,35.0,13.0,7.0,10.0,4.0,47.0,48.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-19,2024-02-25,Roy Morgan,1682.0,Online,31.5,38.0,12.0,5.0,13.5,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-21,2024-02-24,Resolve Strategic,1603.0,Online,34.0,37.0,11.0,6.0,14.0,,52.0,48.0,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-19,2024-02-23,Newspoll,1245.0,Online,33.0,36.0,12.0,6.0,13.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-16,2024-02-18,Freshwater Strategy,1049.0,Online,31.0,38.0,14.0,,17.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-12,2024-02-18,Roy Morgan,1706.0,Online,34.0,37.0,13.0,4.0,12.0,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-07,2024-02-11,Essential,1148.0,Online,31.0,34.0,14.0,7.0,10.0,5.0,50.0,46.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-05,2024-02-11,Roy Morgan,1699.0,Online,34.5,37.0,12.0,4.5,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-30,2024-02-07,RedBridge Group,2040.0,Online,33.0,38.0,13.0,,16.0,,51.2,48.8,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-02-02,2024-02-07,YouGov,1502.0,Online,32.0,36.0,14.0,8.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-29,2024-02-04,Roy Morgan,1709.0,Online,33.0,37.0,12.0,5.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-31,2024-02-03,Newspoll,1245.0,Online,34.0,36.0,12.0,7.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-24,2024-01-28,Essential,1201.0,Online,32.0,34.0,13.0,7.0,9.0,5.0,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-22,2024-01-28,Roy Morgan,1688.0,Online,31.0,37.5,13.0,5.5,13.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-15,2024-01-21,Roy Morgan,1675.0,Online,32.5,36.0,12.5,5.0,14.0,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-12,2024-01-17,YouGov,1532.0,Online,32.0,37.0,13.0,7.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-08,2024-01-14,Roy Morgan,1727.0,Online,31.5,37.0,12.0,4.5,15.0,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-10,2024-01-11,Freshwater Strategy,1007.0,Online,31.0,39.0,13.0,,16.0,,50.0,50.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2024-01-02,2024-01-07,Roy Morgan,1716.0,Online,29.0,39.0,13.0,5.0,14.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-15,2023-12-17,Freshwater Strategy,1109.0,Online,31.0,39.0,13.0,,16.0,,50.0,50.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-11,2023-12-17,Roy Morgan,1109.0,Online,32.0,38.0,11.5,4.5,14.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-11,2023-12-15,Newspoll,1219.0,Online,33.0,36.0,13.0,7.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-06,2023-12-11,Essential,1102.0,Online,31.0,34.0,13.0,6.0,11.0,5.0,49.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-06,2023-12-11,RedBridge Group,2010.0,Online,33.0,35.0,13.0,,19.0,,52.8,47.2,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-12-01,2023-12-05,YouGov,1555.0,Online,29.0,36.0,15.0,7.0,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-29,2023-12-03,Resolve Strategic,1605.0,Online,35.0,34.0,12.0,5.0,13.0,,55.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-27,2023-12-03,Roy Morgan,1730.0,—N/a,32.5,37.5,12.5,5.0,12.5,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-22,2023-11-26,Essential,1151.0,Online,31.0,34.0,13.0,7.0,9.0,6.0,48.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-20,2023-11-26,Roy Morgan,1379.0,—N/a,32.0,35.0,13.5,5.0,14.5,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-20,2023-11-24,Newspoll,1216.0,Online,31.0,38.0,13.0,6.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-13,2023-11-19,Roy Morgan,1401.0,—N/a,29.5,37.5,13.5,6.5,13.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-10,2023-11-14,YouGov,1582.0,Online,31.0,36.0,13.0,7.0,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-08,2023-11-12,Essential,1150.0,Online,32.0,34.0,12.0,7.0,10.0,5.0,49.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-06,2023-11-12,Roy Morgan,1397.0,—N/a,30.0,36.5,13.0,6.0,14.5,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-11-01,2023-11-05,Resolve Strategic,1602.0,Online,35.0,30.0,13.0,7.0,15.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-30,2023-11-03,Newspoll,1220.0,Online,35.0,37.0,12.0,6.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-27,2023-11-02,RedBridge Group,1205.0,Online,34.0,35.0,14.0,,17.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-25,2023-10-29,Essential,1149.0,Online,32.0,34.0,10.0,7.0,12.0,6.0,48.0,46.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-23,2023-10-29,Roy Morgan,1375.0,—N/a,32.5,35.0,15.0,,17.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-16,2023-10-22,Roy Morgan,1383.0,—N/a,32.0,36.0,14.0,4.5,13.5,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-04,2023-10-12,Newspoll,2638.0,Online,36.0,35.0,12.0,6.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-06,2023-10-10,YouGov,1519.0,Online,33.0,36.0,14.0,6.0,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-10-03,2023-10-06,Newspoll,1225.0,Online,34.0,36.0,12.0,5.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-22,2023-10-04,Resolve Strategic,4728.0,Online,37.0,31.0,12.0,7.0,13.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-27,2023-10-01,Essential,1125.0,Online,33.0,32.0,14.0,6.0,9.0,5.0,50.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-25,2023-09-29,YouGov,1563.0,Online,33.0,35.0,13.0,,19.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-22,2023-09-24,Freshwater Strategy,1003.0,Online,33.0,37.0,13.0,,17.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-18,2023-09-22,Newspoll,1239.0,Online,36.0,36.0,11.0,6.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-13,2023-09-17,Essential,1135.0,Online,31.0,32.0,13.0,8.0,10.0,6.0,49.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-04,2023-09-10,Roy Morgan,1382.0,—N/a,32.0,37.0,13.5,,17.5,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-09-06,2023-09-09,Resolve Strategic,1604.0,Online,36.0,34.0,12.0,5.0,13.0,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-30,2023-09-04,RedBridge Group,1001.0,Online,37.0,36.0,13.0,,14.0,,54.1,45.9,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-30,2023-09-03,Essential,1151.0,Online,31.0,32.0,15.0,7.0,9.0,6.0,51.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-28,2023-09-03,Roy Morgan,1404.0,—N/a,33.5,37.5,13.0,,16.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-28,2023-09-01,Newspoll,1200.0,Online,35.0,37.0,13.0,7.0,8.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-16,2023-08-20,Essential,1151.0,Online,33.0,33.0,14.0,5.0,10.0,6.0,51.0,43.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-10,2023-08-14,RedBridge Group,1010.0,Online,38.0,32.0,10.0,,21.0,,55.6,44.4,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-09,2023-08-13,Resolve Strategic,1603.0,Online,37.0,33.0,11.0,5.0,14.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-08-02,2023-08-06,Essential,1150.0,Online,33.0,30.0,12.0,8.0,10.0,6.0,52.0,42.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-07-19,2023-07-23,Essential,1150.0,Online,31.0,32.0,14.0,7.0,10.0,6.0,50.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-07-12,2023-07-15,Newspoll,1570.0,Online,36.0,34.0,12.0,7.0,11.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-07-12,2023-07-15,Resolve Strategic,1610.0,Online,39.0,30.0,11.0,6.0,12.0,,59.0,41.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-07-05,2023-07-09,Essential,2248.0,Online,32.0,32.0,14.0,8.0,9.0,5.0,51.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-06-21,2023-06-25,Essential,1148.0,Online,32.0,30.0,14.0,7.0,13.0,6.0,52.0,42.0,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-06-16,2023-06-24,Newspoll,2303.0,Online,38.0,35.0,11.0,6.0,10.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-06-07,2023-06-11,Essential,1123.0,Online,32.0,32.0,16.0,5.0,10.0,5.0,52.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-06-06,2023-06-11,Resolve Strategic,1606.0,Online,40.0,30.0,12.0,6.0,12.0,,60.0,40.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-31,2023-06-03,Newspoll,1549.0,Online,38.0,34.0,12.0,6.0,10.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-24,2023-05-28,Essential,1138.0,Online,34.0,31.0,15.0,6.0,9.0,5.0,52.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-15,2023-05-17,Freshwater Strategy,1005.0,Online,34.0,37.0,12.0,,17.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-10,2023-05-14,Essential,1080.0,Online,35.0,31.0,14.0,5.0,9.0,5.0,53.0,42.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-11,2023-05-13,Newspoll,1516.0,Online,38.0,34.0,11.0,7.0,10.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-05-10,2023-05-13,Resolve Strategic,1610.0,Online,42.0,30.0,12.0,5.0,10.0,2.0,61.0,39.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-04-26,2023-04-30,Essential,1130.0,Online,33.0,32.0,14.0,5.0,10.0,5.0,53.0,41.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-04-19,2023-04-22,Newspoll,1514.0,Online,38.0,33.0,11.0,7.0,11.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-04-12,2023-04-16,Essential,1136.0,Online,34.0,31.0,14.0,6.0,12.0,4.0,52.0,43.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-04-12,2023-04-16,Resolve Strategic,1609.0,Online,42.0,28.0,12.0,6.0,12.0,,61.5,38.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-29,2023-04-02,Essential,1133.0,Online,33.0,30.0,14.0,6.0,12.0,5.0,53.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-29,2023-04-01,Newspoll,1500.0,Online,38.0,33.0,10.0,8.0,11.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-15,2023-03-20,Essential,1124.0,Online,34.0,31.0,14.0,5.0,11.0,5.0,52.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-12,2023-03-16,Resolve Strategic,1600.0,Online,39.0,30.0,13.0,5.0,12.0,,60.0,40.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-01,2023-03-05,Essential,1141.0,Online,32.0,32.0,12.0,7.0,12.0,7.0,49.0,44.0,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-27,2023-03-05,Roy Morgan,,—N/a,38.0,33.5,11.5,,17.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-03-01,2023-03-04,Newspoll,1530.0,Online,37.0,35.0,10.0,7.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-20,2023-02-26,Roy Morgan,,—N/a,37.0,34.5,13.5,,15.0,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-15,2023-02-19,Essential,1044.0,Online,33.0,30.0,14.0,6.0,11.0,8.0,51.0,42.0,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-15,2023-02-19,Resolve Strategic,1604.0,Online,40.0,31.0,10.0,5.0,12.0,,58.0,42.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-13,2023-02-19,Roy Morgan,,Online/ Telephone,37.0,33.0,13.0,,17.0,,58.5,41.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-01,2023-02-06,Essential,1000.0,Online,33.0,30.0,17.0,6.0,16.0,5.0,55.0,40.0,107.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-02-01,2023-02-04,Newspoll,1512.0,Online,38.0,34.0,11.0,6.0,11.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-01-23,2023-01-29,Roy Morgan,,—N/a,37.5,33.5,11.5,,17.5,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-01-18,2023-01-22,Essential,1050.0,Online,34.0,31.0,14.0,8.0,8.0,5.0,53.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2023-01-17,2023-01-22,Resolve Strategic,1606.0,Online,42.0,29.0,11.0,6.0,13.0,,60.0,40.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-12-16,2022-12-18,Freshwater Strategy,1209.0,Online,37.0,37.0,12.0,4.0,10.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-12-07,2022-12-11,Essential,1042.0,Online,35.0,30.0,13.0,6.0,11.0,5.0,51.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-11-30,2022-12-04,Resolve Strategic,1611.0,Online,42.0,30.0,11.0,4.0,10.0,,60.0,40.0,97.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-11-30,2022-12-03,Newspoll,1508.0,Online,39.0,35.0,11.0,6.0,10.0,,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-11-23,2022-11-27,Essential,1042.0,Online,33.0,31.0,13.0,,17.0,6.0,51.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-10-27,2022-10-30,Newspoll-YouGov,1500.0,Online,38.0,35.0,11.0,6.0,10.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-10-26,2022-10-30,Resolve Strategic,1611.0,Online,39.0,32.0,13.0,4.0,12.0,,58.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-10-05,2022-10-09,Resolve Strategic,1604.0,Online,39.0,30.0,12.0,5.0,14.0,,58.5,41.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-09-14,2022-09-18,Resolve Strategic,1607.0,Online,39.0,32.0,10.0,6.0,13.0,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-08-31,2022-09-03,Newspoll-YouGov,1505.0,Online,37.0,31.0,13.5,7.0,12.0,,57.0,43.0,100.5,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-08-17,2022-08-21,Resolve Strategic,2011.0,Online,42.0,28.0,12.0,5.0,13.0,,61.0,39.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-07-27,2022-07-30,Newspoll-YouGov,1508.0,Online,37.0,33.0,12.0,6.0,12.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-06-13,2022-06-19,Roy Morgan,1401.0,Online/ telephone,36.0,37.0,11.0,4.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
+2022-06-14,2022-06-17,Dynata,1001.0,Online,34.0,31.0,12.0,4.0,11.0,9.0,52.2,47.8,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2025_Australian_federal_election
