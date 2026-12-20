@@ -113,6 +113,11 @@ Checks: group totals equal formal votes; quota equals formal/22 + 1 and the prin
 
 - **NSWEC 2027 nominations:** not yet published.
 
+## 2015–2019 polls and by-elections (backtest, 20 December 2026)
+
+- `polls/nsw_2019_polls.csv`: the voting-intention table on Wikipedia's "2019 New South Wales state election" page, read from an October 2023 Kiwix copy, because the live page's table could not be fetched. Thirty polls from April 2015 to 22 March 2019. The final-week polls sum to 99–101 and the 22 March Newspoll matches the row on the 2023 election page. Some 2016–2018 ReachTEL and Galaxy rows print primaries that sum to 92–108; their notes say so, and the loader rescales every row to 100.
+- `history/by_elections_2015_2019.csv`: first preferences of the two by-elections that changed party (Orange 2016, Wagga Wagga 2018), from The Tally Room's 2019 seat guides. Both add up to the printed percentages.
+
 ## VIC 2021 Census district profiles (One Nation test, 20 December 2026)
 
 `data/vic/census/2021/`: the same build as the NSW profiles (`model/scripts/build_census_profiles.py --state vic`), for the 88 VIC districts on the 2021 boundaries used in 2022 and 2026. ABS, CC BY 4.0; ABS does not endorse this project. SED 2022, 2024 and 2025 are identical for VIC. Persons match the ABS VIC total within 0.003%; interpolated medians match ABS for incomes and are 0.4 years high for age.

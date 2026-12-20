@@ -1,0 +1,207 @@
+{
+ "year": 2019,
+ "polling_day": "2019-03-23",
+ "base_year": 2015,
+ "polls_used": 30,
+ "latest_poll": "2019-03-22",
+ "actual_statewide_pct": {
+  "ALP": 33.31,
+  "LIB_NAT": 41.58,
+  "GRN": 9.57,
+  "OTH_IND": 15.54
+ },
+ "hold_baseline_winner_accuracy": 0.957,
+ "config": {
+  "poll": {
+   "mode": "v2",
+   "half_life": 21,
+   "trend": true,
+   "trend_damping": 0.5,
+   "error_sd": {
+    "ALP": 2.3,
+    "LIB_NAT": 2.7,
+    "GRN": 2.0,
+    "OTH_IND": 1.5
+   },
+   "rho_alp_coalition": -0.5
+  },
+  "spatial": {
+   "region_sd": {
+    "ALP": 0.12180662016688482,
+    "LIB_NAT": 0.17912835355926585,
+    "GRN": 0.15932799077390764,
+    "OTH_IND": 0.3807116332480572
+   },
+   "district_sd": {
+    "ALP": 0.26170323811888174,
+    "LIB_NAT": 0.33105638316753927,
+    "GRN": 0.3080823513145943,
+    "OTH_IND": 0.6976386306417182
+   },
+   "incumbency": {
+    "ALP": -0.0069616240586763585,
+    "LIB_NAT": 0.0448302140812317,
+    "GRN": -0.09196037594871717
+   },
+   "personal_vote": {
+    "OTH_IND": -0.0852
+   }
+  },
+  "count": {
+   "mode": "candidate",
+   "state_noise": 0.25,
+   "district_noise": 0.25
+  }
+ },
+ "count_train_years": [
+  2015
+ ],
+ "sims": 2000,
+ "seed": 20270313,
+ "settings": {
+  "as_was": {
+   "statewide_error_pp": {
+    "ALP": 3.09,
+    "LIB_NAT": -1.44,
+    "GRN": 0.11,
+    "OTH_IND": -1.76
+   },
+   "statewide_in_80": {
+    "ALP": false,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": false
+   },
+   "statewide_in_90": {
+    "ALP": true,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": true
+   },
+   "district_primary_mae": 5.16,
+   "winner_accuracy": 0.9032,
+   "brier": 0.1707,
+   "log_loss": 0.3246,
+   "final_pair_accuracy": 0.871,
+   "final_pairs_scored": 93,
+   "tcp_mae": 4.2,
+   "tcp_scored": 93,
+   "seats_mean": {
+    "ALP": 38.4,
+    "LIB_NAT": 45.6,
+    "GRN": 2.7,
+    "OTH_IND": 6.3
+   },
+   "seats_actual": {
+    "ALP": 36,
+    "LIB_NAT": 48,
+    "GRN": 3,
+    "OTH_IND": 6
+   },
+   "seats_in_80": {
+    "ALP": true,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": true
+   },
+   "coalition_majority_prob": 0.464,
+   "favourite_mean_prob": 0.7735,
+   "statewide_centre_pct": {
+    "ALP": 36.4,
+    "LIB_NAT": 40.14,
+    "GRN": 9.67,
+    "OTH_IND": 13.78
+   },
+   "seats_p10_p90": {
+    "ALP": [
+     29.900000000000006,
+     48.0
+    ],
+    "LIB_NAT": [
+     36.0,
+     55.0
+    ],
+    "GRN": [
+     0.0,
+     5.0
+    ],
+    "OTH_IND": [
+     3.0,
+     10.0
+    ]
+   }
+  },
+  "statewide_actual": {
+   "statewide_error_pp": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "statewide_in_80": {
+    "ALP": true,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": true
+   },
+   "statewide_in_90": {
+    "ALP": true,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": true
+   },
+   "district_primary_mae": 5.29,
+   "winner_accuracy": 0.9247,
+   "brier": 0.1753,
+   "log_loss": 0.3345,
+   "final_pair_accuracy": 0.8495,
+   "final_pairs_scored": 93,
+   "tcp_mae": 4.35,
+   "tcp_scored": 93,
+   "seats_mean": {
+    "ALP": 33.2,
+    "LIB_NAT": 49.2,
+    "GRN": 3.0,
+    "OTH_IND": 7.6
+   },
+   "seats_actual": {
+    "ALP": 36,
+    "LIB_NAT": 48,
+    "GRN": 3,
+    "OTH_IND": 6
+   },
+   "seats_in_80": {
+    "ALP": true,
+    "LIB_NAT": true,
+    "GRN": true,
+    "OTH_IND": true
+   },
+   "coalition_majority_prob": 0.657,
+   "favourite_mean_prob": 0.7698,
+   "statewide_centre_pct": {
+    "ALP": 33.31,
+    "LIB_NAT": 41.58,
+    "GRN": 9.57,
+    "OTH_IND": 15.54
+   },
+   "seats_p10_p90": {
+    "ALP": [
+     24.900000000000006,
+     42.0
+    ],
+    "LIB_NAT": [
+     39.0,
+     59.0
+    ],
+    "GRN": [
+     1.0,
+     6.0
+    ],
+    "OTH_IND": [
+     3.0,
+     12.0
+    ]
+   }
+  }
+ }
+}
