@@ -1,0 +1,159 @@
+fieldwork_start,fieldwork_end,pollster,sample_size,mode,alp,lnp,grn,onp,oth,und,tpp_alp,tpp_lnp,printed_total,source_page
+2022-05-13,2022-05-19,Newspoll-YouGov,2188.0,Online,36.0,35.0,12.0,5.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-15,2022-05-18,Ipsos,1996.0,Telephone/online,36.0,35.0,13.0,5.0,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-12,2022-05-17,Resolve Strategic,2049.0,Telephone/online,31.3,34.4,13.5,5.8,14.9,,51.2,48.8,99.9,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-14,2022-05-16,Essential,1600.0,Online,35.0,36.0,9.0,4.0,9.0,7.0,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-09,2022-05-15,Roy Morgan,1366.0,Telephone/online,34.0,34.0,13.0,4.0,15.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-10,2022-05-13,Newspoll-YouGov,1532.0,Online,38.0,35.0,11.0,6.0,10.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-02,2022-05-08,Roy Morgan,1401.0,Telephone/online,35.5,34.0,13.0,4.0,13.5,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-04,2022-05-07,Ipsos,2311.0,Telephone/online,35.0,29.0,12.0,4.0,13.0,7.0,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-05-04,2022-05-07,Newspoll-YouGov,1523.0,Online,39.0,35.0,11.0,5.0,10.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-25,2022-05-01,Roy Morgan,1487.0,Telephone/online,35.0,35.0,13.0,3.0,14.0,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-27,2022-04-30,Essential,1500.0,Online,35.0,36.0,10.0,3.0,9.0,6.0,49.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-27,2022-04-30,Newspoll-YouGov,1538.0,Online,38.0,36.0,11.0,5.0,10.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-27,2022-04-30,Resolve Strategic,1408.0,Online,34.0,33.0,15.0,5.0,13.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-18,2022-04-24,Roy Morgan,1393.0,Telephone/online,35.0,35.5,12.0,4.5,13.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-20,2022-04-23,Ipsos,2302.0,Telephone/online,34.0,32.0,12.0,4.0,11.0,8.0,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-20,2022-04-23,Newspoll-YouGov,1538.0,Online,37.0,36.0,11.0,3.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-19,2022-04-20,Essential,1052.0,Online,35.0,37.0,9.0,3.0,9.0,7.0,47.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-14,2022-04-17,Newspoll-YouGov,1510.0,Online,36.0,35.0,12.0,4.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-11,2022-04-17,Roy Morgan,1382.0,Telephone/online,35.0,35.5,14.0,4.5,11.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-11,2022-04-16,Resolve Strategic,1404.0,Online,34.0,35.0,11.0,4.0,17.0,,,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-04,2022-04-10,Roy Morgan,1384.0,Telephone/online,36.0,32.5,12.5,5.0,14.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-04-06,2022-04-09,Newspoll-YouGov,1506.0,Online,37.0,36.0,10.0,3.0,14.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-31,2022-04-03,Newspoll-YouGov,1531.0,Online,38.0,36.0,10.0,3.0,13.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-31,2022-04-03,Resolve Strategic,1681.0,Online,38.0,34.0,11.0,2.0,15.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-28,2022-04-03,Roy Morgan,1367.0,Telephone/online,39.5,33.0,11.0,3.5,13.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-30,2022-04-02,Essential,1086.0,Online,36.0,37.0,10.0,4.0,8.0,5.0,50.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-30,2022-04-02,Ipsos,2563.0,Telephone/online,35.0,31.0,10.0,4.0,10.0,7.0,51.0,42.0,97.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-21,2022-03-27,Roy Morgan,1404.0,Online,35.5,33.0,12.5,3.5,15.5,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-14,2022-03-20,Roy Morgan,1418.0,Telephone/online,37.5,31.0,12.0,3.0,16.5,,58.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-14,2022-03-16,Essential,1600.0,Online,35.0,36.0,9.0,4.0,9.0,7.0,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-03,2022-03-13,Roy Morgan,1947.0,Telephone/online,37.0,33.5,11.5,3.0,15.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-09,2022-03-12,Newspoll-YouGov,1520.0,Online,41.0,35.0,8.0,3.0,13.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-03-02,2022-03-06,Essential,1093.0,Online,35.0,36.0,10.0,3.0,7.0,7.0,49.0,44.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-24,2022-03-03,Roy Morgan,1141.0,Telephone/online,37.5,34.0,11.5,3.5,13.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-23,2022-02-26,Newspoll-YouGov,1525.0,Online,41.0,35.0,9.0,3.0,12.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-14,2022-02-23,Roy Morgan,2261.0,Telephone/online,37.5,32.5,12.5,3.5,14.0,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-17,2022-02-20,Essential,1089.0,Online,38.0,35.0,9.0,5.0,7.0,6.0,49.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-15,2022-02-20,Resolve Strategic,1604.0,Online,35.0,33.0,10.0,3.0,19.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-31,2022-02-13,Roy Morgan,2796.0,Telephone/online,38.5,33.0,11.5,4.0,13.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-09,2022-02-12,Newspoll-YouGov,1526.0,Online,41.0,34.0,8.0,3.0,14.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-02-02,2022-02-06,Essential,1069.0,Online,35.0,37.0,9.0,4.0,7.0,8.0,47.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-27,2022-01-30,Newspoll-YouGov,1523.0,Online,41.0,34.0,11.0,3.0,11.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-17,2022-01-30,Roy Morgan,2783.0,Telephone/online,37.5,33.0,11.5,3.5,14.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-20,2022-01-23,Essential,1062.0,Online,37.0,36.0,8.0,3.0,9.0,8.0,50.0,43.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-04,2022-01-16,Roy Morgan,2791.0,Telephone/online,37.0,34.5,12.0,3.0,13.5,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2022-01-11,2022-01-15,Resolve Strategic,1607.0,Online,35.0,34.0,11.0,3.0,17.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-12-11,2021-12-19,Roy Morgan,,Telephone/online,37.0,34.5,11.5,4.0,13.0,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-12-08,2021-12-13,Essential,1095.0,Online,36.0,36.0,9.0,4.0,6.0,8.0,47.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-12-01,2021-12-05,Essential,1094.0,Online,35.0,38.0,10.0,3.0,7.0,8.0,48.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-27,2021-12-05,Roy Morgan,2805.0,Telephone/online,36.0,34.5,12.5,3.5,13.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-12-01,2021-12-04,Newspoll-YouGov,1518.0,Online,38.0,36.0,10.0,3.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-17,2021-11-21,Essential,1095.0,Online,37.0,36.0,10.0,4.0,7.0,7.0,48.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-17,2021-11-21,Resolve Strategic,1781.0,Online,32.0,39.0,11.0,3.0,14.0,,,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-13,2021-11-21,Roy Morgan,2795.0,Telephone/online,35.5,35.5,12.0,3.5,13.5,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-10,2021-11-13,Newspoll-YouGov,1524.0,Online,38.0,37.0,11.0,2.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-11-03,2021-11-07,Essential,1089.0,Online,37.0,35.0,9.0,3.0,6.0,10.0,46.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-30,2021-11-07,Roy Morgan,2723.0,Telephone/online,35.0,36.5,11.5,3.0,14.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-20,2021-10-24,Essential,1781.0,Online,36.0,37.0,10.0,3.0,8.0,6.0,49.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-20,2021-10-24,Resolve Strategic,,Online,34.0,37.0,11.0,3.0,14.0,,,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-16,2021-10-24,Roy Morgan,2778.0,Telephone/online,35.0,36.5,13.5,3.5,11.5,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-20,2021-10-23,Newspoll-YouGov,1515.0,Online,38.0,35.0,11.0,3.0,13.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-06,2021-10-10,Essential,1097.0,Online,34.0,36.0,9.0,4.0,8.0,9.0,46.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-10-02,2021-10-10,Roy Morgan,2794.0,Telephone/online,36.0,37.5,11.5,3.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-29,2021-10-02,Newspoll-YouGov,1545.0,Online,37.0,37.0,11.0,2.0,13.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-22,2021-09-26,Essential,1094.0,Online,36.0,38.0,9.0,3.0,6.0,6.0,48.0,46.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-18,2021-09-26,Roy Morgan,2752.0,Telephone/online,36.0,36.0,12.5,3.5,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-15,2021-09-19,Resolve Strategic,1606.0,Online,31.0,39.0,10.0,4.0,16.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-15,2021-09-18,Newspoll-YouGov,2144.0,Online,38.0,37.0,10.0,3.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-08,2021-09-12,Essential,1100.0,Online,34.0,38.0,8.0,4.0,8.0,8.0,46.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-09-04,2021-09-12,Roy Morgan,2735.0,Telephone/online,35.0,39.5,13.0,3.0,10.0,,52.5,47.5,100.5,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-25,2021-08-29,Essential,1100.0,Online,36.0,38.0,10.0,4.0,6.0,7.0,48.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-21,2021-08-29,Roy Morgan,2735.0,Telephone/online,38.5,37.5,11.5,3.0,9.5,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-25,2021-08-28,Newspoll-YouGov,1528.0,Online,40.0,36.0,10.0,3.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-17,2021-08-21,Resolve Strategic,1607.0,Online,32.0,40.0,12.0,2.0,14.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-16,2021-08-16,Essential,,Online,36.0,37.0,9.0,3.0,6.0,8.0,47.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-07,2021-08-15,Roy Morgan,2747.0,Telephone/online,37.5,37.5,12.5,3.5,9.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-04,2021-08-07,Newspoll-YouGov,1527.0,Online,39.0,39.0,11.0,3.0,8.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-08-02,2021-08-02,Essential,,Online,35.0,38.0,9.0,4.0,6.0,8.0,47.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-24,2021-08-01,Roy Morgan,2709.0,Telephone/online,37.0,37.0,12.5,3.0,10.5,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-19,2021-07-19,Essential,,Online,36.0,37.0,10.0,4.0,6.0,8.0,47.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-10,2021-07-18,Roy Morgan,2737.0,Telephone/online,37.0,39.0,11.5,3.0,9.5,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-14,2021-07-17,Newspoll-YouGov,1506.0,Online,39.0,39.0,10.0,3.0,9.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-13,2021-07-17,Resolve Strategic,1607.0,Online,35.0,38.0,12.0,4.0,12.0,,,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-07-05,2021-07-05,Essential,,Online,36.0,37.0,8.0,4.0,5.0,8.0,48.0,44.0,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-23,2021-06-26,Newspoll-YouGov,1513.0,Online,37.0,41.0,11.0,3.0,8.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-21,2021-06-21,Essential,,Online,36.0,38.0,10.0,4.0,5.0,7.0,47.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-12,2021-06-20,Roy Morgan,2782.0,Telephone/online,34.5,41.5,12.0,3.5,8.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-13,2021-06-13,Resolve Strategic,1600.0,Online,36.0,40.0,10.0,3.0,12.0,,,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-07,2021-06-07,Essential,,Online,35.0,38.0,10.0,4.0,7.0,7.0,48.0,44.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-05-29,2021-06-06,Roy Morgan,2817.0,Telephone/online,35.5,40.0,11.5,3.0,10.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-06-02,2021-06-05,Newspoll-YouGov,1516.0,Online,36.0,41.0,11.0,3.0,9.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-05-24,2021-05-24,Essential,,Online,35.0,37.0,10.0,3.0,6.0,8.0,48.0,44.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-05-12,2021-05-16,Resolve Strategic,1622.0,Online,35.0,39.0,12.0,2.0,13.0,,,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-05-12,2021-05-15,Newspoll-YouGov,1506.0,Online,36.0,41.0,12.0,2.0,9.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-05-10,2021-05-10,Essential,,Online,36.0,38.0,9.0,3.0,6.0,8.0,48.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-04-26,2021-04-26,Essential,,Online,34.0,39.0,10.0,4.0,6.0,7.0,46.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-04-21,2021-04-24,Newspoll-YouGov,1514.0,Online,38.0,41.0,10.0,3.0,8.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-04-16,2021-04-16,Resolve Strategic,2000.0,CATI/online,33.0,38.0,12.0,6.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-04-12,2021-04-12,Essential,,Online,36.0,37.0,10.0,3.0,7.0,7.0,48.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-29,2021-03-29,Essential,,Online,36.0,39.0,8.0,3.0,7.0,7.0,47.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-24,2021-03-27,Newspoll-YouGov,1517.0,Online,38.0,40.0,11.0,2.0,9.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-15,2021-03-15,Essential,,Online,34.0,38.0,9.0,3.0,8.0,7.0,47.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-06,2021-03-14,Roy Morgan,2747.0,Telephone/online,34.5,41.0,12.5,2.5,9.5,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-10,2021-03-13,Newspoll-YouGov,1521.0,Online,39.0,39.0,10.0,3.0,9.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-03-01,2021-03-01,Essential,,Online,34.0,37.0,9.0,4.0,8.0,7.0,48.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-02-17,2021-02-20,Newspoll-YouGov,1504.0,Online,37.0,42.0,10.0,3.0,8.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-02-15,2021-02-15,Essential,,Online,35.0,39.0,8.0,4.0,7.0,6.0,47.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-02-06,2021-02-14,Roy Morgan,2786.0,Telephone/online,34.5,40.0,13.0,3.5,9.0,,50.5,49.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-01-27,2021-02-01,Essential,1092.0,Online,35.0,37.0,10.0,3.0,7.0,8.0,47.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-01-27,2021-01-30,Newspoll-YouGov,1512.0,Online,36.0,42.0,10.0,3.0,9.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2021-01-18,2021-01-18,Essential,,Online,33.0,40.0,10.0,3.0,7.0,7.0,45.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-12-14,2020-12-14,Essential,,Online,35.0,37.0,8.0,4.0,7.0,9.0,46.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-30,2020-11-30,Essential,,Online,33.0,41.0,8.0,4.0,6.0,8.0,43.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-25,2020-11-28,Newspoll-YouGov,1511.0,Online,36.0,43.0,11.0,2.0,8.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-14,2020-11-22,Roy Morgan,2824.0,Telephone/online,34.0,42.0,12.0,4.0,8.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-16,2020-11-16,Essential,,Online,35.0,38.0,9.0,4.0,6.0,7.0,47.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-04,2020-11-07,Newspoll-YouGov,1510.0,Online,35.0,43.0,11.0,3.0,8.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-11-02,2020-11-02,Essential,,Online,35.0,39.0,9.0,3.0,5.0,9.0,46.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-10-14,2020-10-19,Essential,,Online,35.0,39.0,9.0,3.0,7.0,8.0,45.0,48.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-10-12,2020-10-12,Essential,,Online,33.0,40.0,9.0,3.0,5.0,9.0,44.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-10-08,2020-10-10,Newspoll-YouGov,1527.0,Online,34.0,44.0,11.0,3.0,8.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-10-05,2020-10-05,Essential,,Online,34.0,39.0,9.0,5.0,6.0,7.0,46.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-09-21,2020-09-21,Essential,,Online,31.0,41.0,10.0,4.0,5.0,9.0,42.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-09-16,2020-09-19,Newspoll-YouGov,2068.0,Online,34.0,43.0,12.0,3.0,8.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-09-07,2020-09-07,Essential,,Online,32.0,38.0,10.0,3.0,9.0,8.0,47.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-08-26,2020-08-29,Newspoll-YouGov,1507.0,Online,36.0,41.0,11.0,3.0,9.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-08-24,2020-08-24,Essential,,Online,35.0,39.0,9.0,4.0,6.0,7.0,45.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-08-08,2020-08-16,Roy Morgan,2841.0,Telephone/online,32.5,46.0,11.0,3.0,7.5,,46.0,54.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-08-10,2020-08-10,Essential,,Online,34.0,38.0,9.0,4.0,5.0,10.0,44.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-08-05,2020-08-08,Newspoll-YouGov,1509.0,Online,33.0,43.0,11.0,4.0,9.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-07-23,2020-07-26,Essential,1058.0,Online,35.0,38.0,9.0,4.0,6.0,8.0,47.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-07-11,2020-07-19,Roy Morgan,2589.0,Telephone/online,33.5,43.5,11.0,2.5,9.5,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-07-15,2020-07-18,Newspoll-YouGov,1850.0,Online,34.0,44.0,10.0,4.0,8.0,,47.0,53.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-07-13,2020-07-13,Essential,1054.0,Online,34.0,37.0,10.0,4.0,6.0,9.0,46.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-29,2020-06-29,Essential,1079.0,Online,33.0,39.0,9.0,4.0,6.0,8.0,45.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-24,2020-06-27,Newspoll-YouGov,1521.0,Online,35.0,42.0,11.0,3.0,9.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-22,2020-06-22,Essential,1079.0,Online,33.0,39.0,10.0,5.0,6.0,7.0,46.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-13,2020-06-21,Roy Morgan,2593.0,Telephone/online,34.5,42.5,10.5,4.0,8.5,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-15,2020-06-15,Essential,1087.0,Online,35.0,38.0,9.0,5.0,7.0,7.0,47.0,47.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-08,2020-06-08,Essential,1073.0,Online,33.0,40.0,9.0,4.0,6.0,8.0,45.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-06-03,2020-06-06,Newspoll-YouGov,1512.0,Online,34.0,42.0,12.0,4.0,8.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-05-13,2020-05-16,Newspoll-YouGov,1504.0,Online,35.0,43.0,10.0,3.0,9.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-04-18,2020-04-26,Roy Morgan,2806.0,Telephone/online,33.0,43.5,11.5,3.0,9.0,,48.5,51.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-04-22,2020-04-25,Newspoll-YouGov,1519.0,Online,36.0,41.0,12.0,4.0,7.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-04-01,2020-04-03,Newspoll-YouGov,1508.0,Online,34.0,42.0,13.0,5.0,6.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-03-11,2020-03-14,Newspoll-YouGov,1501.0,Online,36.0,40.0,12.0,4.0,8.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-02-19,2020-02-22,Newspoll-YouGov,1513.0,Online,34.0,38.0,13.0,4.0,11.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-01-20,2020-02-03,ANU,3249.0,CATI/online,33.4,34.8,14.7,,10.5,,,,93.4,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-01-29,2020-02-01,Newspoll-YouGov,1510.0,Online,35.0,38.0,13.0,4.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2020-01-08,2020-01-11,Newspoll-YouGov,1505.0,Online,36.0,40.0,12.0,4.0,8.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-12-04,2019-12-08,Newspoll-YouGov,1503.0,Online,33.0,42.0,11.0,5.0,9.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-11-21,2019-11-23,Newspoll-YouGov,1519.0,Online[141],33.0,41.0,12.0,5.0,9.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-11-07,2019-11-10,Newspoll-YouGov,1682.0,IVR/online,35.0,40.0,12.0,7.0,6.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-10-17,2019-10-20,Newspoll-YouGov,1634.0,IVR/online,33.0,42.0,13.0,6.0,6.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-09-26,2019-09-29,Newspoll-YouGov,1658.0,IVR/online,33.0,42.0,13.0,6.0,6.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-09-05,2019-09-07,Newspoll-YouGov,1661.0,IVR/online,35.0,43.0,12.0,5.0,5.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-08-15,2019-08-18,Newspoll-YouGov,1623.0,IVR/online,34.0,42.0,11.0,4.0,9.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+2019-07-25,2019-07-28,Newspoll-YouGov,1601.0,IVR/online,33.0,44.0,11.0,3.0,9.0,,47.0,53.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election

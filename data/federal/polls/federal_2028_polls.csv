@@ -1,0 +1,195 @@
+fieldwork_start,fieldwork_end,pollster,sample_size,mode,alp,lnp,grn,onp,oth,und,tpp_alp,tpp_lnp,printed_total,source_page
+2026-12-08,2026-12-15,YouGov,1500.0,Online,23.0,24.0,16.0,27.0,10.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-12-09,2026-12-14,Essential,1010.0,Online,27.0,26.0,12.0,27.0,9.0,,42.0,53.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-01,2026-12-13,Roy Morgan,2714.0,Online,22.5,27.5,16.0,23.0,11.0,,46.0,54.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-12-07,2026-12-10,Newspoll,1232.0,Online,25.0,26.0,15.0,26.0,8.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-12-01,2026-12-05,Resolve,2250.0,Telephone & online,25.0,26.0,12.0,26.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-23,2026-12-03,RedBridge,3007.0,Online,25.0,25.0,14.0,28.0,8.0,,44.0,56.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-13,2026-12-02,DemosAU (MRP),7874.0,Online,25.0,24.0,13.0,26.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-24,2026-12-01,YouGov,1500.0,Online,24.0,23.0,14.0,27.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-16,2026-11-29,Roy Morgan,2636.0,Online,23.5,26.5,15.5,21.5,13.0,,47.5,52.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-18,2026-11-23,Essential,1087.0,Online,26.0,25.0,13.0,26.0,10.0,,45.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-18,2026-11-22,DemosAU,1464.0,Online,27.0,25.0,12.0,23.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-16,2026-11-19,Newspoll,1229.0,Online,27.0,22.0,14.0,27.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-10,2026-11-17,YouGov,1500.0,Online,24.0,22.0,15.0,26.0,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-09,2026-11-15,Roy Morgan,1595.0,Online,24.5,25.5,14.5,23.5,12.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-26,2026-11-08,Roy Morgan,2574.0,Online,25.5,22.0,15.0,24.5,13.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-02,2026-11-07,Resolve,2250.0,Telephone & online,28.0,22.0,13.0,25.0,11.0,,,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-02,2026-11-06,RedBridge,1005.0,Online,26.0,25.0,13.0,28.0,8.0,,47.0,53.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-28,2026-11-03,Spectre Strategy,2093.0,Online,25.0,24.0,13.0,28.0,10.0,,47.0,53.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-27,2026-11-03,YouGov,1500.0,Online,25.0,23.0,13.0,27.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-26,2026-10-29,Newspoll,1200.0,Online,27.0,21.0,13.0,28.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-23,2026-10-26,DemosAU,1500.0,Online,26.0,24.0,13.0,26.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-21,2026-10-26,Essential,1087.0,Online,28.0,23.0,12.0,28.0,10.0,,44.0,52.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-12,2026-10-25,Roy Morgan,2711.0,Online,26.0,23.5,15.5,22.5,12.5,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-13,2026-10-20,YouGov,1500.0,Online,24.0,23.0,14.0,27.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-28,2026-10-11,Roy Morgan,2655.0,Online,26.0,21.5,15.0,24.0,13.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-06,2026-10-10,Resolve,2250.0,Telephone & online,29.0,23.0,12.0,25.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-10-05,2026-10-08,Newspoll,1241.0,Online,29.0,20.0,14.0,28.0,9.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-29,2026-10-06,YouGov,1500.0,Online,25.0,21.0,15.0,28.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-28,2026-10-02,RedBridge,1000.0,Online,28.0,21.0,11.0,29.0,11.0,,46.0,54.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-23,2026-09-28,Essential,1022.0,Online,29.0,22.0,12.0,25.0,12.0,,48.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-14,2026-09-27,Roy Morgan,2569.0,Online,26.0,22.5,14.5,25.5,11.0,,52.5,47.5,99.5,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-15,2026-09-21,YouGov,1500.0,Online,26.0,21.0,14.0,27.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-14,2026-09-20,Roy Morgan,1561.0,Online,25.0,21.5,15.5,25.5,12.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-04,2026-09-19,DemosAU (MRP),9740.0,Online,27.0,22.0,13.0,26.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-14,2026-09-17,Newspoll,1244.0,Online,27.0,19.0,13.0,30.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-10,2026-09-14,DemosAU,1583.0,Online,28.0,20.0,13.0,26.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-07,2026-09-13,Roy Morgan,1583.0,Online,25.0,21.5,16.0,25.0,12.5,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-06,2026-09-12,Resolve,2256.0,Telephone & online,28.0,24.0,11.0,27.0,9.0,,,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-09-01,2026-09-08,YouGov,1500.0,Online,26.0,18.0,12.0,30.0,14.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-31,2026-09-06,Roy Morgan,1541.0,Online,27.0,21.5,14.5,26.5,10.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-26,2026-08-31,Essential,1050.0,Online,26.0,26.0,13.0,23.0,11.0,,45.0,50.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-24,2026-08-30,Roy Morgan,1585.0,Online,29.5,20.5,13.5,23.5,13.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-24,2026-08-28,Newspoll,1243.0,Online,29.0,19.0,13.0,30.0,9.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-24,2026-08-28,RedBridge,1006.0,Online,29.0,22.0,12.0,28.0,9.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-18,2026-08-24,YouGov,1510.0,Online,29.0,21.0,12.0,26.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-17,2026-08-23,Roy Morgan,1508.0,Online,27.0,21.0,14.0,27.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-18,2026-08-20,DemosAU,1562.0,Online,26.0,25.0,12.0,24.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-11,2026-08-16,Roy Morgan,1576.0,Online,28.5,23.5,12.5,25.0,10.5,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-09,2026-08-15,Resolve,2256.0,Telephone & online,28.0,23.0,12.0,26.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-04,2026-08-10,YouGov,1500.0,Online,28.0,22.0,12.0,24.0,14.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-03,2026-08-09,Roy Morgan,1647.0,Online,25.5,22.0,15.5,26.0,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-08-03,2026-08-07,Newspoll,1242.0,Online,29.0,18.0,14.0,29.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-27,2026-08-02,Roy Morgan,1531.0,Online,27.5,23.5,15.0,24.0,10.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-27,2026-07-30,RedBridge,1001.0,Online,29.0,22.0,10.0,31.0,8.0,,48.0,52.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-21,2026-07-28,YouGov,1500.0,Online,28.0,22.0,13.0,25.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-22,2026-07-27,Essential,1060.0,Online,31.0,22.0,12.0,25.0,10.0,,48.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-20,2026-07-26,Roy Morgan,1643.0,Online,27.5,22.0,14.0,25.5,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-11,2026-07-23,Spectre Strategy,1434.0,Online,28.0,23.0,12.0,26.0,11.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-13,2026-07-19,Roy Morgan,1679.0,Online,27.5,23.0,14.0,22.5,13.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-13,2026-07-16,Newspoll,1238.0,Online,30.0,19.0,12.0,30.0,9.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-07,2026-07-14,YouGov,1500.0,Online,28.0,20.0,12.0,26.0,14.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-06,2026-07-12,Roy Morgan,1612.0,Online,27.5,20.0,12.5,28.0,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-06,2026-07-11,Resolve,2252.0,Telephone & online,28.0,23.0,12.0,26.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-07-03,2026-07-08,DemosAU,2694.0,Online,26.0,21.0,14.0,29.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-28,2026-07-05,Roy Morgan,1584.0,Online,28.0,21.5,14.0,22.5,14.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-23,2026-06-30,YouGov,1502.0,Online,29.0,17.0,13.0,30.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-24,2026-06-29,Essential,1017.0,Online,30.0,23.0,10.0,26.0,10.0,,46.0,48.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-22,2026-06-28,Roy Morgan,1639.0,Online,28.0,21.5,13.0,26.0,11.5,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-22,2026-06-26,RedBridge,1006.0,Online,30.0,18.0,14.0,29.0,9.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-22,2026-06-25,Newspoll,1235.0,Online,33.0,17.0,13.0,29.0,8.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-15,2026-06-21,Roy Morgan,1575.0,Online,27.0,17.5,13.5,31.5,10.5,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-16,2026-06-18,DemosAU,1497.0,Online,27.0,18.0,13.0,30.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-09,2026-06-16,YouGov,1500.0,Online,26.0,21.0,13.0,28.0,12.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-08,2026-06-14,Roy Morgan,1583.0,Online,28.0,17.0,14.0,29.5,11.5,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-08,2026-06-13,Resolve,1801.0,Telephone & online,28.0,20.0,12.0,29.0,12.0,,,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-01,2026-06-07,Roy Morgan,1631.0,Online,26.0,17.5,15.5,29.5,11.5,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-06-01,2026-06-04,Newspoll,1240.0,Online,30.0,18.0,11.0,31.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-26,2026-06-02,YouGov,1471.0,Online,26.0,20.0,13.0,29.0,12.0,,51.5,48.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-25,2026-05-31,Roy Morgan,1542.0,Online,27.0,20.0,13.5,27.0,12.5,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-25,2026-05-28,RedBridge,1005.0,Online,28.0,20.0,12.0,31.0,9.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-22,2026-05-26,Agenda C Synesis,1232.0,Online,29.0,18.0,10.0,24.0,19.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-25,2026-05-26,Fox & Hedgehog,1700.0,Online,29.0,25.0,10.0,27.0,9.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-20,2026-05-25,Essential,1027.0,Online,29.0,23.0,11.0,28.0,9.0,,48.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-18,2026-05-24,Roy Morgan,1613.0,Online,27.5,23.0,13.5,25.5,10.5,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-15,2026-05-20,DemosAU,1502.0,Online,26.0,23.0,13.0,28.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-12,2026-05-19,YouGov,1500.0,Online,28.0,23.0,13.0,25.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-14,2026-05-17,Newspoll,1252.0,Online,31.0,20.0,12.0,27.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-11,2026-05-17,Roy Morgan,1668.0,Online,29.5,24.0,11.5,24.5,10.5,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-13,2026-05-16,Resolve,1800.0,Telephone & online,29.0,23.0,12.0,24.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-13,2026-05-15,Freshwater,1384.0,Online,29.0,25.0,11.0,26.0,9.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-29,2026-05-14,RedBridge,6015.0,Online,31.0,21.0,11.0,28.0,9.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-13,2026-05-14,Roy Morgan,2348.0,SMS,28.5,16.5,11.5,32.0,11.5,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-13,2026-05-13,Wolf & Smith,1002.0,Online,30.0,24.0,11.0,22.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-05-04,2026-05-10,Roy Morgan,1605.0,Online,30.5,25.0,11.5,22.0,11.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-28,2026-05-05,YouGov,1500.0,Online,30.0,21.0,14.0,24.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-27,2026-05-03,Roy Morgan,1681.0,Online,29.5,24.0,13.0,21.5,12.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-28,2026-04-30,Freshwater,1046.0,Online,32.0,23.0,12.0,25.0,8.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-24,2026-04-30,RedBridge,1014.0,Online,31.0,22.0,13.0,27.0,7.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-22,2026-04-27,Essential,1002.0,Online,30.0,24.0,11.0,25.0,10.0,,47.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-20,2026-04-26,Roy Morgan,1587.0,Online,30.0,22.5,14.0,22.5,11.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-14,2026-04-21,YouGov,1500.0,Online,27.0,20.0,14.0,27.0,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-13,2026-04-19,Roy Morgan,1620.0,Online,30.5,23.0,13.5,21.5,11.5,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-13,2026-04-18,Resolve,1807.0,Telephone & online,32.0,23.0,12.0,22.0,11.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-13,2026-04-16,Newspoll,1235.0,Online,31.0,21.0,13.0,24.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-09,2026-04-14,DemosAU,1439.0,Online,26.0,23.0,13.0,26.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-06,2026-04-12,Roy Morgan,1512.0,Online,30.0,22.5,12.5,24.5,10.5,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-04-02,2026-04-08,Spectre Strategy,1002.0,Online,28.0,24.0,12.0,26.0,10.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-31,2026-04-07,YouGov,1500.0,Online,30.0,20.0,13.0,25.0,13.0,,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-30,2026-04-05,Roy Morgan,1411.0,Online,30.5,24.0,12.0,21.5,12.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-27,2026-03-29,Freshwater,1050.0,Online,32.0,23.0,12.0,25.0,8.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-23,2026-03-29,Roy Morgan,1562.0,Online,30.0,22.5,13.5,23.5,10.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-23,2026-03-27,RedBridge,1003.0,Online,32.0,17.0,13.0,29.0,9.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-23,2026-03-26,Newspoll,1232.0,Online,31.0,21.0,12.0,26.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-24,2026-03-25,Fox & Hedgehog,1810.0,Online,30.0,23.0,13.0,23.0,11.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-17,2026-03-24,YouGov,1500.0,Online,29.0,19.0,13.0,27.0,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-18,2026-03-23,Essential,1008.0,Online,31.0,24.0,10.0,24.0,12.0,,46.0,47.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-16,2026-03-22,Roy Morgan,1664.0,Online,27.0,25.5,13.5,23.5,10.5,,52.5,47.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-12,2026-03-19,YouGov,1502.0,Online,28.0,21.0,13.0,26.0,11.0,,,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-09,2026-03-15,Roy Morgan,1649.0,Online,28.5,24.0,12.5,22.5,12.5,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-09,2026-03-14,Resolve,1803.0,Telephone & online,29.0,22.0,12.0,24.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-03,2026-03-10,YouGov,1500.0,Online,30.0,19.0,13.0,26.0,12.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-03-02,2026-03-08,Roy Morgan,1532.0,Online,26.5,22.5,14.5,23.5,13.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-13,2026-03-03,DemosAU (MRP),8424.0,Online,29.0,21.0,12.0,27.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-23,2026-03-01,Roy Morgan,1554.0,Online,30.5,23.5,11.5,22.0,12.5,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-23,2026-02-27,RedBridge,1006.0,Online,32.0,15.0,12.0,28.0,9.0,,54.0,46.0,96.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-23,2026-02-26,Newspoll,1237.0,Online,32.0,20.0,11.0,27.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-17,2026-02-24,YouGov,1500.0,Online,29.0,17.0,13.0,24.0,12.0,,53.0,47.0,95.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-18,2026-02-23,Essential,1002.0,Online,30.0,26.0,11.0,22.0,11.0,,49.5,50.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-16,2026-02-22,Roy Morgan,1649.0,Online,31.0,24.0,12.5,20.5,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-16,2026-02-20,DemosAU,1551.0,Online,29.0,21.0,12.0,28.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-17,2026-02-19,Fox & Hedgehog,1625.0,Online,30.0,24.0,12.0,25.0,9.0,,51.0,49.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-13,2026-02-16,Roy Morgan,526.0,Online,32.0,23.5,12.5,21.5,10.5,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-08,2026-02-14,Resolve,1717.0,Telephone & online,32.0,23.0,11.0,23.0,12.0,,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-09,2026-02-13,Roy Morgan,1216.0,Online,30.5,20.0,13.0,25.0,11.5,,58.5,41.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-06,2026-02-12,RedBridge,2010.0,Online,34.0,17.0,11.0,28.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-08,2026-02-12,Resolve,1717.0,Telephone & online,31.0,20.0,12.0,25.0,13.0,,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-03,2026-02-10,YouGov,1561.0,Online,30.0,15.0,12.0,28.0,11.0,,54.0,46.0,96.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-05,2026-02-08,Newspoll,1234.0,Online,33.0,18.0,12.0,27.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-02-02,2026-02-08,Roy Morgan,1584.0,Online,28.5,22.5,13.5,24.5,11.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-26,2026-02-01,Roy Morgan,1401.0,Online,30.5,20.5,12.5,25.0,11.5,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-22,2026-01-29,RedBridge,1003.0,Online,34.0,15.0,11.0,26.0,10.0,,56.0,44.0,96.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-20,2026-01-27,YouGov,1500.0,Online,31.0,16.0,12.0,25.0,12.0,,55.0,45.0,96.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-19,2026-01-25,Roy Morgan,1933.0,Online,30.5,22.5,13.0,22.5,11.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-20,2026-01-23,Essential,1022.0,Online,31.0,25.0,9.0,22.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-13,2026-01-21,DemosAU,1933.0,Online,30.0,21.0,13.0,24.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-16,2026-01-18,Freshwater,1050.0,Online,33.0,28.0,11.0,19.0,9.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-12,2026-01-18,Roy Morgan,1630.0,Online,28.5,24.0,13.5,21.0,13.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-12,2026-01-16,Newspoll,1224.0,Online,32.0,21.0,12.0,22.0,13.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-12,2026-01-16,Resolve,1800.0,Telephone & online,30.0,28.0,10.0,18.0,14.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-05,2026-01-11,Roy Morgan,1676.0,Online,30.0,30.5,13.5,15.0,11.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-05,2026-01-06,DemosAU,1027.0,Online,29.0,23.0,12.0,23.0,13.0,,52.0,48.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-01-05,2026-01-06,Fox & Hedgehog,1608.0,Online,29.0,25.0,14.0,21.0,11.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-16,2025-12-23,YouGov,1869.0,Online,30.0,24.0,13.0,20.0,13.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-17,2025-12-20,Resolve,1010.0,Telephone & Online,32.0,28.0,12.0,16.0,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-08,2025-12-14,Roy Morgan,1574.0,Online,30.5,27.5,13.0,17.0,12.0,,54.5,45.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-05,2025-12-12,RedBridge,1012.0,Online,35.0,26.0,13.0,17.0,9.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-03,2025-12-08,Essential,1300.0,Online,34.0,26.0,10.0,17.0,12.0,,52.1,47.9,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-12-02,2025-12-07,Resolve,1800.0,Telephone & Online,35.0,26.0,11.0,14.0,14.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-26,2025-12-02,YouGov,1605.0,Online,32.0,24.0,13.0,19.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-07,2025-11-26,RedBridge,4775.0,Online,35.0,26.0,10.0,18.0,11.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-19,2025-11-24,Essential,1020.0,Online,36.0,27.0,11.0,15.0,13.0,,53.2,46.8,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-17,2025-11-20,Newspoll,1245.0,Online,36.0,24.0,13.0,15.0,12.0,,58.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-04,2025-11-17,Spectre Strategy,1007.0,Online,33.0,25.0,12.5,17.5,12.0,,53.0,47.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-12,2025-11-17,YouGov (MRP),3530.0,Online,34.0,26.0,12.0,18.0,10.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-20,2025-11-16,Roy Morgan,5248.0,Online,33.0,27.0,12.5,14.0,13.5,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-07,2025-11-13,RedBridge,1011.0,Online,38.0,24.0,9.0,18.0,11.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-05,2025-11-11,DemosAU (MRP),6928.0,Online,33.0,24.0,13.0,17.0,13.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-11-04,2025-11-08,Resolve,1804.0,Telephone & Online,33.0,29.0,12.0,12.0,13.0,,53.0,47.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-27,2025-10-30,Newspoll,1265.0,Online,36.0,24.0,11.0,15.0,14.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-23,2025-10-30,YouGov,4578.0,Online,33.0,27.0,12.0,13.0,15.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-22,2025-10-27,Essential,1041.0,Online,36.0,26.0,9.0,15.0,14.0,,53.2,46.8,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-15,2025-10-20,Freshwater,1530.0,Online,33.0,31.0,14.0,10.0,11.0,,55.0,45.0,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-22,2025-10-19,Roy Morgan,4908.0,Online,35.0,27.0,13.0,12.0,13.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-10-07,2025-10-12,Resolve,1800.0,Telephone & Online,34.0,28.0,11.0,12.0,16.0,,55.0,45.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-25,2025-10-07,RedBridge,1997.0,Online,34.0,29.0,11.0,14.0,12.0,,54.0,46.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-29,2025-10-02,Newspoll,1264.0,Online,37.0,28.0,12.0,11.0,12.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-25,2025-09-30,YouGov,1329.0,Online,34.0,27.0,12.0,12.0,22.0,,56.0,44.0,107.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-24,2025-09-29,Essential,1001.0,Online,35.0,27.0,11.0,13.0,14.0,,53.7,46.3,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-08-25,2025-09-21,Roy Morgan,5084.0,Online,34.0,30.0,12.0,9.5,14.5,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-09,2025-09-13,Resolve,1800.0,Telephone & Online,35.0,27.0,11.0,12.0,15.0,,55.0,45.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-09-08,2025-09-11,Newspoll,1283.0,Online,36.0,27.0,13.0,10.0,14.0,,58.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-08-19,2025-09-08,RedBridge,5326.0,Online,35.0,30.0,11.0,11.0,13.0,,53.5,46.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-07-28,2025-08-24,Roy Morgan,5001.0,Online,34.0,30.0,12.0,9.0,15.0,,56.5,43.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-08-09,2025-08-16,Resolve,1800.0,Telephone & Online,37.0,29.0,12.0,9.0,14.0,,59.0,41.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-08-11,2025-08-14,Newspoll,1283.0,Online,36.0,30.0,12.0,9.0,13.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-06-30,2025-07-27,Roy Morgan,5159.0,Online,36.5,31.0,12.0,7.0,13.5,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-07-13,2025-07-18,Resolve,2311.0,Telephone & Online,35.0,29.0,12.0,8.0,16.0,,56.0,44.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-07-14,2025-07-17,Newspoll,1264.0,Online,36.0,29.0,12.0,8.0,15.0,,57.0,43.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-07-05,2025-07-06,DemosAU,1199.0,Online,36.0,26.0,14.0,9.0,15.0,,59.0,41.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-06-27,2025-07-01,Spectre Strategy,1001.0,Online,35.9,31.0,12.8,7.9,12.3,,56.5,43.5,99.9,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-06-19,2025-06-30,RedBridge,4036.0,Online,37.0,31.0,11.0,9.0,12.0,,55.5,44.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-06-23,2025-06-29,Roy Morgan,1522.0,Online,36.5,30.5,12.0,8.5,12.5,,57.5,42.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-06-02,2025-06-22,Roy Morgan,3957.0,Online,37.5,31.0,12.0,6.0,13.5,,58.0,42.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2025-05-05,2025-06-01,Roy Morgan,5128.0,Online,37.0,31.0,11.5,6.0,14.5,,58.5,41.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election

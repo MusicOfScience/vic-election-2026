@@ -4,7 +4,7 @@ Saves each file exactly as the AEC serves it (first line is the AEC's generation
 stamp) under data/federal/aec/<year>/ and writes manifest.json with the source
 URL, size and SHA-256 of every file.
 
-    python3 model/scripts/fetch_aec_federal.py            # 2019, 2022 and 2025
+    python3 model/scripts/fetch_aec_federal.py            # 2016, 2019, 2022 and 2025
     python3 model/scripts/fetch_aec_federal.py --years 2025
 
 Source: results.aec.gov.au (c) Commonwealth of Australia (AEC), CC BY 4.0.
@@ -17,7 +17,7 @@ import json
 import urllib.request
 from pathlib import Path
 
-EVENTS = {2019: 24310, 2022: 27966, 2025: 31496}
+EVENTS = {2016: 20499, 2019: 24310, 2022: 27966, 2025: 31496}
 FILES = (
     "HouseCandidatesDownload",
     "HouseMembersElectedDownload",
@@ -31,6 +31,7 @@ FILES = (
     "SenateCandidatesDownload",
     "SenateSenatorsElectedDownload",
     "SenateFirstPrefsByStateByGroupByVoteTypeDownload",
+    "SenateFirstPrefsByDivisionByVoteTypeDownload",
 )
 REPO = Path(__file__).resolve().parents[2]
 

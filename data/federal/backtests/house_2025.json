@@ -1,0 +1,377 @@
+{
+ "year": 2025,
+ "polling_day": "2025-05-03",
+ "polls_used": 289,
+ "local_information": {
+  "state_shifts": {
+   "ACT": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "ONP": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "NSW": {
+    "ALP": -0.049,
+    "LIB_NAT": 0.018,
+    "ONP": 0.016,
+    "GRN": 0.07,
+    "OTH_IND": -0.028
+   },
+   "NT": {
+    "ALP": 0.0,
+    "LIB_NAT": 0.0,
+    "ONP": 0.0,
+    "GRN": 0.0,
+    "OTH_IND": 0.0
+   },
+   "QLD": {
+    "ALP": 0.024,
+    "LIB_NAT": 0.027,
+    "ONP": -0.068,
+    "GRN": -0.026,
+    "OTH_IND": 0.027
+   },
+   "SA": {
+    "ALP": 0.018,
+    "LIB_NAT": -0.061,
+    "ONP": 0.095,
+    "GRN": -0.066,
+    "OTH_IND": 0.139
+   },
+   "TAS": {
+    "ALP": -0.001,
+    "LIB_NAT": 0.01,
+    "ONP": 0.0,
+    "GRN": 0.002,
+    "OTH_IND": 0.174
+   },
+   "VIC": {
+    "ALP": -0.051,
+    "LIB_NAT": 0.111,
+    "ONP": 0.016,
+    "GRN": -0.03,
+    "OTH_IND": -0.06
+   },
+   "WA": {
+    "ALP": -0.007,
+    "LIB_NAT": 0.01,
+    "ONP": 0.08,
+    "GRN": -0.013,
+    "OTH_IND": -0.086
+   }
+  },
+  "seat_polls_used": 258,
+  "divisions_with_seat_polls": 150
+ },
+ "train_years": [
+  2019,
+  2022
+ ],
+ "sims": 2000,
+ "hold_baseline_winner_accuracy": 0.8733,
+ "as_was": {
+  "statewide_error_pp": {
+   "ALP": -1.46,
+   "LIB_NAT": 3.74,
+   "ONP": -2.34,
+   "GRN": 1.28,
+   "OTH_IND": -1.23
+  },
+  "statewide_in_80": {
+   "ALP": true,
+   "LIB_NAT": false,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "statewide_in_90": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "district_primary_mae": 3.52,
+  "winner_accuracy": 0.86,
+  "brier": 0.18,
+  "log_loss": 0.3114,
+  "final_pair_accuracy": 0.8933,
+  "final_pairs_scored": 150,
+  "tcp_mae": 4.59,
+  "tcp_scored": 149,
+  "seats_mean": {
+   "ALP": 79.6,
+   "LIB_NAT": 53.9,
+   "ONP": 0.2,
+   "GRN": 4.1,
+   "OTH_IND": 12.2
+  },
+  "seats_actual": {
+   "ALP": 94,
+   "LIB_NAT": 43,
+   "ONP": 0,
+   "GRN": 1,
+   "OTH_IND": 12
+  },
+  "seats_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": false,
+   "OTH_IND": true
+  }
+ },
+ "national_vote_set_to_actual": {
+  "statewide_error_pp": {
+   "ALP": 0.0,
+   "LIB_NAT": 0.0,
+   "ONP": 0.0,
+   "GRN": 0.0,
+   "OTH_IND": 0.0
+  },
+  "statewide_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "statewide_in_90": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  },
+  "district_primary_mae": 3.27,
+  "winner_accuracy": 0.9,
+  "brier": 0.1734,
+  "log_loss": 0.3214,
+  "final_pair_accuracy": 0.8867,
+  "final_pairs_scored": 150,
+  "tcp_mae": 4.23,
+  "tcp_scored": 149,
+  "seats_mean": {
+   "ALP": 84.0,
+   "LIB_NAT": 42.6,
+   "ONP": 6.0,
+   "GRN": 3.4,
+   "OTH_IND": 14.0
+  },
+  "seats_actual": {
+   "ALP": 94,
+   "LIB_NAT": 43,
+   "ONP": 0,
+   "GRN": 1,
+   "OTH_IND": 12
+  },
+  "seats_in_80": {
+   "ALP": true,
+   "LIB_NAT": true,
+   "ONP": true,
+   "GRN": true,
+   "OTH_IND": true
+  }
+ },
+ "as_was_misses": [
+  "Bennelong: ALP won, forecast LIB_NAT (0.53)",
+  "Calare: OTH_IND won, forecast LIB_NAT (0.54)",
+  "Hughes: ALP won, forecast LIB_NAT (0.90)",
+  "Brisbane: ALP won, forecast GRN (0.47)",
+  "Forde: ALP won, forecast LIB_NAT (0.69)",
+  "Griffith: ALP won, forecast GRN (0.82)",
+  "Leichhardt: ALP won, forecast LIB_NAT (0.67)",
+  "Petrie: ALP won, forecast LIB_NAT (0.71)",
+  "Bass: ALP won, forecast LIB_NAT (0.51)",
+  "Braddon: ALP won, forecast LIB_NAT (0.52)",
+  "Aston: ALP won, forecast LIB_NAT (0.59)",
+  "Deakin: ALP won, forecast LIB_NAT (0.53)",
+  "Goldstein: LIB_NAT won, forecast OTH_IND (0.60)",
+  "Melbourne: ALP won, forecast GRN (0.98)",
+  "Menzies: ALP won, forecast LIB_NAT (0.60)",
+  "Wannon: LIB_NAT won, forecast OTH_IND (0.59)",
+  "Forrest: LIB_NAT won, forecast ALP (0.52)",
+  "O'Connor: LIB_NAT won, forecast ALP (0.53)",
+  "Dickson: ALP won, forecast LIB_NAT (0.57)",
+  "Bonner: ALP won, forecast LIB_NAT (0.65)",
+  "Monash: LIB_NAT won, forecast OTH_IND (0.41)"
+ ],
+ "national_vote_set_to_actual_misses": [
+  "Cowper: LIB_NAT won, forecast OTH_IND",
+  "Hughes: ALP won, forecast LIB_NAT",
+  "Forde: ALP won, forecast LIB_NAT",
+  "Griffith: ALP won, forecast GRN",
+  "Leichhardt: ALP won, forecast LIB_NAT",
+  "Petrie: ALP won, forecast LIB_NAT",
+  "Goldstein: LIB_NAT won, forecast OTH_IND",
+  "Melbourne: ALP won, forecast GRN",
+  "Wannon: LIB_NAT won, forecast OTH_IND",
+  "Canning: LIB_NAT won, forecast ALP",
+  "Forrest: LIB_NAT won, forecast ALP",
+  "O'Connor: LIB_NAT won, forecast ALP",
+  "Bonner: ALP won, forecast LIB_NAT",
+  "Durack: LIB_NAT won, forecast ALP",
+  "Monash: LIB_NAT won, forecast OTH_IND"
+ ],
+ "config": {
+  "poll": {
+   "mode": "v2",
+   "half_life": 21,
+   "trend": true,
+   "trend_damping": 0.5,
+   "error_sd": {
+    "ALP": 2.3,
+    "LIB_NAT": 2.7,
+    "ONP": 3.0,
+    "GRN": 2.0,
+    "OTH_IND": 1.5
+   },
+   "rho_alp_coalition": -0.5
+  },
+  "spatial": {
+   "incumbency": {
+    "ALP": -0.0013339708123698986,
+    "LIB_NAT": 0.021808712467923066,
+    "GRN": 0.200859922654323
+   },
+   "region_sd": {
+    "ALP": 0.14428798697663833,
+    "LIB_NAT": 0.11664795375679546,
+    "GRN": 0.1314989124201428,
+    "OTH_IND": 0.32555943151389255,
+    "ONP": 0.14428798697663833
+   },
+   "district_sd": {
+    "ALP": 0.16399431204773499,
+    "LIB_NAT": 0.14693917351894706,
+    "GRN": 0.1914607788194125,
+    "OTH_IND": 0.38322015307357477,
+    "ONP": 0.1914607788194125
+   },
+   "grn_local_coef": 0.85,
+   "personal_vote": {
+    "OTH_IND": 0.4227
+   }
+  },
+  "count": {
+   "mode": "candidate",
+   "state_noise": 0.25,
+   "district_noise": 0.25
+  }
+ },
+ "personal_vote_cases": [
+  {
+   "cycle": "FED2019",
+   "district": "Kennedy",
+   "member": "KATTER",
+   "prior_oth_ind_share": 0.4269,
+   "outcome_oth_ind_share": 0.5038,
+   "national_oth_ind_log_change": 0.0045
+  },
+  {
+   "cycle": "FED2019",
+   "district": "Mayo",
+   "member": "SHARKIE",
+   "prior_oth_ind_share": 0.3835,
+   "outcome_oth_ind_share": 0.3943,
+   "national_oth_ind_log_change": 0.0045
+  },
+  {
+   "cycle": "FED2022",
+   "district": "Warringah",
+   "member": "STEGGALL",
+   "prior_oth_ind_share": 0.4801,
+   "outcome_oth_ind_share": 0.4876,
+   "national_oth_ind_log_change": 0.2118
+  },
+  {
+   "cycle": "FED2022",
+   "district": "Kennedy",
+   "member": "KATTER",
+   "prior_oth_ind_share": 0.5013,
+   "outcome_oth_ind_share": 0.4933,
+   "national_oth_ind_log_change": 0.2118
+  },
+  {
+   "cycle": "FED2022",
+   "district": "Mayo",
+   "member": "SHARKIE",
+   "prior_oth_ind_share": 0.3923,
+   "outcome_oth_ind_share": 0.3896,
+   "national_oth_ind_log_change": 0.2118
+  },
+  {
+   "cycle": "FED2022",
+   "district": "Indi",
+   "member": "HAINES",
+   "prior_oth_ind_share": 0.3896,
+   "outcome_oth_ind_share": 0.4825,
+   "national_oth_ind_log_change": 0.2118
+  },
+  {
+   "cycle": "FED2022",
+   "district": "Clark",
+   "member": "WILKIE",
+   "prior_oth_ind_share": 0.5257,
+   "outcome_oth_ind_share": 0.4934,
+   "national_oth_ind_log_change": 0.2118
+  },
+  {
+   "cycle": "VIC2010",
+   "district": "Gippsland East",
+   "member": "",
+   "prior_oth_ind_share": 0.428,
+   "outcome_oth_ind_share": 0.279,
+   "national_oth_ind_log_change": 0.062
+  },
+  {
+   "cycle": "VIC2018",
+   "district": "Shepparton",
+   "member": "",
+   "prior_oth_ind_share": 0.434,
+   "outcome_oth_ind_share": 0.464,
+   "national_oth_ind_log_change": 0.287
+  },
+  {
+   "cycle": "VIC2022",
+   "district": "Mildura",
+   "member": "",
+   "prior_oth_ind_share": 0.51,
+   "outcome_oth_ind_share": 0.462,
+   "national_oth_ind_log_change": -0.837
+  },
+  {
+   "cycle": "VIC2022",
+   "district": "Morwell",
+   "member": "",
+   "prior_oth_ind_share": 0.495,
+   "outcome_oth_ind_share": 0.259,
+   "national_oth_ind_log_change": -0.837
+  },
+  {
+   "cycle": "VIC2022",
+   "district": "Shepparton",
+   "member": "",
+   "prior_oth_ind_share": 0.608,
+   "outcome_oth_ind_share": 0.369,
+   "national_oth_ind_log_change": -0.837
+  },
+  {
+   "cycle": "NSW2019",
+   "district": "Lake Macquarie",
+   "member": "",
+   "prior_oth_ind_share": 0.476,
+   "outcome_oth_ind_share": 0.581,
+   "national_oth_ind_log_change": 0.436
+  },
+  {
+   "cycle": "NSW2019",
+   "district": "Sydney",
+   "member": "",
+   "prior_oth_ind_share": 0.427,
+   "outcome_oth_ind_share": 0.454,
+   "national_oth_ind_log_change": 0.436
+  }
+ ]
+}

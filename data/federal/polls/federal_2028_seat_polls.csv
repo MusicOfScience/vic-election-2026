@@ -1,0 +1,11 @@
+division,fieldwork_start,fieldwork_end,pollster,mrp,sample_size,alp,lnp,grn,onp,ind,oth,und,printed_total,source_page
+Bass,2026-02-16,2026-02-19,EMRS,False,182.0,29.0,23.0,15.0,25.0,9.0,,,101.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Braddon,2026-02-16,2026-02-19,EMRS,False,188.0,31.0,16.0,7.0,34.0,12.0,,,100.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Clark,2026-02-16,2026-02-19,EMRS,False,223.0,27.0,15.0,17.0,16.0,25.0,,,100.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Farrer,2026-03-05,2026-03-06,uComms,False,1281.0,9.0,24.3,3.9,28.7,34.1,,,100.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Franklin,2026-02-16,2026-02-19,EMRS,False,174.0,34.0,21.0,19.0,17.0,10.0,,,101.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Kooyong,2026-03-17,2026-03-19,uComms,False,1184.0,12.3,32.2,5.2,12.5,37.9,,,100.1,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Lyons,2026-02-16,2026-02-19,EMRS,False,186.0,32.0,16.0,9.0,29.0,14.0,,,100.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Mackellar,2026-03-17,2026-03-19,uComms,False,1046.0,14.0,22.2,4.6,20.6,38.6,,,100.0,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+New England,2025-12-18,2025-12-24,New England Times,False,566.0,17.2,17.5,7.0,11.2,47.2,,,100.1,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election
+Wentworth,2026-03-17,2026-03-19,uComms,False,1190.0,15.4,24.4,7.2,15.7,37.5,,,100.2,https://en.wikipedia.org/wiki/Electorate_opinion_polling_and_projections_for_the_next_Australian_federal_election

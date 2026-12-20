@@ -28,14 +28,27 @@ def _fmt_pct(x: float) -> str:
     return f"{float(x):.2f}"
 
 
+def _national_tcp(f: pd.DataFrame) -> pd.DataFrame:
+    """Sum the state rows into one national table (percentages recomputed per source party)."""
+    g = f.groupby(["FromPartyGroupNm", "ToPartyGroupNm"], as_index=False).agg(
+        TransferVotes=("TransferVotes", "sum"), FromPartyOrderOfAppearance=("FromPartyOrderOfAppearance", "min"),
+        ToPartyOrderOfAppearance=("ToPartyOrderOfAppearance", "min"))
+    tot = g.groupby("FromPartyGroupNm").TransferVotes.transform("sum")
+    g["TransferPercentage"] = (100 * g.TransferVotes / tot.where(tot > 0, 1)).round(2)
+    return g
+
+
 def tcp_table(repo_root, year: int, state: str) -> list[list[str]]:
+    """TCP flow table for a state, or for Australia when ``state`` is "AUS" (states summed)."""
     f = R.read(repo_root, year, "HouseTcpFlowByStateByPartyDownload")
-    f = f[f.State == state]
+    f = _national_tcp(f) if state == "AUS" else f[f.State == state]
     dests = f.drop_duplicates("ToPartyGroupNm").sort_values("ToPartyOrderOfAppearance")
     dest_names = list(dests.ToPartyGroupNm)
     header = ["Party"] + [c for n in dest_names for c in (f"{n} Votes", f"{n} %")]
     rows = [header]
-    for src, g in f.sort_values(["FromPartyOrderOfAppearance"]).groupby("FromPartyOrderOfAppearance", sort=True):
+    order = f.groupby("FromPartyGroupNm").FromPartyOrderOfAppearance.min().sort_values(kind="stable")
+    for src in order.index:
+        g = f[f.FromPartyGroupNm == src]
         by = g.set_index("ToPartyGroupNm")
         row = [g.FromPartyGroupNm.iloc[0]]
         for n in dest_names:
@@ -47,7 +60,16 @@ def tcp_table(repo_root, year: int, state: str) -> list[list[str]]:
 
 def tpp_table(repo_root, year: int, state: str) -> list[list[str]]:
     f = R.read(repo_root, year, "HouseTppFlowByStateByPartyDownload")
-    f = f[f.StateAb == state]
+    if state == "AUS":
+        num = [c for c in f.columns if c.endswith("Votes")]
+        f = f.groupby("PartyNm", as_index=False, sort=False)[num].sum()
+        for c in num:
+            f[c.replace("Votes", "Percentage")] = 0.0
+        tot = f[num].sum(axis=1).where(lambda x: x > 0, 1)
+        for c in num:
+            f[c.replace("Votes", "Percentage")] = (100 * f[c] / tot).round(2)
+    else:
+        f = f[f.StateAb == state]
     alp_v = [c for c in f.columns if c.startswith("Australian Labor Party") and c.endswith("Votes")][0]
     alp_p = [c for c in f.columns if c.startswith("Australian Labor Party") and c.endswith("Percentage")][0]
     co_v = [c for c in f.columns if c.startswith("Liberal/National Coalition") and c.endswith("Votes")][0]
@@ -59,7 +81,7 @@ def tpp_table(repo_root, year: int, state: str) -> list[list[str]]:
     return rows
 
 
-def write_all(repo_root=REPO, years=R.YEARS, states=R.STATES, out_root: Path | None = None) -> list[Path]:
+def write_all(repo_root=REPO, years=R.YEARS, states=R.STATES + ("AUS",), out_root: Path | None = None) -> list[Path]:
     out_root = Path(out_root) if out_root else Path(repo_root) / "data" / "federal" / "aec_flows"
     written = []
     for state in states:

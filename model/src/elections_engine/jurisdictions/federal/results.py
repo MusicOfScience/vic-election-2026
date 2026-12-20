@@ -20,13 +20,13 @@ import pandas as pd
 
 from ...groups import FAMILY_OF, group_of
 
-YEARS = (2019, 2022, 2025)
+YEARS = (2016, 2019, 2022, 2025)
 STATES = ("NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT")
 SENATE_SEATS = {"NSW": 6, "VIC": 6, "QLD": 6, "WA": 6, "SA": 6, "TAS": 6, "ACT": 2, "NT": 2}
 # Federal redistributions that took effect at each election (AEC determinations). Elsewhere the
 # previous result on the same boundaries is the prior; in NT 2025 the AEC swings differ from the 2022
 # result by up to 0.7 points (tests document it), so NT also uses the actual 2022 result.
-REDISTRIBUTED = {2019: ("VIC", "ACT", "SA", "TAS", "QLD"), 2022: ("VIC", "WA"), 2025: ("NSW", "VIC", "WA")}
+REDISTRIBUTED = {2019: ("VIC", "ACT", "SA", "TAS", "QLD", "NT"), 2022: ("VIC", "WA"), 2025: ("NSW", "VIC", "WA")}
 _PARTY_GROUP = {"ALP": "ALP", "LP": "LIB", "LNP": "LIB", "CLP": "LIB", "NP": "NAT", "ON": "ONP",
                 "GRN": "GRN", "GVIC": "GRN", "IND": "IND", "KAP": "RMIN", "XEN": "IND"}
 
@@ -156,3 +156,23 @@ def senators_elected(repo_root, year: int) -> pd.DataFrame:
     s = read(repo_root, year, "SenateSenatorsElectedDownload")
     s["group"] = [party_group(a, n) for a, n in zip(s.get("PartyAb"), s.get("PartyNm"))]
     return s
+
+
+def transfers(repo_root, year: int) -> pd.DataFrame:
+    """Every exclusion in the AEC House distributions of preferences: the excluded candidate's group, the
+    continuing candidates' groups and the votes each received, in the layout ``state_flows`` reads.
+    Compulsory preferences, so nothing exhausts."""
+    d = read(repo_root, year, "HouseDopByDivisionDownload")
+    d = d[d.CalculationType == "Transfer Count"].copy()
+    d["group"] = [party_group(a, n) for a, n in zip(d.PartyAb, d.PartyNm)]
+    d["v"] = d.CalculationValue.astype(float)
+    rows = []
+    for (did, cnt), g in d[d.CountNumber > 0].groupby(["DivisionID", "CountNumber"], sort=False):
+        out = g[g.v < 0]
+        if len(out) != 1:
+            continue  # bulk exclusions and surplus-free counts with several sources are skipped
+        released = -float(out.v.iloc[0])
+        for r in g[g.v > 0].itertuples():
+            rows.append({"slug": did, "count": int(cnt), "source_group": out.group.iloc[0], "destination_group": r.group,
+                         "votes": r.v, "released": released})
+    return pd.DataFrame(rows)

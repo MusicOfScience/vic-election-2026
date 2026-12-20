@@ -74,6 +74,12 @@
       "bytes": 14340,
       "sha256": "4a7a82826db6c85314a24aad34097aea275038ed6fd8ae4c4022d0230d1b70cf",
       "aec_stamp": "2022 Federal Election Senate First Preferences By Group By Vote Type By State [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:16 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "SenateFirstPrefsByDivisionByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateFirstPrefsByDivisionByVoteTypeDownload-27966.csv",
+      "bytes": 1292324,
+      "sha256": "546b393ffa83d22925fd575b19ae1884cbe449e84400d3a915668c9263b7f9d5",
+      "aec_stamp": "2022 Federal Election Senate First Preferences By Division By Candidate By Vote Type  [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:16 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
     }
   }
 }

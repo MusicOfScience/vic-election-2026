@@ -74,6 +74,12 @@
       "bytes": 12036,
       "sha256": "084c7f88e18f62db0b1a18099b081c7ae12680240435a5f4c9aa14e92b29efd5",
       "aec_stamp": "2025 Federal Election Senate First Preferences By Group By Vote Type By State [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:12 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "SenateFirstPrefsByDivisionByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateFirstPrefsByDivisionByVoteTypeDownload-31496.csv",
+      "bytes": 987489,
+      "sha256": "7b770c8539ea802713f25b7586e8ee23ca436dd1e487886c2d724af03669e5fd",
+      "aec_stamp": "2025 Federal Election Senate First Preferences By Division By Candidate By Vote Type  [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:12 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
     }
   }
 }

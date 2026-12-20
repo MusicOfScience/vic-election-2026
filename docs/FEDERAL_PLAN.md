@@ -61,3 +61,75 @@ The 2022 blind misses are the 2022 independent wave: in 2019 few independents re
 
 - Whether a federal redistribution applies for the next election (the entitlement determination falls about a year into the parliament). The rules file assumes 150 divisions on the 2025 boundaries.
 - The election date. It has not been called; the freeze in step 4 waits for the writs.
+
+## Step 2: House forecast (draft)
+
+20 December 2026. The pipeline runs end to end; the step 2 test does not pass yet, so no federal forecast is published.
+
+### What was built
+
+| Piece | How |
+|---|---|
+| Polls | `model/scripts/parse_federal_polls.py` reads the national tables of the three Wikipedia polling pages into `data/federal/polls/federal_{2022,2025,2028}_polls.csv` (158, 292 and 194 polls). Separate Liberal and National figures are summed; a cell merged across "Ind" and "Others" is counted once; rows whose printed total is more than 3 from 100 are dropped when loading. |
+| Seats | `federal/cycles.py`: previous result on the election's boundaries by family, states as regions, sitting member's party as holder, One Nation pattern from its previous Senate vote by division (it stood for the Senate everywhere, for the House in only 59 seats in 2019). Backtest ballots are the actual nominations; the next-election ballot is the 2025 field plus One Nation everywhere. |
+| Flows | Fitted to every exclusion in the previous election's AEC distributions of preferences (`results.transfers`, about 900 exclusions per election). This is the only source that sees what Coalition voters do when Labor and One Nation are left: in Hunter 2025, 80% of Nationals preferences went to One Nation. The flow tables alone implied Liberal voters favour Labor 60:40 over One Nation; the full counts give 23:77. Count check with full-count flows: 145/151 winners (2022), 146/150 (2025). |
+| State and seat spread | Fitted on the training elections only, with One Nation folded into Other (its House coverage changed too much between elections). One Nation takes the widest major-party value. State swing sd about 0.12-0.15 in log-ratio units for Labor and the Coalition, division sd 0.14-0.19 (VIC: 0.11-0.16 and 0.24-0.29). |
+| Greens pattern | The VIC engine multiplies the Greens' local pattern by 1.28. On the federal training elections 0.80-0.85 fits better, so the federal model fits this coefficient on its training elections (`grn_local_coef`); VIC and NSW keep 1.28. |
+| Personal vote | Sitting Ind/Other members who won as Ind/Other last time (members elected as Liberal or National who later sat as independents are left out), pooled with the VIC and NSW state cases from earlier years. Retention 0.23 (2022 fold), 0.42 (2025 fold). |
+
+### Backtests (as-was: polls to the day before polling day, settings from earlier elections only)
+
+| | 2022 | 2025 |
+|---|---|---|
+| Training elections | 2019 | 2019, 2022 |
+| Winners right, model | 86.1% | 84.0% |
+| Winners right, "every seat stays put" | 86.1% | 87.3% |
+| Winners right, national vote set to actual | 86.1% | 85.3% |
+| Poll error, Labor / Coalition (points) | +3.3 / -0.5 | -1.5 / +3.7 |
+| Seat totals inside 80% range | all but Ind/Other (4 forecast, 12 won) | all but Labor (78 forecast, 94 won) and Greens (4.8 forecast, 1 won) |
+| Final pair right | 88% | 89% |
+
+The model ties the baseline in 2022 and trails it in 2025, so it fails the step 2 test. The misses that remain with the national vote set to actual are:
+
+- **State swings:** WA swung hard to Labor in 2022 (Pearce, Swan, Tangney, Hasluck); Tasmania and Queensland outer suburbs in 2025. A random state shock can't know the direction. State poll breakdowns (on the same Wikipedia pages) could.
+- **New independents:** the 2022 teals and Bradfield and Calare in 2025 had no prior vote to work from. Seat polls and MRPs (the engine's MRP blend, weight set on VIC 2026) are the as-was source for these.
+- **Greens seats in 2025:** Brisbane, Griffith and Melbourne were forecast Greens and went Labor.
+
+Not tuned against the 2022 or 2025 results: every setting above comes from earlier elections, so the folds stay honest tests.
+
+### Round 2: state polls and seat polls (Hudson chose both, 20 December)
+
+| Piece | How |
+|---|---|
+| State polls | The state voting-intention tables on the same Wikipedia pages (`federal_<cycle>_state_polls.csv`: 79 rows for the 2022 term, 222 for 2025). Each state's deviation from the national polls, less the deviation its previous result already implies, becomes a state shift, weighted by tau^2/(tau^2+se^2) with tau the fitted state spread and se from sample size plus a 2-point floor (half-life 90 days, last 365 days). |
+| Seat polls and MRPs | The electorate polling pages (`federal_<cycle>_seat_polls.csv`: 2022 YouGov seat estimates and seat polls, 161 rows used; 2025 YouGov and Accent/RedBridge MRPs and seat polls, 258 rows used; every division has at least one). The latest row per pollster in the last 120 days; deviation from what the model already expects, weighted with the fitted division spread and a 3-point floor; MRP rows count as 400 respondents. Where a seat poll prints independents, the independents' share of Other/Independent moves the same way. |
+| Engine | `simulate.local_pattern` adds optional `lp_adj_<family>` columns. VIC and NSW have none, so they are unchanged. |
+
+No weight was chosen by looking at the 2022 or 2025 results.
+
+| | 2022 | 2025 |
+|---|---|---|
+| Winners right, model (round 1 → round 2) | 86.1% → **88.7%** | 84.0% → **86.0%** |
+| Winners right, "stays put" baseline | 86.1% | 87.3% |
+| Winners right, national vote set to actual | 88.1% | 90.0% |
+| Brier score, model (lower is better) | 0.184 | 0.180 |
+| Brier score, "stays put" as a certainty | 0.278 | 0.253 |
+| Seat totals in 80% range | all but Ind/Other (5 forecast, 12 won) | all but Greens (4.1 forecast, 1 won) |
+
+2022 now beats the baseline on winners. 2025 is two seats short of it as the polls stood (the polls had the Coalition 3.7 points too high), and three seats ahead of it with the national vote set to actual. On probability scores the model beats the baseline in both years.
+
+### First forecast (20 December 2026, counted as passing by Hudson)
+
+`python3 model/scripts/federal_forecast.py --cutoff 2026-12-20` writes `data/federal/forecast/2026-12-20.json` (188 polls, latest 15 December; 2,000 simulations).
+
+| | Labor | Coalition | One Nation | Greens | Ind/Other |
+|---|---|---|---|---|---|
+| National primary, centre (80% range) | 24.9 (21.9-28.0) | 25.1 (21.7-28.3) | 25.8 (22.4-28.7) | 13.9 | 10.4 |
+| Seats, mean (80% range) | 51.7 (34-69) | 24.0 (9-41) | 54.6 (38-71) | 7.0 | 12.6 |
+
+Hung parliament in 91% of simulations; One Nation has the most seats in 51%, Labor in 43%. The most common final pairs are Labor v One Nation (48 seats), Labor v Coalition (41) and Coalition v One Nation (33).
+
+How far to trust it:
+- The backtests had One Nation at 5-7% of the vote. At 26% its seats depend on two things no past federal election tested: where its vote lands (taken from its 2025 Senate vote by division) and how Coalition voters split between Labor and One Nation (23:77 from the 2025 full counts, about 30 counts with that choice).
+- No state polls exist yet for this term, and no seat poll falls inside the 120-day window, so every state moves with the national swing apart from its random state shock.
+- The ballot is the 2025 field plus One Nation in every seat.

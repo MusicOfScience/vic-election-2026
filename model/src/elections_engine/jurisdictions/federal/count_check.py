@@ -9,6 +9,12 @@ Blind setting: each state's flows are fitted on that state's AEC flow tables fro
 previous federal election (2022 uses 2019; 2025 uses 2022). The ``same_year`` setting
 fits on the election's own tables (not blind) to show how much is lost to flow change.
 
+Three flow sources: ``state_tables`` (each state's AEC TCP/TPP flow tables), ``national_tables``
+(the same tables summed over states) and ``full_counts`` (every exclusion in the AEC
+distributions of preferences, fitted with ``state_flows.fit_state_flows``). Only the full counts
+see what Coalition voters do when Labor and One Nation are left (e.g. Hunter 2025), which the
+flow tables almost never show.
+
     PYTHONPATH=src python3 -m elections_engine.jurisdictions.federal.count_check   # from model/
 """
 from __future__ import annotations
@@ -22,6 +28,7 @@ import pandas as pd
 from ...flows import affinity_matrix, fit_spatial_flows
 from ...groups import GROUPS
 from ...simulate import candidate_count
+from ...state_flows import fit_state_flows
 from . import results as R
 
 REPO = Path(__file__).resolve().parents[5]
@@ -38,9 +45,32 @@ def state_affinity(year: int, flow_root: Path = FLOWS) -> dict[str, np.ndarray]:
     return out
 
 
-def run(repo_root=REPO, year: int = 2025, flow_year: int | None = None) -> pd.DataFrame:
+def national_affinity(year: int, flow_root: Path = FLOWS) -> dict[str, np.ndarray]:
+    L = affinity_matrix(fit_spatial_flows(flow_root / "aus", year, state="aus"))
+    return {st: L for st in R.STATES}
+
+
+_FULL = {}
+
+
+def full_count_params(repo_root, year: int) -> dict:
+    """Flows fitted to every exclusion in the AEC distributions of preferences of ``year`` (cached)."""
+    if year not in _FULL:
+        _FULL[year] = fit_state_flows(R.transfers(repo_root, year))
+    return _FULL[year]
+
+
+def full_count_affinity(year: int, repo_root=REPO) -> dict[str, np.ndarray]:
+    L = affinity_matrix(full_count_params(repo_root, year))
+    return {st: L for st in R.STATES}
+
+
+SOURCES = {"state_tables": state_affinity, "national_tables": national_affinity, "full_counts": full_count_affinity}
+
+
+def run(repo_root=REPO, year: int = 2025, flow_year: int | None = None, source: str = "state_tables") -> pd.DataFrame:
     flow_year = flow_year or PREVIOUS[year]
-    L = state_affinity(flow_year)
+    L = SOURCES[source](flow_year)
     fp = R.first_prefs(repo_root, year)
     pairs = R.final_pairs(repo_root, year).set_index("DivisionID")
     rows = []
@@ -76,8 +106,9 @@ def summarise(df: pd.DataFrame) -> dict:
 def main(out: Path = REPO / "data" / "federal" / "backtests" / "count_check.json") -> dict:
     res = {}
     for year in (2022, 2025):
-        res[f"{year}_blind"] = summarise(run(REPO, year))
-        res[f"{year}_same_year"] = summarise(run(REPO, year, flow_year=year))
+        for src in SOURCES:
+            res[f"{year}_blind_{src}"] = summarise(run(REPO, year, source=src))
+        res[f"{year}_same_year_state_tables"] = summarise(run(REPO, year, flow_year=year))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(res, indent=2) + "\n")
     return res

@@ -1,0 +1,80 @@
+state,fieldwork_start,fieldwork_end,pollster,sample_size,alp,lnp,grn,onp,ind,oth,und,printed_total,source_page
+NSW,2022-05-12,2022-05-17,Resolve Strategic,,28.0,39.0,14.0,6.0,8.0,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2022-04-30,2022-04-30,Resolve Strategic,,41.0,30.0,12.0,6.0,4.0,6.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2022-04-16,2022-04-16,Resolve Strategic,,35.0,36.0,10.0,3.0,11.0,6.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2022-04-03,2022-04-03,Resolve Strategic,,36.0,36.0,11.0,1.0,8.0,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2022-02-20,2022-02-20,Resolve Strategic,,35.0,34.0,8.0,3.0,11.0,10.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2022-01-15,2022-01-15,Resolve Strategic,,36.0,38.0,10.0,0.0,11.0,6.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-11-20,2021-11-20,Resolve Strategic,,29.0,41.0,11.0,2.0,12.0,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-10-24,2021-10-24,Resolve Strategic,,34.0,40.0,11.0,0.0,10.0,7.0,,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-09-19,2021-09-19,Resolve Strategic,,31.0,43.0,10.0,2.0,6.0,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-07-14,2021-09-18,Newspoll,2057.0,38.0,39.0,11.0,1.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-08-22,2021-08-22,Resolve Strategic,,31.0,40.0,14.0,3.0,9.0,3.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-07-10,2021-07-18,Resolve Strategic,,33.0,38.0,12.0,1.0,,16.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-04-21,2021-06-26,Newspoll,1861.0,37.0,42.0,11.0,1.0,,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-06-13,2021-06-13,Resolve Strategic,,32.0,46.0,10.0,1.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-05-12,2021-05-16,Resolve Strategic,,36.0,39.0,12.0,1.0,,12.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2021-04-16,2021-04-16,Resolve Strategic,,29.0,41.0,12.0,7.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2020-08-26,2020-11-28,Newspoll,2304.0,36.0,44.0,11.0,1.0,,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2020-06-03,2020-08-08,Newspoll,,37.0,42.0,11.0,1.0,,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2020-03-11,2020-05-16,Newspoll,,36.0,42.0,11.0,2.0,,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+NSW,2019-12-07,2019-12-08,Newspoll,,35.0,42.0,10.0,2.0,,12.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-05-12,2022-05-17,Resolve Strategic,,28.0,31.0,17.0,11.0,4.0,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-04-30,2022-04-30,Resolve Strategic,,27.0,41.0,18.0,5.0,2.0,8.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-04-16,2022-04-16,Resolve Strategic,,31.0,34.0,13.0,10.0,10.0,3.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-04-03,2022-04-03,Resolve Strategic,,33.0,33.0,14.0,5.0,11.0,4.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-02-20,2022-02-20,Resolve Strategic,,33.0,33.0,13.0,9.0,7.0,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2022-01-15,2022-01-15,Resolve Strategic,,26.0,34.0,15.0,13.0,7.0,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-11-20,2021-11-20,Resolve Strategic,,30.0,42.0,10.0,8.0,6.0,3.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-10-24,2021-10-24,Resolve Strategic,,33.0,36.0,11.0,11.0,4.0,8.0,,103.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-09-19,2021-09-19,Resolve Strategic,,32.0,38.0,10.0,10.0,5.0,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-07-14,2021-09-18,Newspoll,1536.0,33.0,42.0,9.0,8.0,,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-08-22,2021-08-22,Resolve Strategic,,26.0,45.0,12.0,7.0,8.0,3.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-07-10,2021-07-18,Resolve Strategic,,26.0,43.0,9.0,15.0,,6.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-04-21,2021-06-26,Newspoll,1249.0,33.0,42.0,11.0,7.0,,7.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-06-13,2021-06-13,Resolve Strategic,,35.0,38.0,10.0,7.0,,10.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-05-12,2021-05-16,Resolve Strategic,,30.0,41.0,12.0,7.0,,11.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-04-16,2021-04-16,Resolve Strategic,,30.0,38.0,11.0,8.0,,11.0,,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2021-01-27,2021-03-27,Newspoll,1276.0,35.0,42.0,10.0,8.0,,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2020-08-26,2020-11-28,Newspoll,1879.0,29.0,45.0,12.0,9.0,,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2020-06-03,2020-08-08,Newspoll,,27.0,46.0,10.0,11.0,,6.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2020-03-11,2020-05-16,Newspoll,,28.0,42.0,13.0,11.0,,6.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2019-12-07,2019-12-08,Newspoll,,29.0,40.0,12.0,13.0,,6.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+QLD,2019-09-01,2019-09-01,YouGov Galaxy,,29.0,40.0,12.0,13.0,,6.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2021-07-14,2021-09-18,Newspoll,472.0,38.0,40.0,11.0,1.0,,10.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2021-04-21,2021-06-26,Newspoll,473.0,39.0,37.0,10.0,2.0,,12.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2021-01-27,2021-03-27,Newspoll,517.0,41.0,38.0,10.0,0.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2020-08-26,2020-11-28,Newspoll,600.0,36.0,44.0,10.0,1.0,,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2020-06-03,2020-08-08,Newspoll,,36.0,43.0,10.0,0.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+SA,2020-03-11,2020-05-16,Newspoll,,37.0,40.0,12.0,0.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-05-12,2022-05-17,Resolve Strategic,,32.0,35.0,14.0,3.0,6.0,10.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-04-30,2022-04-30,Resolve Strategic,,35.0,30.0,16.0,5.0,4.0,10.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-04-16,2022-04-16,Resolve Strategic,,32.0,35.0,12.0,1.0,7.0,13.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-04-03,2022-04-03,Resolve Strategic,,36.0,34.0,11.0,1.0,9.0,8.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-02-20,2022-02-20,Resolve Strategic,,31.0,31.0,11.0,0.0,13.0,13.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2022-01-15,2022-01-15,Resolve Strategic,,40.0,29.0,11.0,1.0,10.0,8.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-11-20,2021-11-20,Resolve Strategic,,35.0,37.0,12.0,0.0,8.0,10.0,,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-10-24,2021-10-24,Resolve Strategic,,33.0,36.0,13.0,1.0,12.0,9.0,,104.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-09-19,2021-09-19,Resolve Strategic,,33.0,38.0,11.0,2.0,10.0,7.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-07-14,2021-09-18,Newspoll,1731.0,42.0,35.0,12.0,0.0,,11.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-08-22,2021-08-22,Resolve Strategic,,33.0,39.0,13.0,0.0,11.0,5.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-07-10,2021-07-18,Resolve Strategic,,40.0,34.0,11.0,0.0,,13.0,,98.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-04-21,2021-06-26,Newspoll,1536.0,37.0,40.0,13.0,1.0,,9.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-06-13,2021-06-13,Resolve Strategic,,37.0,37.0,10.0,1.0,,15.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-05-12,2021-05-16,Resolve Strategic,,34.0,41.0,12.0,0.0,,13.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-04-16,2021-04-16,Resolve Strategic,,34.0,33.0,12.0,6.0,,14.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2021-01-27,2021-03-27,Newspoll,1506.0,39.0,40.0,10.0,1.0,,10.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2020-08-26,2020-11-28,Newspoll,2160.0,39.0,39.0,14.0,0.0,,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2020-06-03,2020-08-08,Newspoll,,40.0,37.0,14.0,1.0,,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2020-03-11,2020-05-16,Newspoll,,40.0,39.0,13.0,1.0,,7.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+VIC,2019-12-07,2019-12-08,Newspoll,,38.0,40.0,12.0,1.0,,11.0,,102.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-07-14,2021-09-18,Newspoll,602.0,42.0,37.0,10.0,5.0,,6.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-07-10,2021-07-18,Resolve Strategic,,39.0,33.0,21.0,2.0,,6.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-04-21,2021-06-26,Newspoll,625.0,41.0,39.0,10.0,5.0,,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-06-13,2021-06-13,Resolve Strategic,,40.0,33.0,15.0,4.0,,8.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-05-12,2021-05-16,Resolve Strategic,,38.0,44.0,11.0,3.0,,3.0,,99.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-04-16,2021-04-16,Resolve Strategic,,40.0,42.0,13.0,5.0,,1.0,,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2021-01-27,2021-03-27,Newspoll,628.0,42.0,40.0,10.0,4.0,,4.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2020-08-26,2020-11-28,Newspoll,779.0,32.0,43.0,13.0,7.0,,5.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2020-06-03,2020-08-08,Newspoll,,31.0,45.0,13.0,8.0,,3.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
+WA,2020-03-11,2020-05-16,Newspoll,,31.0,44.0,12.0,9.0,,4.0,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_Australian_federal_election
