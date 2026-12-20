@@ -3,68 +3,68 @@
  "house": "Legislative Assembly",
  "seats": 93,
  "majority": 47,
- "cutoff": "2026-12-20",
+ "cutoff": "2026-12-21",
  "sims": 2000,
  "seed": 20270313,
- "polls_used": 13,
- "latest_poll": "2026-11-11",
+ "polls_used": 16,
+ "latest_poll": "2026-12-09",
  "statewide_pct": {
   "ALP": {
-   "centre": 30.0,
-   "p10": 26.9,
-   "p90": 33.1
+   "centre": 30.2,
+   "p10": 27.1,
+   "p90": 33.3
   },
   "LIB_NAT": {
-   "centre": 23.7,
-   "p10": 20.3,
-   "p90": 26.9
+   "centre": 22.9,
+   "p10": 19.6,
+   "p90": 26.1
   },
   "ONP": {
-   "centre": 23.6,
-   "p10": 20.5,
-   "p90": 26.7
+   "centre": 24.5,
+   "p10": 21.4,
+   "p90": 27.6
   },
   "GRN": {
-   "centre": 14.4,
-   "p10": 11.9,
-   "p90": 16.6
+   "centre": 12.9,
+   "p10": 10.5,
+   "p90": 15.1
   },
   "OTH_IND": {
-   "centre": 8.4,
-   "p10": 6.6,
-   "p90": 10.1
+   "centre": 9.5,
+   "p10": 7.8,
+   "p90": 11.3
   }
  },
  "seats_by_family": {
   "ALP": {
-   "mean": 45.0,
+   "mean": 45.6,
    "p10": 35.0,
-   "median": 45.0,
-   "p90": 55.0
+   "median": 46.0,
+   "p90": 56.0
   },
   "LIB_NAT": {
-   "mean": 21.4,
-   "p10": 11.0,
-   "median": 21.0,
-   "p90": 32.0
+   "mean": 19.8,
+   "p10": 10.0,
+   "median": 20.0,
+   "p90": 30.0
   },
   "ONP": {
-   "mean": 13.6,
-   "p10": 6.0,
-   "median": 13.0,
-   "p90": 22.0
+   "mean": 15.0,
+   "p10": 7.0,
+   "median": 14.0,
+   "p90": 24.0
   },
   "GRN": {
-   "mean": 6.3,
+   "mean": 5.3,
    "p10": 3.0,
-   "median": 6.0,
-   "p90": 10.0
+   "median": 5.0,
+   "p90": 8.0
   },
   "OTH_IND": {
-   "mean": 6.7,
+   "mean": 7.4,
    "p10": 3.0,
-   "median": 6.0,
-   "p90": 11.0
+   "median": 7.0,
+   "p90": 12.0
   }
  },
  "seat_histogram": {
@@ -85,63 +85,63 @@
    0,
    0,
    0,
-   1,
-   1,
    0,
+   0,
+   1,
    2,
-   0,
-   3,
-   3,
-   3,
-   3,
-   4,
+   2,
+   1,
+   2,
+   6,
+   2,
+   2,
+   7,
    9,
-   4,
-   12,
-   22,
-   15,
-   21,
-   20,
-   36,
-   28,
-   52,
-   55,
+   8,
+   19,
+   10,
+   25,
+   17,
+   32,
+   31,
+   47,
+   40,
+   62,
    56,
    63,
-   71,
-   78,
-   86,
+   66,
+   85,
    83,
-   102,
-   87,
-   95,
-   123,
-   112,
-   97,
-   79,
-   79,
-   68,
-   69,
-   61,
-   57,
-   47,
-   34,
+   92,
+   106,
+   89,
+   107,
+   107,
+   93,
+   96,
+   88,
+   86,
+   75,
+   55,
+   42,
+   54,
+   54,
    36,
-   28,
-   26,
-   22,
-   14,
-   9,
-   4,
-   6,
-   3,
-   4,
+   32,
+   25,
+   27,
+   15,
+   13,
+   11,
+   5,
    3,
    1,
-   0,
-   0,
+   3,
+   2,
    2,
    1,
+   0,
+   2,
    0,
    0,
    0,
@@ -165,54 +165,54 @@
    0
   ],
   "LIB_NAT": [
-   0,
    1,
-   3,
    2,
-   11,
-   13,
-   24,
-   20,
-   22,
-   35,
-   47,
-   47,
-   56,
-   61,
-   72,
-   85,
-   87,
-   74,
-   84,
-   70,
-   90,
-   116,
-   97,
-   103,
-   97,
-   74,
-   94,
-   66,
-   59,
-   57,
-   56,
-   53,
-   46,
-   35,
-   33,
-   26,
+   3,
+   8,
+   21,
+   15,
    19,
-   22,
-   13,
+   38,
+   37,
+   53,
+   68,
+   57,
+   67,
+   69,
+   77,
+   96,
+   71,
+   83,
+   100,
+   106,
+   112,
+   88,
+   95,
+   89,
+   81,
+   67,
+   72,
+   61,
+   56,
+   45,
+   56,
+   37,
+   29,
+   32,
+   18,
+   21,
+   18,
    10,
-   5,
+   10,
    4,
+   1,
    3,
-   4,
-   2,
+   1,
    0,
+   2,
    1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -262,51 +262,51 @@
   ],
   "ONP": [
    0,
-   7,
-   25,
-   29,
-   54,
+   2,
+   16,
+   21,
+   36,
+   39,
    63,
-   84,
-   102,
-   111,
-   108,
-   105,
-   118,
-   131,
-   122,
-   107,
-   113,
-   107,
+   83,
+   82,
+   101,
    97,
-   100,
-   68,
-   74,
-   50,
-   41,
-   35,
-   35,
-   20,
-   20,
+   111,
+   119,
+   128,
+   116,
+   93,
+   114,
+   101,
+   113,
+   88,
+   84,
+   77,
+   61,
+   43,
+   48,
    26,
-   7,
-   11,
+   34,
+   16,
+   21,
+   15,
+   14,
    6,
-   4,
    7,
+   5,
+   2,
+   6,
+   2,
    3,
+   0,
+   1,
    1,
    2,
    1,
    1,
-   1,
-   1,
-   1,
-   1,
-   1,
    0,
-   0,
-   0,
+   1,
    0,
    0,
    0,
@@ -357,25 +357,25 @@
    0
   ],
   "GRN": [
-   1,
-   3,
-   45,
-   182,
-   282,
-   368,
-   300,
-   263,
-   188,
-   140,
-   89,
-   62,
-   25,
-   23,
-   16,
-   6,
-   1,
    2,
-   3,
+   15,
+   116,
+   298,
+   435,
+   361,
+   279,
+   176,
+   132,
+   96,
+   37,
+   22,
+   14,
+   10,
+   1,
+   4,
+   1,
+   0,
+   0,
    0,
    1,
    0,
@@ -453,27 +453,27 @@
    0
   ],
   "OTH_IND": [
-   10,
-   52,
-   102,
-   171,
-   208,
-   257,
-   239,
-   242,
-   197,
-   151,
+   6,
+   40,
+   77,
+   131,
+   182,
+   213,
+   220,
+   235,
+   215,
+   178,
+   137,
    115,
-   92,
-   66,
-   39,
+   88,
+   57,
+   36,
+   30,
    18,
-   22,
-   9,
+   11,
    8,
+   1,
    2,
-   0,
-   0,
    0,
    0,
    0,
@@ -564,11 +564,11 @@
   "OTH_IND": 16.2
  },
  "probabilities": {
-  "alp_majority": 0.431,
-  "coalition_majority": 0.001,
-  "no_majority": 0.569,
-  "alp_most_seats": 0.935,
-  "coalition_most_seats": 0.05
+  "alp_majority": 0.464,
+  "coalition_majority": 0.0,
+  "no_majority": 0.536,
+  "alp_most_seats": 0.95,
+  "coalition_most_seats": 0.035
  },
  "exhausted_pct_mean": 18.4,
  "districts": [
@@ -578,18 +578,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.052,
-    "LIB_NAT": 0.548,
-    "ONP": 0.362,
-    "GRN": 0.012,
-    "OTH_IND": 0.025
+    "ALP": 0.054,
+    "LIB_NAT": 0.494,
+    "ONP": 0.413,
+    "GRN": 0.006,
+    "OTH_IND": 0.032
    },
    "primary_pct": {
-    "ALP": 15.6,
-    "LIB_NAT": 32.4,
-    "ONP": 30.4,
-    "GRN": 12.6,
-    "OTH_IND": 9.0
+    "ALP": 15.7,
+    "LIB_NAT": 31.3,
+    "ONP": 31.5,
+    "GRN": 11.3,
+    "OTH_IND": 10.1
    },
    "prior_2023_pct": {
     "ALP": 22.0,
@@ -605,24 +605,24 @@
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.66,
-     "first_share_pct": 52.0
+     "probability": 0.679,
+     "first_share_pct": 50.9
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.123,
-     "first_share_pct": 43.8
+     "probability": 0.103,
+     "first_share_pct": 44.4
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.081,
-     "first_share_pct": 46.1
+     "probability": 0.094,
+     "first_share_pct": 45.5
     }
    ]
   },
@@ -632,18 +632,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.979,
+    "ALP": 0.973,
     "LIB_NAT": 0.002,
-    "ONP": 0.018,
+    "ONP": 0.022,
     "GRN": 0.0,
-    "OTH_IND": 0.002
+    "OTH_IND": 0.003
    },
    "primary_pct": {
     "ALP": 48.1,
-    "LIB_NAT": 13.7,
-    "ONP": 19.9,
-    "GRN": 9.4,
-    "OTH_IND": 8.9
+    "LIB_NAT": 13.1,
+    "ONP": 20.5,
+    "GRN": 8.4,
+    "OTH_IND": 9.9
    },
    "prior_2023_pct": {
     "ALP": 59.5,
@@ -659,24 +659,24 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.689,
-     "first_share_pct": 68.0
+     "probability": 0.735,
+     "first_share_pct": 67.9
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.236,
-     "first_share_pct": 70.6
+     "probability": 0.196,
+     "first_share_pct": 70.7
     },
     {
      "pair": [
       "ALP",
-      "GRN"
+      "OTH_IND"
      ],
-     "probability": 0.037,
-     "first_share_pct": 71.9
+     "probability": 0.048,
+     "first_share_pct": 66.9
     }
    ]
   },
@@ -687,16 +687,16 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.208,
-    "LIB_NAT": 0.53,
-    "ONP": 0.261,
+    "LIB_NAT": 0.49,
+    "ONP": 0.302,
     "GRN": 0.0,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 26.1,
-    "LIB_NAT": 36.2,
-    "ONP": 30.8,
-    "GRN": 7.0,
+    "ALP": 26.4,
+    "LIB_NAT": 35.2,
+    "ONP": 32.1,
+    "GRN": 6.3,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -706,31 +706,31 @@
     "GRN": 5.3,
     "OTH_IND": 2.5
    },
-   "exhausted_pct": 15.0,
+   "exhausted_pct": 14.9,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.466,
-     "first_share_pct": 52.9
+     "probability": 0.474,
+     "first_share_pct": 52.0
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.35,
-     "first_share_pct": 45.9
+     "probability": 0.314,
+     "first_share_pct": 46.3
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.184,
-     "first_share_pct": 49.5
+     "probability": 0.212,
+     "first_share_pct": 49.0
     }
    ]
   },
@@ -740,18 +740,18 @@
    "region": "Rest of NSW",
    "incumbent": "GRN",
    "win": {
-    "ALP": 0.005,
-    "LIB_NAT": 0.009,
-    "ONP": 0.009,
-    "GRN": 0.974,
-    "OTH_IND": 0.003
+    "ALP": 0.015,
+    "LIB_NAT": 0.013,
+    "ONP": 0.016,
+    "GRN": 0.952,
+    "OTH_IND": 0.004
    },
    "primary_pct": {
-    "ALP": 13.7,
-    "LIB_NAT": 15.2,
-    "ONP": 15.7,
-    "GRN": 49.5,
-    "OTH_IND": 5.8
+    "ALP": 14.4,
+    "LIB_NAT": 15.3,
+    "ONP": 17.0,
+    "GRN": 46.5,
+    "OTH_IND": 6.8
    },
    "prior_2023_pct": {
     "ALP": 22.6,
@@ -760,31 +760,31 @@
     "GRN": 34.8,
     "OTH_IND": 11.5
    },
-   "exhausted_pct": 18.9,
+   "exhausted_pct": 20.2,
    "final_pairs": [
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.36,
-     "first_share_pct": 31.7
-    },
     {
      "pair": [
       "ONP",
       "GRN"
      ],
-     "probability": 0.342,
-     "first_share_pct": 31.6
+     "probability": 0.375,
+     "first_share_pct": 33.9
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "GRN"
+     ],
+     "probability": 0.315,
+     "first_share_pct": 33.5
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.277,
-     "first_share_pct": 31.5
+     "probability": 0.279,
+     "first_share_pct": 34.0
     }
    ]
   },
@@ -794,17 +794,17 @@
    "region": "Greater Sydney",
    "incumbent": "GRN",
    "win": {
-    "ALP": 0.057,
+    "ALP": 0.091,
     "LIB_NAT": 0.0,
     "ONP": 0.0,
-    "GRN": 0.944,
+    "GRN": 0.909,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 25.5,
-    "LIB_NAT": 11.0,
-    "ONP": 6.8,
-    "GRN": 56.7,
+    "ALP": 27.2,
+    "LIB_NAT": 11.3,
+    "ONP": 7.5,
+    "GRN": 54.0,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -814,23 +814,23 @@
     "GRN": 40.1,
     "OTH_IND": 3.2
    },
-   "exhausted_pct": 11.4,
+   "exhausted_pct": 12.1,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.959,
-     "first_share_pct": 33.6
+     "probability": 0.963,
+     "first_share_pct": 36.0
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.038,
-     "first_share_pct": 27.3
+     "probability": 0.033,
+     "first_share_pct": 28.9
     },
     {
      "pair": [
@@ -838,7 +838,7 @@
       "GRN"
      ],
      "probability": 0.003,
-     "first_share_pct": 33.3
+     "first_share_pct": 36.1
     }
    ]
   },
@@ -848,17 +848,17 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.938,
-    "LIB_NAT": 0.011,
-    "ONP": 0.051,
+    "ALP": 0.93,
+    "LIB_NAT": 0.009,
+    "ONP": 0.06,
     "GRN": 0.0,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 50.0,
-    "LIB_NAT": 17.9,
-    "ONP": 24.9,
-    "GRN": 7.3,
+    "ALP": 50.4,
+    "LIB_NAT": 17.3,
+    "ONP": 25.8,
+    "GRN": 6.5,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -868,23 +868,23 @@
     "GRN": 5.3,
     "OTH_IND": 10.4
    },
-   "exhausted_pct": 13.1,
+   "exhausted_pct": 12.7,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.721,
-     "first_share_pct": 64.5
+     "probability": 0.769,
+     "first_share_pct": 64.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.276,
-     "first_share_pct": 66.6
+     "probability": 0.227,
+     "first_share_pct": 66.8
     },
     {
      "pair": [
@@ -892,7 +892,7 @@
       "ONP"
      ],
      "probability": 0.003,
-     "first_share_pct": 50.1
+     "first_share_pct": 49.0
     }
    ]
   },
@@ -902,18 +902,18 @@
    "region": "Rest of NSW",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.004,
-    "LIB_NAT": 0.015,
+    "ALP": 0.002,
+    "LIB_NAT": 0.011,
     "ONP": 0.615,
     "GRN": 0.0,
-    "OTH_IND": 0.367
+    "OTH_IND": 0.373
    },
    "primary_pct": {
-    "ALP": 10.3,
-    "LIB_NAT": 14.0,
-    "ONP": 39.2,
-    "GRN": 2.7,
-    "OTH_IND": 33.8
+    "ALP": 10.1,
+    "LIB_NAT": 13.2,
+    "ONP": 39.6,
+    "GRN": 2.4,
+    "OTH_IND": 34.7
    },
    "prior_2023_pct": {
     "ALP": 15.4,
@@ -922,31 +922,31 @@
     "GRN": 2.0,
     "OTH_IND": 56.4
    },
-   "exhausted_pct": 19.2,
+   "exhausted_pct": 18.7,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.735,
-     "first_share_pct": 50.7
+     "probability": 0.764,
+     "first_share_pct": 50.9
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.151,
-     "first_share_pct": 36.4
+     "probability": 0.129,
+     "first_share_pct": 35.2
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.084,
-     "first_share_pct": 33.0
+     "probability": 0.082,
+     "first_share_pct": 32.3
     }
    ]
   },
@@ -956,18 +956,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.007,
-    "LIB_NAT": 0.641,
-    "ONP": 0.341,
+    "ALP": 0.006,
+    "LIB_NAT": 0.594,
+    "ONP": 0.383,
     "GRN": 0.001,
-    "OTH_IND": 0.011
+    "OTH_IND": 0.017
    },
    "primary_pct": {
     "ALP": 11.8,
-    "LIB_NAT": 36.2,
-    "ONP": 31.7,
-    "GRN": 8.6,
-    "OTH_IND": 11.7
+    "LIB_NAT": 34.9,
+    "ONP": 32.7,
+    "GRN": 7.6,
+    "OTH_IND": 13.0
    },
    "prior_2023_pct": {
     "ALP": 16.0,
@@ -976,23 +976,23 @@
     "GRN": 6.8,
     "OTH_IND": 19.8
    },
-   "exhausted_pct": 17.7,
+   "exhausted_pct": 18.0,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.891,
-     "first_share_pct": 53.7
+     "probability": 0.893,
+     "first_share_pct": 52.4
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.045,
-     "first_share_pct": 38.3
+     "probability": 0.036,
+     "first_share_pct": 37.8
     },
     {
      "pair": [
@@ -1000,7 +1000,7 @@
       "OTH_IND"
      ],
      "probability": 0.021,
-     "first_share_pct": 57.6
+     "first_share_pct": 58.2
     }
    ]
   },
@@ -1010,18 +1010,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.79,
-    "LIB_NAT": 0.051,
-    "ONP": 0.153,
-    "GRN": 0.003,
-    "OTH_IND": 0.004
+    "ALP": 0.778,
+    "LIB_NAT": 0.041,
+    "ONP": 0.173,
+    "GRN": 0.002,
+    "OTH_IND": 0.006
    },
    "primary_pct": {
-    "ALP": 34.1,
-    "LIB_NAT": 19.7,
-    "ONP": 25.5,
-    "GRN": 11.4,
-    "OTH_IND": 9.2
+    "ALP": 34.2,
+    "LIB_NAT": 19.0,
+    "ONP": 26.3,
+    "GRN": 10.2,
+    "OTH_IND": 10.3
    },
    "prior_2023_pct": {
     "ALP": 44.6,
@@ -1037,16 +1037,16 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.606,
-     "first_share_pct": 56.6
+     "probability": 0.66,
+     "first_share_pct": 56.3
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.314,
-     "first_share_pct": 59.1
+     "probability": 0.264,
+     "first_share_pct": 59.2
     },
     {
      "pair": [
@@ -1054,7 +1054,7 @@
       "ONP"
      ],
      "probability": 0.029,
-     "first_share_pct": 48.2
+     "first_share_pct": 48.0
     }
    ]
   },
@@ -1064,18 +1064,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.982,
-    "LIB_NAT": 0.009,
-    "ONP": 0.009,
+    "ALP": 0.979,
+    "LIB_NAT": 0.007,
+    "ONP": 0.013,
     "GRN": 0.0,
-    "OTH_IND": 0.0
+    "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 46.5,
-    "LIB_NAT": 16.9,
-    "ONP": 18.9,
-    "GRN": 6.9,
-    "OTH_IND": 10.9
+    "ALP": 46.3,
+    "LIB_NAT": 16.2,
+    "ONP": 19.4,
+    "GRN": 6.1,
+    "OTH_IND": 12.1
    },
    "prior_2023_pct": {
     "ALP": 55.1,
@@ -1084,31 +1084,31 @@
     "GRN": 5.1,
     "OTH_IND": 15.2
    },
-   "exhausted_pct": 18.5,
+   "exhausted_pct": 18.8,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.541,
-     "first_share_pct": 67.4
+     "probability": 0.597,
+     "first_share_pct": 67.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.433,
-     "first_share_pct": 67.9
+     "probability": 0.372,
+     "first_share_pct": 68.1
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.017,
-     "first_share_pct": 67.6
+     "probability": 0.025,
+     "first_share_pct": 66.6
     }
    ]
   },
@@ -1118,18 +1118,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.943,
-    "LIB_NAT": 0.009,
-    "ONP": 0.009,
-    "GRN": 0.039,
-    "OTH_IND": 0.0
+    "ALP": 0.955,
+    "LIB_NAT": 0.008,
+    "ONP": 0.013,
+    "GRN": 0.024,
+    "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 41.5,
-    "LIB_NAT": 15.5,
-    "ONP": 17.3,
-    "GRN": 19.4,
-    "OTH_IND": 6.3
+    "ALP": 42.1,
+    "LIB_NAT": 15.1,
+    "ONP": 18.1,
+    "GRN": 17.6,
+    "OTH_IND": 7.1
    },
    "prior_2023_pct": {
     "ALP": 53.4,
@@ -1138,31 +1138,31 @@
     "GRN": 12.4,
     "OTH_IND": 9.6
    },
-   "exhausted_pct": 20.5,
+   "exhausted_pct": 20.3,
    "final_pairs": [
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.453,
-     "first_share_pct": 63.0
-    },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.307,
-     "first_share_pct": 65.7
+     "probability": 0.397,
+     "first_share_pct": 65.8
+    },
+    {
+     "pair": [
+      "ALP",
+      "GRN"
+     ],
+     "probability": 0.355,
+     "first_share_pct": 64.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.223,
-     "first_share_pct": 65.3
+     "probability": 0.231,
+     "first_share_pct": 66.1
     }
    ]
   },
@@ -1172,18 +1172,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.758,
-    "LIB_NAT": 0.018,
-    "ONP": 0.15,
+    "ALP": 0.735,
+    "LIB_NAT": 0.015,
+    "ONP": 0.162,
     "GRN": 0.0,
-    "OTH_IND": 0.072
+    "OTH_IND": 0.088
    },
    "primary_pct": {
-    "ALP": 33.1,
-    "LIB_NAT": 15.3,
-    "ONP": 25.6,
-    "GRN": 6.6,
-    "OTH_IND": 19.5
+    "ALP": 32.5,
+    "LIB_NAT": 14.4,
+    "ONP": 26.0,
+    "GRN": 5.8,
+    "OTH_IND": 21.3
    },
    "prior_2023_pct": {
     "ALP": 40.9,
@@ -1192,31 +1192,31 @@
     "GRN": 5.1,
     "OTH_IND": 30.6
    },
-   "exhausted_pct": 23.6,
+   "exhausted_pct": 23.7,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.696,
-     "first_share_pct": 57.1
-    },
-    {
-     "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.131,
-     "first_share_pct": 60.3
+     "probability": 0.7,
+     "first_share_pct": 56.7
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.128,
-     "first_share_pct": 53.8
+     "probability": 0.145,
+     "first_share_pct": 53.3
+    },
+    {
+     "pair": [
+      "ALP",
+      "LIB_NAT"
+     ],
+     "probability": 0.098,
+     "first_share_pct": 60.3
     }
    ]
   },
@@ -1226,18 +1226,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.557,
-    "LIB_NAT": 0.139,
-    "ONP": 0.302,
-    "GRN": 0.001,
-    "OTH_IND": 0.001
+    "ALP": 0.544,
+    "LIB_NAT": 0.118,
+    "ONP": 0.336,
+    "GRN": 0.0,
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 33.0,
-    "LIB_NAT": 24.2,
-    "ONP": 31.6,
-    "GRN": 7.7,
-    "OTH_IND": 3.5
+    "ALP": 33.1,
+    "LIB_NAT": 23.4,
+    "ONP": 32.7,
+    "GRN": 6.9,
+    "OTH_IND": 4.0
    },
    "prior_2023_pct": {
     "ALP": 40.6,
@@ -1246,31 +1246,31 @@
     "GRN": 5.8,
     "OTH_IND": 3.5
    },
-   "exhausted_pct": 17.8,
+   "exhausted_pct": 17.6,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.605,
-     "first_share_pct": 52.1
+     "probability": 0.648,
+     "first_share_pct": 51.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.279,
-     "first_share_pct": 54.0
+     "probability": 0.237,
+     "first_share_pct": 54.2
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.111,
-     "first_share_pct": 48.8
+     "probability": 0.106,
+     "first_share_pct": 48.3
     }
    ]
   },
@@ -1280,18 +1280,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.775,
+    "ALP": 0.756,
     "LIB_NAT": 0.002,
-    "ONP": 0.222,
+    "ONP": 0.241,
     "GRN": 0.0,
     "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 41.1,
-    "LIB_NAT": 11.1,
-    "ONP": 32.3,
-    "GRN": 7.7,
-    "OTH_IND": 7.8
+    "ALP": 40.8,
+    "LIB_NAT": 10.6,
+    "ONP": 33.1,
+    "GRN": 6.8,
+    "OTH_IND": 8.7
    },
    "prior_2023_pct": {
     "ALP": 53.7,
@@ -1300,31 +1300,31 @@
     "GRN": 6.0,
     "OTH_IND": 11.8
    },
-   "exhausted_pct": 15.2,
+   "exhausted_pct": 15.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.973,
-     "first_share_pct": 57.5
+     "probability": 0.975,
+     "first_share_pct": 56.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.018,
-     "first_share_pct": 66.7
+     "probability": 0.013,
+     "first_share_pct": 66.8
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.005,
-     "first_share_pct": 62.9
+     "probability": 0.007,
+     "first_share_pct": 61.9
     }
    ]
   },
@@ -1334,18 +1334,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.974,
+    "ALP": 0.967,
     "LIB_NAT": 0.001,
-    "ONP": 0.011,
-    "GRN": 0.002,
-    "OTH_IND": 0.012
+    "ONP": 0.015,
+    "GRN": 0.001,
+    "OTH_IND": 0.017
    },
    "primary_pct": {
-    "ALP": 47.3,
-    "LIB_NAT": 11.8,
-    "ONP": 18.5,
-    "GRN": 13.2,
-    "OTH_IND": 9.3
+    "ALP": 47.4,
+    "LIB_NAT": 11.3,
+    "ONP": 19.1,
+    "GRN": 11.8,
+    "OTH_IND": 10.4
    },
    "prior_2023_pct": {
     "ALP": 59.2,
@@ -1354,31 +1354,31 @@
     "GRN": 8.9,
     "OTH_IND": 13.7
    },
-   "exhausted_pct": 17.9,
+   "exhausted_pct": 17.6,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.573,
-     "first_share_pct": 68.5
+     "probability": 0.623,
+     "first_share_pct": 68.3
+    },
+    {
+     "pair": [
+      "ALP",
+      "OTH_IND"
+     ],
+     "probability": 0.151,
+     "first_share_pct": 64.5
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.173,
-     "first_share_pct": 69.6
-    },
-    {
-     "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.129,
-     "first_share_pct": 70.7
+     "probability": 0.118,
+     "first_share_pct": 70.4
     }
    ]
   },
@@ -1388,18 +1388,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.268,
-    "LIB_NAT": 0.698,
-    "ONP": 0.005,
-    "GRN": 0.012,
-    "OTH_IND": 0.017
+    "ALP": 0.289,
+    "LIB_NAT": 0.668,
+    "ONP": 0.007,
+    "GRN": 0.007,
+    "OTH_IND": 0.029
    },
    "primary_pct": {
-    "ALP": 24.6,
-    "LIB_NAT": 37.8,
-    "ONP": 14.6,
-    "GRN": 14.3,
-    "OTH_IND": 8.7
+    "ALP": 25.0,
+    "LIB_NAT": 36.9,
+    "ONP": 15.3,
+    "GRN": 12.9,
+    "OTH_IND": 9.9
    },
    "prior_2023_pct": {
     "ALP": 28.1,
@@ -1408,31 +1408,31 @@
     "GRN": 8.9,
     "OTH_IND": 11.9
    },
-   "exhausted_pct": 19.4,
+   "exhausted_pct": 19.7,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.776,
-     "first_share_pct": 45.2
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.087,
-     "first_share_pct": 59.0
+     "probability": 0.786,
+     "first_share_pct": 45.7
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.05,
-     "first_share_pct": 59.2
+     "probability": 0.061,
+     "first_share_pct": 58.8
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "OTH_IND"
+     ],
+     "probability": 0.051,
+     "first_share_pct": 53.1
     }
    ]
   },
@@ -1442,18 +1442,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.562,
+    "ALP": 0.526,
     "LIB_NAT": 0.0,
-    "ONP": 0.427,
+    "ONP": 0.457,
     "GRN": 0.0,
-    "OTH_IND": 0.011
+    "OTH_IND": 0.017
    },
    "primary_pct": {
-    "ALP": 35.5,
-    "LIB_NAT": 6.8,
-    "ONP": 38.4,
-    "GRN": 8.3,
-    "OTH_IND": 11.0
+    "ALP": 35.1,
+    "LIB_NAT": 6.5,
+    "ONP": 39.1,
+    "GRN": 7.3,
+    "OTH_IND": 12.1
    },
    "prior_2023_pct": {
     "ALP": 48.7,
@@ -1462,31 +1462,31 @@
     "GRN": 6.6,
     "OTH_IND": 18.3
    },
-   "exhausted_pct": 14.3,
+   "exhausted_pct": 14.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.96,
-     "first_share_pct": 51.6
+     "probability": 0.954,
+     "first_share_pct": 50.9
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.025,
-     "first_share_pct": 55.7
+     "probability": 0.027,
+     "first_share_pct": 54.1
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.013,
-     "first_share_pct": 52.3
+     "probability": 0.018,
+     "first_share_pct": 51.6
     }
    ]
   },
@@ -1496,18 +1496,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.954,
+    "ALP": 0.953,
     "LIB_NAT": 0.003,
-    "ONP": 0.018,
-    "GRN": 0.025,
+    "ONP": 0.028,
+    "GRN": 0.017,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 42.3,
-    "LIB_NAT": 15.3,
-    "ONP": 20.4,
-    "GRN": 18.9,
-    "OTH_IND": 3.1
+    "ALP": 43.0,
+    "LIB_NAT": 15.0,
+    "ONP": 21.3,
+    "GRN": 17.2,
+    "OTH_IND": 3.5
    },
    "prior_2023_pct": {
     "ALP": 56.9,
@@ -1516,31 +1516,31 @@
     "GRN": 12.7,
     "OTH_IND": 4.8
    },
-   "exhausted_pct": 18.7,
+   "exhausted_pct": 18.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.474,
-     "first_share_pct": 64.5
+     "probability": 0.556,
+     "first_share_pct": 64.4
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.341,
-     "first_share_pct": 63.1
+     "probability": 0.266,
+     "first_share_pct": 64.4
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.169,
-     "first_share_pct": 66.1
+     "probability": 0.165,
+     "first_share_pct": 66.5
     }
    ]
   },
@@ -1550,18 +1550,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.061,
-    "LIB_NAT": 0.457,
-    "ONP": 0.452,
-    "GRN": 0.004,
-    "OTH_IND": 0.027
+    "ALP": 0.064,
+    "LIB_NAT": 0.409,
+    "ONP": 0.493,
+    "GRN": 0.002,
+    "OTH_IND": 0.032
    },
    "primary_pct": {
     "ALP": 15.5,
-    "LIB_NAT": 30.2,
-    "ONP": 32.8,
-    "GRN": 9.5,
-    "OTH_IND": 11.9
+    "LIB_NAT": 29.0,
+    "ONP": 33.8,
+    "GRN": 8.5,
+    "OTH_IND": 13.2
    },
    "prior_2023_pct": {
     "ALP": 21.7,
@@ -1570,31 +1570,31 @@
     "GRN": 7.6,
     "OTH_IND": 20.7
    },
-   "exhausted_pct": 20.2,
+   "exhausted_pct": 20.5,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.709,
-     "first_share_pct": 50.1
+     "probability": 0.7,
+     "first_share_pct": 49.0
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.117,
-     "first_share_pct": 44.8
+     "probability": 0.141,
+     "first_share_pct": 44.1
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.111,
-     "first_share_pct": 45.8
+     "probability": 0.094,
+     "first_share_pct": 46.5
     }
    ]
   },
@@ -1605,17 +1605,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.059,
-    "LIB_NAT": 0.654,
-    "ONP": 0.236,
-    "GRN": 0.001,
-    "OTH_IND": 0.051
+    "LIB_NAT": 0.593,
+    "ONP": 0.274,
+    "GRN": 0.0,
+    "OTH_IND": 0.074
    },
    "primary_pct": {
-    "ALP": 16.3,
-    "LIB_NAT": 34.6,
-    "ONP": 27.9,
-    "GRN": 7.3,
-    "OTH_IND": 13.9
+    "ALP": 16.2,
+    "LIB_NAT": 33.2,
+    "ONP": 28.7,
+    "GRN": 6.5,
+    "OTH_IND": 15.4
    },
    "prior_2023_pct": {
     "ALP": 20.6,
@@ -1624,31 +1624,31 @@
     "GRN": 5.7,
     "OTH_IND": 21.8
    },
-   "exhausted_pct": 20.2,
+   "exhausted_pct": 20.6,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.626,
-     "first_share_pct": 54.7
+     "probability": 0.609,
+     "first_share_pct": 53.7
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.189,
-     "first_share_pct": 42.4
+     "probability": 0.165,
+     "first_share_pct": 42.9
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.077,
-     "first_share_pct": 52.1
+     "probability": 0.088,
+     "first_share_pct": 51.6
     }
    ]
   },
@@ -1658,17 +1658,17 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.736,
-    "LIB_NAT": 0.04,
+    "ALP": 0.805,
+    "LIB_NAT": 0.038,
     "ONP": 0.0,
-    "GRN": 0.224,
+    "GRN": 0.157,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 38.3,
+    "ALP": 39.8,
     "LIB_NAT": 23.1,
-    "ONP": 9.3,
-    "GRN": 29.3,
+    "ONP": 9.9,
+    "GRN": 27.2,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -1685,24 +1685,24 @@
       "ALP",
       "GRN"
      ],
-     "probability": 0.627,
-     "first_share_pct": 55.4
+     "probability": 0.584,
+     "first_share_pct": 57.1
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.294,
-     "first_share_pct": 60.5
+     "probability": 0.354,
+     "first_share_pct": 61.2
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.076,
-     "first_share_pct": 46.1
+     "probability": 0.055,
+     "first_share_pct": 46.9
     }
    ]
   },
@@ -1713,17 +1713,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.0,
-    "LIB_NAT": 0.662,
-    "ONP": 0.329,
+    "LIB_NAT": 0.612,
+    "ONP": 0.373,
     "GRN": 0.0,
-    "OTH_IND": 0.009
+    "OTH_IND": 0.015
    },
    "primary_pct": {
     "ALP": 9.8,
-    "LIB_NAT": 43.0,
-    "ONP": 36.3,
-    "GRN": 2.9,
-    "OTH_IND": 8.0
+    "LIB_NAT": 41.4,
+    "ONP": 37.4,
+    "GRN": 2.6,
+    "OTH_IND": 8.9
    },
    "prior_2023_pct": {
     "ALP": 13.3,
@@ -1732,31 +1732,31 @@
     "GRN": 2.4,
     "OTH_IND": 13.4
    },
-   "exhausted_pct": 10.8,
+   "exhausted_pct": 11.1,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.957,
-     "first_share_pct": 54.5
+     "probability": 0.95,
+     "first_share_pct": 53.0
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.025,
-     "first_share_pct": 57.0
+     "probability": 0.03,
+     "first_share_pct": 55.5
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.009,
-     "first_share_pct": 51.3
+     "probability": 0.013,
+     "first_share_pct": 50.8
     }
    ]
   },
@@ -1766,17 +1766,17 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.181,
-    "LIB_NAT": 0.753,
-    "ONP": 0.055,
-    "GRN": 0.011,
+    "ALP": 0.191,
+    "LIB_NAT": 0.722,
+    "ONP": 0.082,
+    "GRN": 0.005,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 23.7,
-    "LIB_NAT": 40.4,
-    "ONP": 22.2,
-    "GRN": 13.7,
+    "ALP": 24.3,
+    "LIB_NAT": 39.8,
+    "ONP": 23.4,
+    "GRN": 12.5,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -1786,31 +1786,31 @@
     "GRN": 8.7,
     "OTH_IND": 3.5
    },
-   "exhausted_pct": 16.4,
+   "exhausted_pct": 16.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.593,
-     "first_share_pct": 43.8
+     "probability": 0.573,
+     "first_share_pct": 44.2
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.275,
-     "first_share_pct": 58.2
+     "probability": 0.302,
+     "first_share_pct": 57.4
     },
     {
      "pair": [
-      "LIB_NAT",
-      "GRN"
+      "ALP",
+      "ONP"
      ],
-     "probability": 0.068,
-     "first_share_pct": 60.0
+     "probability": 0.075,
+     "first_share_pct": 51.8
     }
    ]
   },
@@ -1820,18 +1820,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.084,
-    "LIB_NAT": 0.792,
-    "ONP": 0.002,
-    "GRN": 0.068,
-    "OTH_IND": 0.054
+    "ALP": 0.099,
+    "LIB_NAT": 0.769,
+    "ONP": 0.001,
+    "GRN": 0.05,
+    "OTH_IND": 0.082
    },
    "primary_pct": {
-    "ALP": 18.2,
-    "LIB_NAT": 41.5,
-    "ONP": 10.1,
-    "GRN": 19.6,
-    "OTH_IND": 10.6
+    "ALP": 18.6,
+    "LIB_NAT": 40.8,
+    "ONP": 10.7,
+    "GRN": 17.9,
+    "OTH_IND": 12.1
    },
    "prior_2023_pct": {
     "ALP": 20.3,
@@ -1840,31 +1840,31 @@
     "GRN": 11.3,
     "OTH_IND": 13.9
    },
-   "exhausted_pct": 18.5,
+   "exhausted_pct": 19.0,
    "final_pairs": [
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.426,
-     "first_share_pct": 59.5
-    },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.408,
+     "probability": 0.463,
      "first_share_pct": 41.5
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "GRN"
+     ],
+     "probability": 0.323,
+     "first_share_pct": 59.7
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.127,
-     "first_share_pct": 53.0
+     "probability": 0.167,
+     "first_share_pct": 52.4
     }
    ]
   },
@@ -1874,18 +1874,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.545,
-    "LIB_NAT": 0.436,
+    "ALP": 0.575,
+    "LIB_NAT": 0.408,
     "ONP": 0.002,
-    "GRN": 0.016,
+    "GRN": 0.013,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 32.6,
-    "LIB_NAT": 35.2,
-    "ONP": 12.7,
-    "GRN": 15.9,
-    "OTH_IND": 3.6
+    "ALP": 33.3,
+    "LIB_NAT": 34.6,
+    "ONP": 13.4,
+    "GRN": 14.5,
+    "OTH_IND": 4.2
    },
    "prior_2023_pct": {
     "ALP": 38.7,
@@ -1894,31 +1894,31 @@
     "GRN": 9.9,
     "OTH_IND": 3.4
    },
-   "exhausted_pct": 16.3,
+   "exhausted_pct": 16.4,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.899,
-     "first_share_pct": 51.7
+     "probability": 0.915,
+     "first_share_pct": 52.2
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.047,
-     "first_share_pct": 54.1
+     "probability": 0.029,
+     "first_share_pct": 53.6
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.037,
-     "first_share_pct": 57.6
+     "probability": 0.026,
+     "first_share_pct": 58.5
     }
    ]
   },
@@ -1929,17 +1929,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.025,
-    "LIB_NAT": 0.523,
-    "ONP": 0.425,
+    "LIB_NAT": 0.471,
+    "ONP": 0.472,
     "GRN": 0.0,
-    "OTH_IND": 0.026
+    "OTH_IND": 0.032
    },
    "primary_pct": {
-    "ALP": 16.1,
-    "LIB_NAT": 33.9,
-    "ONP": 34.1,
-    "GRN": 3.7,
-    "OTH_IND": 12.2
+    "ALP": 16.0,
+    "LIB_NAT": 32.4,
+    "ONP": 34.9,
+    "GRN": 3.3,
+    "OTH_IND": 13.5
    },
    "prior_2023_pct": {
     "ALP": 21.7,
@@ -1948,31 +1948,31 @@
     "GRN": 3.5,
     "OTH_IND": 20.0
    },
-   "exhausted_pct": 17.0,
+   "exhausted_pct": 17.4,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.796,
-     "first_share_pct": 51.1
-    },
-    {
-     "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.079,
-     "first_share_pct": 42.2
+     "probability": 0.78,
+     "first_share_pct": 49.9
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
+     "probability": 0.075,
+     "first_share_pct": 41.5
+    },
+    {
+     "pair": [
+      "ALP",
+      "LIB_NAT"
+     ],
      "probability": 0.065,
-     "first_share_pct": 41.6
+     "first_share_pct": 42.9
     }
    ]
   },
@@ -1982,18 +1982,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.676,
-    "LIB_NAT": 0.239,
-    "ONP": 0.082,
+    "ALP": 0.686,
+    "LIB_NAT": 0.208,
+    "ONP": 0.101,
     "GRN": 0.001,
-    "OTH_IND": 0.002
+    "OTH_IND": 0.004
    },
    "primary_pct": {
-    "ALP": 34.7,
-    "LIB_NAT": 28.6,
-    "ONP": 23.4,
-    "GRN": 9.7,
-    "OTH_IND": 3.7
+    "ALP": 35.0,
+    "LIB_NAT": 27.8,
+    "ONP": 24.3,
+    "GRN": 8.7,
+    "OTH_IND": 4.2
    },
    "prior_2023_pct": {
     "ALP": 43.5,
@@ -2002,31 +2002,31 @@
     "GRN": 7.0,
     "OTH_IND": 5.3
    },
-   "exhausted_pct": 18.2,
+   "exhausted_pct": 18.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.617,
-     "first_share_pct": 54.4
+     "probability": 0.561,
+     "first_share_pct": 54.7
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.3,
-     "first_share_pct": 56.8
+     "probability": 0.352,
+     "first_share_pct": 56.5
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.071,
-     "first_share_pct": 52.5
+     "probability": 0.074,
+     "first_share_pct": 52.0
     }
    ]
   },
@@ -2036,17 +2036,17 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.422,
-    "LIB_NAT": 0.539,
-    "ONP": 0.001,
-    "GRN": 0.037,
+    "ALP": 0.449,
+    "LIB_NAT": 0.52,
+    "ONP": 0.002,
+    "GRN": 0.029,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 30.8,
-    "LIB_NAT": 39.1,
-    "ONP": 11.6,
-    "GRN": 18.4,
+    "ALP": 31.8,
+    "LIB_NAT": 38.9,
+    "ONP": 12.3,
+    "GRN": 17.0,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -2056,31 +2056,31 @@
     "GRN": 10.5,
     "OTH_IND": 6.6
    },
-   "exhausted_pct": 14.4,
+   "exhausted_pct": 14.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.835,
-     "first_share_pct": 48.8
+     "probability": 0.87,
+     "first_share_pct": 49.1
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.119,
-     "first_share_pct": 55.8
+     "probability": 0.084,
+     "first_share_pct": 55.4
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.035,
-     "first_share_pct": 55.0
+     "probability": 0.029,
+     "first_share_pct": 56.4
     }
    ]
   },
@@ -2090,18 +2090,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.845,
-    "LIB_NAT": 0.004,
-    "ONP": 0.141,
+    "ALP": 0.824,
+    "LIB_NAT": 0.002,
+    "ONP": 0.16,
     "GRN": 0.0,
-    "OTH_IND": 0.01
+    "OTH_IND": 0.015
    },
    "primary_pct": {
-    "ALP": 38.7,
-    "LIB_NAT": 13.1,
-    "ONP": 27.2,
-    "GRN": 6.7,
-    "OTH_IND": 14.3
+    "ALP": 38.3,
+    "LIB_NAT": 12.4,
+    "ONP": 27.7,
+    "GRN": 5.9,
+    "OTH_IND": 15.7
    },
    "prior_2023_pct": {
     "ALP": 50.6,
@@ -2110,31 +2110,31 @@
     "GRN": 5.4,
     "OTH_IND": 22.8
    },
-   "exhausted_pct": 19.8,
+   "exhausted_pct": 20.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.86,
-     "first_share_pct": 59.5
-    },
-    {
-     "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.077,
-     "first_share_pct": 64.2
+     "probability": 0.863,
+     "first_share_pct": 59.0
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.049,
-     "first_share_pct": 60.1
+     "probability": 0.061,
+     "first_share_pct": 59.9
+    },
+    {
+     "pair": [
+      "ALP",
+      "LIB_NAT"
+     ],
+     "probability": 0.061,
+     "first_share_pct": 64.3
     }
    ]
   },
@@ -2144,18 +2144,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.876,
-    "LIB_NAT": 0.021,
-    "ONP": 0.094,
-    "GRN": 0.006,
+    "ALP": 0.868,
+    "LIB_NAT": 0.019,
+    "ONP": 0.106,
+    "GRN": 0.004,
     "OTH_IND": 0.003
    },
    "primary_pct": {
-    "ALP": 37.5,
-    "LIB_NAT": 17.6,
-    "ONP": 24.2,
-    "GRN": 12.9,
-    "OTH_IND": 7.9
+    "ALP": 37.6,
+    "LIB_NAT": 17.0,
+    "ONP": 25.0,
+    "GRN": 11.5,
+    "OTH_IND": 8.8
    },
    "prior_2023_pct": {
     "ALP": 49.9,
@@ -2164,31 +2164,31 @@
     "GRN": 9.2,
     "OTH_IND": 11.9
    },
-   "exhausted_pct": 20.6,
+   "exhausted_pct": 20.4,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.653,
-     "first_share_pct": 60.0
+     "probability": 0.713,
+     "first_share_pct": 59.7
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.255,
-     "first_share_pct": 62.2
+     "probability": 0.222,
+     "first_share_pct": 62.5
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.061,
-     "first_share_pct": 63.1
+     "probability": 0.033,
+     "first_share_pct": 63.6
     }
    ]
   },
@@ -2198,18 +2198,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.415,
-    "LIB_NAT": 0.288,
-    "ONP": 0.274,
-    "GRN": 0.002,
-    "OTH_IND": 0.021
+    "ALP": 0.417,
+    "LIB_NAT": 0.244,
+    "ONP": 0.312,
+    "GRN": 0.0,
+    "OTH_IND": 0.026
    },
    "primary_pct": {
-    "ALP": 26.5,
-    "LIB_NAT": 26.8,
-    "ONP": 27.8,
-    "GRN": 9.0,
-    "OTH_IND": 9.9
+    "ALP": 26.6,
+    "LIB_NAT": 25.7,
+    "ONP": 28.6,
+    "GRN": 8.0,
+    "OTH_IND": 11.0
    },
    "prior_2023_pct": {
     "ALP": 35.2,
@@ -2218,31 +2218,31 @@
     "GRN": 7.0,
     "OTH_IND": 16.4
    },
-   "exhausted_pct": 21.5,
+   "exhausted_pct": 21.7,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.365,
-     "first_share_pct": 50.9
+     "probability": 0.41,
+     "first_share_pct": 50.4
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.356,
-     "first_share_pct": 51.2
+     "probability": 0.309,
+     "first_share_pct": 51.4
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.233,
-     "first_share_pct": 51.2
+     "probability": 0.222,
+     "first_share_pct": 50.6
     }
    ]
   },
@@ -2252,18 +2252,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.954,
-    "LIB_NAT": 0.004,
-    "ONP": 0.035,
+    "ALP": 0.944,
+    "LIB_NAT": 0.002,
+    "ONP": 0.044,
     "GRN": 0.0,
-    "OTH_IND": 0.007
+    "OTH_IND": 0.011
    },
    "primary_pct": {
-    "ALP": 44.5,
-    "LIB_NAT": 13.8,
-    "ONP": 21.7,
-    "GRN": 7.5,
-    "OTH_IND": 12.5
+    "ALP": 44.2,
+    "LIB_NAT": 13.2,
+    "ONP": 22.2,
+    "GRN": 6.7,
+    "OTH_IND": 13.8
    },
    "prior_2023_pct": {
     "ALP": 55.2,
@@ -2272,31 +2272,31 @@
     "GRN": 5.6,
     "OTH_IND": 18.3
    },
-   "exhausted_pct": 19.2,
+   "exhausted_pct": 19.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.744,
-     "first_share_pct": 65.7
+     "probability": 0.765,
+     "first_share_pct": 65.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.178,
-     "first_share_pct": 67.9
+     "probability": 0.141,
+     "first_share_pct": 67.8
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.063,
-     "first_share_pct": 63.1
+     "probability": 0.076,
+     "first_share_pct": 63.0
     }
    ]
   },
@@ -2307,17 +2307,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.158,
-    "LIB_NAT": 0.409,
-    "ONP": 0.42,
-    "GRN": 0.004,
-    "OTH_IND": 0.008
+    "LIB_NAT": 0.369,
+    "ONP": 0.461,
+    "GRN": 0.001,
+    "OTH_IND": 0.011
    },
    "primary_pct": {
     "ALP": 20.0,
-    "LIB_NAT": 29.6,
-    "ONP": 31.6,
-    "GRN": 10.4,
-    "OTH_IND": 8.5
+    "LIB_NAT": 28.6,
+    "ONP": 32.6,
+    "GRN": 9.3,
+    "OTH_IND": 9.5
    },
    "prior_2023_pct": {
     "ALP": 25.4,
@@ -2326,31 +2326,31 @@
     "GRN": 7.5,
     "OTH_IND": 13.0
    },
-   "exhausted_pct": 20.4,
+   "exhausted_pct": 20.6,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.526,
-     "first_share_pct": 50.0
+     "probability": 0.527,
+     "first_share_pct": 49.2
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.234,
-     "first_share_pct": 46.9
+     "probability": 0.268,
+     "first_share_pct": 46.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.202,
-     "first_share_pct": 47.0
+     "probability": 0.173,
+     "first_share_pct": 47.2
     }
    ]
   },
@@ -2360,18 +2360,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.808,
-    "LIB_NAT": 0.089,
-    "ONP": 0.042,
-    "GRN": 0.056,
-    "OTH_IND": 0.004
+    "ALP": 0.824,
+    "LIB_NAT": 0.081,
+    "ONP": 0.059,
+    "GRN": 0.03,
+    "OTH_IND": 0.006
    },
    "primary_pct": {
-    "ALP": 33.6,
-    "LIB_NAT": 21.9,
-    "ONP": 20.0,
-    "GRN": 18.7,
-    "OTH_IND": 5.7
+    "ALP": 34.2,
+    "LIB_NAT": 21.4,
+    "ONP": 21.0,
+    "GRN": 17.0,
+    "OTH_IND": 6.5
    },
    "prior_2023_pct": {
     "ALP": 43.8,
@@ -2380,31 +2380,31 @@
     "GRN": 12.3,
     "OTH_IND": 8.9
    },
-   "exhausted_pct": 22.0,
+   "exhausted_pct": 21.8,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.426,
-     "first_share_pct": 58.1
+     "probability": 0.416,
+     "first_share_pct": 58.6
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.29,
-     "first_share_pct": 59.1
+     "probability": 0.363,
+     "first_share_pct": 58.9
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.203,
-     "first_share_pct": 58.6
+     "probability": 0.141,
+     "first_share_pct": 59.9
     }
    ]
   },
@@ -2414,18 +2414,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.702,
+    "ALP": 0.78,
     "LIB_NAT": 0.001,
     "ONP": 0.0,
-    "GRN": 0.288,
-    "OTH_IND": 0.009
+    "GRN": 0.206,
+    "OTH_IND": 0.013
    },
    "primary_pct": {
-    "ALP": 38.0,
-    "LIB_NAT": 13.9,
-    "ONP": 9.6,
-    "GRN": 31.8,
-    "OTH_IND": 6.7
+    "ALP": 39.1,
+    "LIB_NAT": 13.7,
+    "ONP": 10.2,
+    "GRN": 29.3,
+    "OTH_IND": 7.7
    },
    "prior_2023_pct": {
     "ALP": 49.2,
@@ -2434,31 +2434,31 @@
     "GRN": 18.8,
     "OTH_IND": 10.0
    },
-   "exhausted_pct": 18.6,
+   "exhausted_pct": 19.1,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.889,
-     "first_share_pct": 54.7
+     "probability": 0.853,
+     "first_share_pct": 56.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.054,
-     "first_share_pct": 64.3
+     "probability": 0.069,
+     "first_share_pct": 65.6
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.027,
-     "first_share_pct": 56.8
+     "probability": 0.042,
+     "first_share_pct": 56.9
     }
    ]
   },
@@ -2468,18 +2468,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.522,
-    "LIB_NAT": 0.303,
-    "ONP": 0.173,
+    "ALP": 0.525,
+    "LIB_NAT": 0.271,
+    "ONP": 0.203,
     "GRN": 0.0,
-    "OTH_IND": 0.001
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 31.7,
-    "LIB_NAT": 30.2,
-    "ONP": 27.0,
-    "GRN": 7.5,
-    "OTH_IND": 3.6
+    "ALP": 31.9,
+    "LIB_NAT": 29.3,
+    "ONP": 28.0,
+    "GRN": 6.7,
+    "OTH_IND": 4.0
    },
    "prior_2023_pct": {
     "ALP": 39.5,
@@ -2488,31 +2488,31 @@
     "GRN": 5.6,
     "OTH_IND": 4.5
    },
-   "exhausted_pct": 18.1,
+   "exhausted_pct": 18.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.518,
-     "first_share_pct": 51.8
+     "probability": 0.472,
+     "first_share_pct": 52.3
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.311,
-     "first_share_pct": 53.3
+     "probability": 0.356,
+     "first_share_pct": 52.7
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.166,
-     "first_share_pct": 51.2
+     "probability": 0.165,
+     "first_share_pct": 50.8
     }
    ]
   },
@@ -2522,18 +2522,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.209,
-    "LIB_NAT": 0.491,
-    "ONP": 0.012,
-    "GRN": 0.276,
-    "OTH_IND": 0.011
+    "ALP": 0.249,
+    "LIB_NAT": 0.498,
+    "ONP": 0.022,
+    "GRN": 0.214,
+    "OTH_IND": 0.016
    },
    "primary_pct": {
-    "ALP": 20.8,
-    "LIB_NAT": 31.8,
-    "ONP": 15.3,
-    "GRN": 25.0,
-    "OTH_IND": 7.1
+    "ALP": 21.4,
+    "LIB_NAT": 31.4,
+    "ONP": 16.2,
+    "GRN": 22.9,
+    "OTH_IND": 8.1
    },
    "prior_2023_pct": {
     "ALP": 24.8,
@@ -2542,31 +2542,31 @@
     "GRN": 14.3,
     "OTH_IND": 9.7
    },
-   "exhausted_pct": 21.9,
+   "exhausted_pct": 22.5,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.474,
-     "first_share_pct": 51.9
+     "probability": 0.379,
+     "first_share_pct": 52.5
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.317,
-     "first_share_pct": 48.3
+     "probability": 0.378,
+     "first_share_pct": 48.4
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.095,
-     "first_share_pct": 49.3
+     "probability": 0.085,
+     "first_share_pct": 50.4
     }
    ]
   },
@@ -2576,18 +2576,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.934,
+    "ALP": 0.948,
     "LIB_NAT": 0.001,
-    "ONP": 0.018,
-    "GRN": 0.046,
+    "ONP": 0.021,
+    "GRN": 0.029,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 41.7,
-    "LIB_NAT": 13.3,
-    "ONP": 19.4,
-    "GRN": 22.1,
-    "OTH_IND": 3.6
+    "ALP": 42.4,
+    "LIB_NAT": 13.0,
+    "ONP": 20.3,
+    "GRN": 20.1,
+    "OTH_IND": 4.1
    },
    "prior_2023_pct": {
     "ALP": 57.3,
@@ -2596,23 +2596,23 @@
     "GRN": 14.4,
     "OTH_IND": 5.7
    },
-   "exhausted_pct": 19.1,
+   "exhausted_pct": 18.6,
    "final_pairs": [
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.532,
-     "first_share_pct": 61.6
-    },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.352,
-     "first_share_pct": 64.5
+     "probability": 0.461,
+     "first_share_pct": 64.8
+    },
+    {
+     "pair": [
+      "ALP",
+      "GRN"
+     ],
+     "probability": 0.424,
+     "first_share_pct": 62.8
     },
     {
      "pair": [
@@ -2620,7 +2620,7 @@
       "LIB_NAT"
      ],
      "probability": 0.092,
-     "first_share_pct": 67.2
+     "first_share_pct": 67.1
     }
    ]
   },
@@ -2630,17 +2630,17 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.256,
-    "LIB_NAT": 0.738,
+    "ALP": 0.274,
+    "LIB_NAT": 0.72,
     "ONP": 0.004,
-    "GRN": 0.004,
+    "GRN": 0.002,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 28.5,
-    "LIB_NAT": 43.9,
-    "ONP": 14.7,
-    "GRN": 12.9,
+    "ALP": 29.2,
+    "LIB_NAT": 43.3,
+    "ONP": 15.6,
+    "GRN": 11.8,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -2657,24 +2657,24 @@
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.905,
-     "first_share_pct": 43.9
+     "probability": 0.913,
+     "first_share_pct": 44.4
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.042,
-     "first_share_pct": 62.6
+     "probability": 0.048,
+     "first_share_pct": 61.6
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.037,
-     "first_share_pct": 61.2
+     "probability": 0.021,
+     "first_share_pct": 61.9
     }
    ]
   },
@@ -2684,18 +2684,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.667,
-    "LIB_NAT": 0.034,
-    "ONP": 0.237,
-    "GRN": 0.004,
-    "OTH_IND": 0.058
+    "ALP": 0.642,
+    "LIB_NAT": 0.028,
+    "ONP": 0.256,
+    "GRN": 0.003,
+    "OTH_IND": 0.072
    },
    "primary_pct": {
-    "ALP": 28.5,
-    "LIB_NAT": 17.0,
-    "ONP": 26.7,
-    "GRN": 11.1,
-    "OTH_IND": 16.7
+    "ALP": 28.3,
+    "LIB_NAT": 16.2,
+    "ONP": 27.3,
+    "GRN": 9.8,
+    "OTH_IND": 18.4
    },
    "prior_2023_pct": {
     "ALP": 37.0,
@@ -2704,30 +2704,30 @@
     "GRN": 8.1,
     "OTH_IND": 27.7
    },
-   "exhausted_pct": 24.8,
+   "exhausted_pct": 24.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.661,
-     "first_share_pct": 54.0
+     "probability": 0.69,
+     "first_share_pct": 53.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.164,
-     "first_share_pct": 58.3
+     "probability": 0.131,
+     "first_share_pct": 58.1
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.071,
+     "probability": 0.084,
      "first_share_pct": 52.3
     }
    ]
@@ -2738,18 +2738,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.98,
-    "LIB_NAT": 0.016,
-    "ONP": 0.003,
+    "ALP": 0.983,
+    "LIB_NAT": 0.011,
+    "ONP": 0.004,
     "GRN": 0.0,
-    "OTH_IND": 0.001
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 50.5,
-    "LIB_NAT": 20.1,
-    "ONP": 15.6,
-    "GRN": 10.1,
-    "OTH_IND": 3.7
+    "ALP": 50.9,
+    "LIB_NAT": 19.5,
+    "ONP": 16.3,
+    "GRN": 9.1,
+    "OTH_IND": 4.2
    },
    "prior_2023_pct": {
     "ALP": 60.0,
@@ -2765,24 +2765,24 @@
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.672,
-     "first_share_pct": 68.2
+     "probability": 0.62,
+     "first_share_pct": 68.5
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.273,
-     "first_share_pct": 69.9
+     "probability": 0.33,
+     "first_share_pct": 70.1
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.042,
-     "first_share_pct": 72.3
+     "probability": 0.032,
+     "first_share_pct": 73.7
     }
    ]
   },
@@ -2792,18 +2792,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.066,
+    "ALP": 0.056,
     "LIB_NAT": 0.0,
-    "ONP": 0.309,
-    "GRN": 0.001,
-    "OTH_IND": 0.625
+    "ONP": 0.31,
+    "GRN": 0.0,
+    "OTH_IND": 0.633
    },
    "primary_pct": {
-    "ALP": 16.1,
-    "LIB_NAT": 6.9,
-    "ONP": 30.3,
-    "GRN": 6.1,
-    "OTH_IND": 40.7
+    "ALP": 15.8,
+    "LIB_NAT": 6.5,
+    "ONP": 30.6,
+    "GRN": 5.3,
+    "OTH_IND": 41.7
    },
    "prior_2023_pct": {
     "ALP": 19.6,
@@ -2812,14 +2812,14 @@
     "GRN": 4.8,
     "OTH_IND": 64.7
    },
-   "exhausted_pct": 17.5,
+   "exhausted_pct": 16.9,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.704,
+     "probability": 0.728,
      "first_share_pct": 40.5
     },
     {
@@ -2827,16 +2827,16 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.18,
-     "first_share_pct": 44.4
+     "probability": 0.167,
+     "first_share_pct": 43.7
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.101,
-     "first_share_pct": 37.0
+     "probability": 0.091,
+     "first_share_pct": 36.1
     }
    ]
   },
@@ -2846,18 +2846,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.235,
-    "LIB_NAT": 0.59,
-    "ONP": 0.001,
-    "GRN": 0.014,
-    "OTH_IND": 0.16
+    "ALP": 0.242,
+    "LIB_NAT": 0.549,
+    "ONP": 0.003,
+    "GRN": 0.011,
+    "OTH_IND": 0.195
    },
    "primary_pct": {
-    "ALP": 22.2,
-    "LIB_NAT": 36.4,
-    "ONP": 11.2,
-    "GRN": 13.8,
-    "OTH_IND": 16.3
+    "ALP": 22.4,
+    "LIB_NAT": 35.3,
+    "ONP": 11.7,
+    "GRN": 12.4,
+    "OTH_IND": 18.2
    },
    "prior_2023_pct": {
     "ALP": 23.7,
@@ -2866,31 +2866,31 @@
     "GRN": 8.2,
     "OTH_IND": 22.4
    },
-   "exhausted_pct": 19.6,
+   "exhausted_pct": 19.8,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.612,
-     "first_share_pct": 45.6
+     "probability": 0.589,
+     "first_share_pct": 46.0
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.232,
-     "first_share_pct": 48.7
+     "probability": 0.259,
+     "first_share_pct": 47.4
     },
     {
      "pair": [
-      "LIB_NAT",
-      "GRN"
+      "ALP",
+      "OTH_IND"
      ],
-     "probability": 0.075,
-     "first_share_pct": 59.2
+     "probability": 0.07,
+     "first_share_pct": 46.0
     }
    ]
   },
@@ -2900,17 +2900,17 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.8,
-    "LIB_NAT": 0.073,
-    "ONP": 0.127,
+    "ALP": 0.794,
+    "LIB_NAT": 0.062,
+    "ONP": 0.144,
     "GRN": 0.0,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 41.8,
-    "LIB_NAT": 24.1,
-    "ONP": 27.4,
-    "GRN": 6.7,
+    "ALP": 42.1,
+    "LIB_NAT": 23.4,
+    "ONP": 28.5,
+    "GRN": 6.0,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -2920,31 +2920,31 @@
     "GRN": 5.0,
     "OTH_IND": 2.5
    },
-   "exhausted_pct": 15.2,
+   "exhausted_pct": 14.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.562,
-     "first_share_pct": 58.1
+     "probability": 0.617,
+     "first_share_pct": 57.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.396,
-     "first_share_pct": 59.2
+     "probability": 0.343,
+     "first_share_pct": 59.4
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.042,
-     "first_share_pct": 50.2
+     "probability": 0.04,
+     "first_share_pct": 49.2
     }
    ]
   },
@@ -2954,18 +2954,18 @@
    "region": "Rest of NSW",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.702,
-    "LIB_NAT": 0.026,
-    "ONP": 0.143,
-    "GRN": 0.114,
-    "OTH_IND": 0.014
+    "ALP": 0.71,
+    "LIB_NAT": 0.022,
+    "ONP": 0.17,
+    "GRN": 0.077,
+    "OTH_IND": 0.021
    },
    "primary_pct": {
-    "ALP": 30.7,
-    "LIB_NAT": 16.1,
-    "ONP": 25.2,
-    "GRN": 20.3,
-    "OTH_IND": 7.7
+    "ALP": 31.1,
+    "LIB_NAT": 15.6,
+    "ONP": 26.3,
+    "GRN": 18.3,
+    "OTH_IND": 8.7
    },
    "prior_2023_pct": {
     "ALP": 44.0,
@@ -2974,31 +2974,31 @@
     "GRN": 14.2,
     "OTH_IND": 13.2
    },
-   "exhausted_pct": 23.2,
+   "exhausted_pct": 22.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.504,
-     "first_share_pct": 56.6
+     "probability": 0.579,
+     "first_share_pct": 56.0
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.219,
-     "first_share_pct": 55.6
+     "probability": 0.167,
+     "first_share_pct": 56.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.117,
-     "first_share_pct": 58.5
+     "probability": 0.106,
+     "first_share_pct": 58.7
     }
    ]
   },
@@ -3008,18 +3008,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.786,
-    "LIB_NAT": 0.071,
-    "ONP": 0.132,
+    "ALP": 0.775,
+    "LIB_NAT": 0.062,
+    "ONP": 0.149,
     "GRN": 0.0,
-    "OTH_IND": 0.011
+    "OTH_IND": 0.013
    },
    "primary_pct": {
     "ALP": 36.3,
-    "LIB_NAT": 21.7,
-    "ONP": 25.7,
-    "GRN": 8.3,
-    "OTH_IND": 8.0
+    "LIB_NAT": 20.9,
+    "ONP": 26.5,
+    "GRN": 7.4,
+    "OTH_IND": 8.9
    },
    "prior_2023_pct": {
     "ALP": 46.7,
@@ -3035,24 +3035,24 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.583,
-     "first_share_pct": 57.5
+     "probability": 0.624,
+     "first_share_pct": 57.1
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.353,
-     "first_share_pct": 58.8
+     "probability": 0.307,
+     "first_share_pct": 59.0
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.037,
-     "first_share_pct": 52.3
+     "probability": 0.035,
+     "first_share_pct": 51.5
     }
    ]
   },
@@ -3062,17 +3062,17 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.88,
-    "LIB_NAT": 0.031,
-    "ONP": 0.089,
+    "ALP": 0.868,
+    "LIB_NAT": 0.025,
+    "ONP": 0.106,
     "GRN": 0.0,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 45.3,
-    "LIB_NAT": 21.1,
-    "ONP": 26.8,
-    "GRN": 6.8,
+    "ALP": 45.7,
+    "LIB_NAT": 20.5,
+    "ONP": 27.8,
+    "GRN": 6.1,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -3082,23 +3082,23 @@
     "GRN": 5.0,
     "OTH_IND": 2.5
    },
-   "exhausted_pct": 14.5,
+   "exhausted_pct": 14.1,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.676,
-     "first_share_pct": 60.8
+     "probability": 0.721,
+     "first_share_pct": 60.5
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.31,
-     "first_share_pct": 62.0
+     "probability": 0.265,
+     "first_share_pct": 62.1
     },
     {
      "pair": [
@@ -3106,7 +3106,7 @@
       "ONP"
      ],
      "probability": 0.013,
-     "first_share_pct": 50.3
+     "first_share_pct": 49.5
     }
    ]
   },
@@ -3116,18 +3116,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.961,
-    "LIB_NAT": 0.006,
-    "ONP": 0.033,
+    "ALP": 0.96,
+    "LIB_NAT": 0.004,
+    "ONP": 0.035,
     "GRN": 0.0,
-    "OTH_IND": 0.001
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 46.4,
-    "LIB_NAT": 15.1,
-    "ONP": 21.1,
-    "GRN": 6.2,
-    "OTH_IND": 11.2
+    "ALP": 46.1,
+    "LIB_NAT": 14.4,
+    "ONP": 21.6,
+    "GRN": 5.5,
+    "OTH_IND": 12.4
    },
    "prior_2023_pct": {
     "ALP": 56.5,
@@ -3136,22 +3136,22 @@
     "GRN": 4.7,
     "OTH_IND": 16.3
    },
-   "exhausted_pct": 18.2,
+   "exhausted_pct": 18.4,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.696,
-     "first_share_pct": 66.1
+     "probability": 0.738,
+     "first_share_pct": 65.9
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.27,
+     "probability": 0.218,
      "first_share_pct": 68.1
     },
     {
@@ -3159,8 +3159,8 @@
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.033,
-     "first_share_pct": 66.6
+     "probability": 0.042,
+     "first_share_pct": 65.7
     }
    ]
   },
@@ -3170,18 +3170,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.76,
+    "ALP": 0.737,
     "LIB_NAT": 0.003,
-    "ONP": 0.23,
+    "ONP": 0.252,
     "GRN": 0.0,
-    "OTH_IND": 0.006
+    "OTH_IND": 0.009
    },
    "primary_pct": {
     "ALP": 38.4,
-    "LIB_NAT": 14.2,
-    "ONP": 31.8,
-    "GRN": 9.5,
-    "OTH_IND": 6.2
+    "LIB_NAT": 13.7,
+    "ONP": 32.7,
+    "GRN": 8.4,
+    "OTH_IND": 6.9
    },
    "prior_2023_pct": {
     "ALP": 51.9,
@@ -3190,31 +3190,31 @@
     "GRN": 7.2,
     "OTH_IND": 9.6
    },
-   "exhausted_pct": 16.3,
+   "exhausted_pct": 16.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.911,
-     "first_share_pct": 56.5
+     "probability": 0.923,
+     "first_share_pct": 56.0
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.06,
-     "first_share_pct": 62.4
+     "probability": 0.048,
+     "first_share_pct": 62.6
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.018,
-     "first_share_pct": 55.1
+     "probability": 0.02,
+     "first_share_pct": 53.4
     }
    ]
   },
@@ -3224,18 +3224,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.022,
-    "LIB_NAT": 0.638,
-    "ONP": 0.001,
-    "GRN": 0.028,
-    "OTH_IND": 0.311
+    "ALP": 0.025,
+    "LIB_NAT": 0.588,
+    "ONP": 0.004,
+    "GRN": 0.019,
+    "OTH_IND": 0.364
    },
    "primary_pct": {
     "ALP": 12.5,
-    "LIB_NAT": 37.1,
-    "ONP": 11.9,
-    "GRN": 15.7,
-    "OTH_IND": 22.9
+    "LIB_NAT": 35.7,
+    "ONP": 12.3,
+    "GRN": 14.0,
+    "OTH_IND": 25.4
    },
    "prior_2023_pct": {
     "ALP": 12.7,
@@ -3244,31 +3244,31 @@
     "GRN": 8.9,
     "OTH_IND": 32.9
    },
-   "exhausted_pct": 19.2,
+   "exhausted_pct": 19.1,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.515,
-     "first_share_pct": 48.4
+     "probability": 0.584,
+     "first_share_pct": 47.2
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.247,
-     "first_share_pct": 60.9
+     "probability": 0.166,
+     "first_share_pct": 61.2
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.155,
-     "first_share_pct": 39.1
+     "probability": 0.161,
+     "first_share_pct": 39.5
     }
    ]
   },
@@ -3278,18 +3278,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.947,
-    "LIB_NAT": 0.016,
-    "ONP": 0.008,
-    "GRN": 0.028,
-    "OTH_IND": 0.002
+    "ALP": 0.959,
+    "LIB_NAT": 0.015,
+    "ONP": 0.009,
+    "GRN": 0.015,
+    "OTH_IND": 0.003
    },
    "primary_pct": {
-    "ALP": 42.7,
-    "LIB_NAT": 18.2,
-    "ONP": 15.9,
-    "GRN": 18.3,
-    "OTH_IND": 4.9
+    "ALP": 43.4,
+    "LIB_NAT": 17.8,
+    "ONP": 16.6,
+    "GRN": 16.6,
+    "OTH_IND": 5.6
    },
    "prior_2023_pct": {
     "ALP": 53.8,
@@ -3298,31 +3298,31 @@
     "GRN": 11.6,
     "OTH_IND": 7.0
    },
-   "exhausted_pct": 19.5,
+   "exhausted_pct": 19.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.392,
-     "first_share_pct": 65.1
-    },
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.346,
-     "first_share_pct": 63.8
+     "probability": 0.386,
+     "first_share_pct": 65.4
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.226,
-     "first_share_pct": 66.0
+     "probability": 0.29,
+     "first_share_pct": 66.3
+    },
+    {
+     "pair": [
+      "ALP",
+      "GRN"
+     ],
+     "probability": 0.28,
+     "first_share_pct": 64.9
     }
    ]
   },
@@ -3332,18 +3332,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.539,
-    "LIB_NAT": 0.407,
-    "ONP": 0.05,
+    "ALP": 0.553,
+    "LIB_NAT": 0.378,
+    "ONP": 0.063,
     "GRN": 0.001,
-    "OTH_IND": 0.003
+    "OTH_IND": 0.005
    },
    "primary_pct": {
-    "ALP": 30.3,
-    "LIB_NAT": 32.1,
-    "ONP": 20.4,
-    "GRN": 10.3,
-    "OTH_IND": 7.0
+    "ALP": 30.6,
+    "LIB_NAT": 31.1,
+    "ONP": 21.2,
+    "GRN": 9.3,
+    "OTH_IND": 7.8
    },
    "prior_2023_pct": {
     "ALP": 37.0,
@@ -3352,31 +3352,31 @@
     "GRN": 7.2,
     "OTH_IND": 9.8
    },
-   "exhausted_pct": 19.6,
+   "exhausted_pct": 20.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.762,
-     "first_share_pct": 51.1
+     "probability": 0.731,
+     "first_share_pct": 51.7
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.138,
-     "first_share_pct": 55.4
+     "probability": 0.163,
+     "first_share_pct": 55.6
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.083,
-     "first_share_pct": 54.8
+     "probability": 0.091,
+     "first_share_pct": 53.9
     }
    ]
   },
@@ -3386,18 +3386,18 @@
    "region": "Rest of NSW",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.609,
-    "LIB_NAT": 0.217,
-    "ONP": 0.172,
-    "GRN": 0.002,
-    "OTH_IND": 0.0
+    "ALP": 0.606,
+    "LIB_NAT": 0.19,
+    "ONP": 0.202,
+    "GRN": 0.001,
+    "OTH_IND": 0.002
    },
    "primary_pct": {
     "ALP": 29.5,
-    "LIB_NAT": 25.0,
-    "ONP": 25.5,
-    "GRN": 10.5,
-    "OTH_IND": 9.5
+    "LIB_NAT": 24.1,
+    "ONP": 26.4,
+    "GRN": 9.4,
+    "OTH_IND": 10.7
    },
    "prior_2023_pct": {
     "ALP": 37.8,
@@ -3406,31 +3406,31 @@
     "GRN": 7.6,
     "OTH_IND": 14.9
    },
-   "exhausted_pct": 22.6,
+   "exhausted_pct": 22.9,
    "final_pairs": [
-    {
-     "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.455,
-     "first_share_pct": 53.5
-    },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.407,
-     "first_share_pct": 54.0
+     "probability": 0.46,
+     "first_share_pct": 53.7
+    },
+    {
+     "pair": [
+      "ALP",
+      "LIB_NAT"
+     ],
+     "probability": 0.408,
+     "first_share_pct": 53.7
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.116,
-     "first_share_pct": 50.4
+     "probability": 0.113,
+     "first_share_pct": 49.7
     }
    ]
   },
@@ -3440,18 +3440,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.942,
+    "ALP": 0.937,
     "LIB_NAT": 0.004,
-    "ONP": 0.05,
+    "ONP": 0.056,
     "GRN": 0.001,
     "OTH_IND": 0.003
    },
    "primary_pct": {
-    "ALP": 44.8,
-    "LIB_NAT": 15.0,
-    "ONP": 23.8,
-    "GRN": 11.8,
-    "OTH_IND": 4.7
+    "ALP": 45.0,
+    "LIB_NAT": 14.5,
+    "ONP": 24.7,
+    "GRN": 10.6,
+    "OTH_IND": 5.3
    },
    "prior_2023_pct": {
     "ALP": 60.3,
@@ -3460,31 +3460,31 @@
     "GRN": 8.5,
     "OTH_IND": 6.9
    },
-   "exhausted_pct": 16.6,
+   "exhausted_pct": 16.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.747,
-     "first_share_pct": 64.1
+     "probability": 0.794,
+     "first_share_pct": 63.9
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.178,
-     "first_share_pct": 67.4
+     "probability": 0.146,
+     "first_share_pct": 67.7
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.057,
-     "first_share_pct": 66.4
+     "probability": 0.036,
+     "first_share_pct": 67.2
     }
    ]
   },
@@ -3495,17 +3495,17 @@
    "incumbent": "OTH_IND",
    "win": {
     "ALP": 0.0,
-    "LIB_NAT": 0.024,
-    "ONP": 0.534,
+    "LIB_NAT": 0.018,
+    "ONP": 0.53,
     "GRN": 0.0,
-    "OTH_IND": 0.442
+    "OTH_IND": 0.452
    },
    "primary_pct": {
-    "ALP": 7.5,
-    "LIB_NAT": 15.7,
-    "ONP": 37.6,
-    "GRN": 2.9,
-    "OTH_IND": 36.3
+    "ALP": 7.3,
+    "LIB_NAT": 14.8,
+    "ONP": 38.0,
+    "GRN": 2.6,
+    "OTH_IND": 37.3
    },
    "prior_2023_pct": {
     "ALP": 8.3,
@@ -3514,31 +3514,31 @@
     "GRN": 1.8,
     "OTH_IND": 62.9
    },
-   "exhausted_pct": 17.9,
+   "exhausted_pct": 17.5,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.758,
-     "first_share_pct": 48.1
+     "probability": 0.788,
+     "first_share_pct": 48.2
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.191,
-     "first_share_pct": 37.1
+     "probability": 0.167,
+     "first_share_pct": 35.9
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.036,
-     "first_share_pct": 36.4
+     "probability": 0.029,
+     "first_share_pct": 35.7
     }
    ]
   },
@@ -3548,18 +3548,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.026,
-    "LIB_NAT": 0.47,
-    "ONP": 0.402,
+    "ALP": 0.025,
+    "LIB_NAT": 0.417,
+    "ONP": 0.428,
     "GRN": 0.0,
-    "OTH_IND": 0.101
+    "OTH_IND": 0.13
    },
    "primary_pct": {
-    "ALP": 13.7,
-    "LIB_NAT": 30.6,
-    "ONP": 31.7,
-    "GRN": 6.4,
-    "OTH_IND": 17.5
+    "ALP": 13.5,
+    "LIB_NAT": 29.2,
+    "ONP": 32.3,
+    "GRN": 5.7,
+    "OTH_IND": 19.3
    },
    "prior_2023_pct": {
     "ALP": 17.8,
@@ -3568,14 +3568,22 @@
     "GRN": 5.3,
     "OTH_IND": 29.3
    },
-   "exhausted_pct": 20.5,
+   "exhausted_pct": 20.9,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.699,
+     "probability": 0.658,
+     "first_share_pct": 49.7
+    },
+    {
+     "pair": [
+      "ONP",
+      "OTH_IND"
+     ],
+     "probability": 0.118,
      "first_share_pct": 50.8
     },
     {
@@ -3583,16 +3591,8 @@
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.089,
-     "first_share_pct": 50.4
-    },
-    {
-     "pair": [
-      "ONP",
-      "OTH_IND"
-     ],
-     "probability": 0.083,
-     "first_share_pct": 50.7
+     "probability": 0.098,
+     "first_share_pct": 50.3
     }
    ]
   },
@@ -3602,18 +3602,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.696,
+    "ALP": 0.761,
     "LIB_NAT": 0.002,
-    "ONP": 0.005,
-    "GRN": 0.291,
-    "OTH_IND": 0.006
+    "ONP": 0.007,
+    "GRN": 0.222,
+    "OTH_IND": 0.009
    },
    "primary_pct": {
-    "ALP": 35.3,
-    "LIB_NAT": 13.4,
-    "ONP": 15.7,
-    "GRN": 29.9,
-    "OTH_IND": 5.8
+    "ALP": 36.2,
+    "LIB_NAT": 13.2,
+    "ONP": 16.6,
+    "GRN": 27.4,
+    "OTH_IND": 6.7
    },
    "prior_2023_pct": {
     "ALP": 48.9,
@@ -3622,31 +3622,31 @@
     "GRN": 18.5,
     "OTH_IND": 9.4
    },
-   "exhausted_pct": 20.8,
+   "exhausted_pct": 21.1,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.821,
-     "first_share_pct": 54.4
+     "probability": 0.747,
+     "first_share_pct": 56.1
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.081,
-     "first_share_pct": 63.1
+     "probability": 0.136,
+     "first_share_pct": 63.5
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.043,
-     "first_share_pct": 64.0
+     "probability": 0.053,
+     "first_share_pct": 64.3
     }
    ]
   },
@@ -3656,17 +3656,17 @@
    "region": "Greater Sydney",
    "incumbent": "GRN",
    "win": {
-    "ALP": 0.024,
+    "ALP": 0.044,
     "LIB_NAT": 0.0,
     "ONP": 0.0,
-    "GRN": 0.977,
+    "GRN": 0.956,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 22.6,
-    "LIB_NAT": 8.2,
-    "ONP": 7.5,
-    "GRN": 61.8,
+    "ALP": 24.2,
+    "LIB_NAT": 8.4,
+    "ONP": 8.3,
+    "GRN": 59.1,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -3676,31 +3676,31 @@
     "GRN": 53.5,
     "OTH_IND": 2.6
    },
-   "exhausted_pct": 10.1,
+   "exhausted_pct": 10.8,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.975,
-     "first_share_pct": 29.3
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.014,
-     "first_share_pct": 21.8
+     "probability": 0.973,
+     "first_share_pct": 31.6
     },
     {
      "pair": [
       "ONP",
       "GRN"
      ],
-     "probability": 0.011,
-     "first_share_pct": 21.3
+     "probability": 0.015,
+     "first_share_pct": 23.1
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "GRN"
+     ],
+     "probability": 0.013,
+     "first_share_pct": 22.9
     }
    ]
   },
@@ -3710,18 +3710,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.06,
-    "LIB_NAT": 0.583,
+    "ALP": 0.073,
+    "LIB_NAT": 0.539,
     "ONP": 0.0,
-    "GRN": 0.096,
-    "OTH_IND": 0.261
+    "GRN": 0.074,
+    "OTH_IND": 0.313
    },
    "primary_pct": {
-    "ALP": 16.1,
-    "LIB_NAT": 35.8,
-    "ONP": 8.1,
-    "GRN": 19.7,
-    "OTH_IND": 20.3
+    "ALP": 16.3,
+    "LIB_NAT": 34.8,
+    "ONP": 8.5,
+    "GRN": 17.8,
+    "OTH_IND": 22.7
    },
    "prior_2023_pct": {
     "ALP": 16.9,
@@ -3737,24 +3737,24 @@
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.355,
-     "first_share_pct": 47.2
+     "probability": 0.428,
+     "first_share_pct": 46.3
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.342,
-     "first_share_pct": 56.4
+     "probability": 0.247,
+     "first_share_pct": 56.5
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.227,
-     "first_share_pct": 44.2
+     "probability": 0.243,
+     "first_share_pct": 44.4
     }
    ]
   },
@@ -3765,17 +3765,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.001,
-    "LIB_NAT": 0.762,
-    "ONP": 0.229,
+    "LIB_NAT": 0.722,
+    "ONP": 0.268,
     "GRN": 0.0,
-    "OTH_IND": 0.009
+    "OTH_IND": 0.011
    },
    "primary_pct": {
     "ALP": 7.7,
-    "LIB_NAT": 45.3,
-    "ONP": 33.3,
-    "GRN": 5.5,
-    "OTH_IND": 8.2
+    "LIB_NAT": 43.7,
+    "ONP": 34.4,
+    "GRN": 4.9,
+    "OTH_IND": 9.2
    },
    "prior_2023_pct": {
     "ALP": 10.1,
@@ -3784,31 +3784,31 @@
     "GRN": 4.7,
     "OTH_IND": 13.3
    },
-   "exhausted_pct": 11.2,
+   "exhausted_pct": 11.5,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.95,
-     "first_share_pct": 57.4
+     "probability": 0.94,
+     "first_share_pct": 55.9
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.039,
-     "first_share_pct": 60.9
+     "probability": 0.048,
+     "first_share_pct": 59.5
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.005,
-     "first_share_pct": 52.3
+     "probability": 0.008,
+     "first_share_pct": 51.4
     }
    ]
   },
@@ -3818,18 +3818,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.546,
-    "LIB_NAT": 0.428,
-    "ONP": 0.021,
+    "ALP": 0.57,
+    "LIB_NAT": 0.397,
+    "ONP": 0.028,
     "GRN": 0.001,
-    "OTH_IND": 0.004
+    "OTH_IND": 0.005
    },
    "primary_pct": {
-    "ALP": 33.0,
-    "LIB_NAT": 34.4,
-    "ONP": 17.6,
-    "GRN": 8.6,
-    "OTH_IND": 6.5
+    "ALP": 33.3,
+    "LIB_NAT": 33.4,
+    "ONP": 18.3,
+    "GRN": 7.8,
+    "OTH_IND": 7.3
    },
    "prior_2023_pct": {
     "ALP": 39.2,
@@ -3838,31 +3838,31 @@
     "GRN": 6.1,
     "OTH_IND": 8.6
    },
-   "exhausted_pct": 17.6,
+   "exhausted_pct": 18.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.874,
-     "first_share_pct": 51.1
+     "probability": 0.853,
+     "first_share_pct": 51.8
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.069,
-     "first_share_pct": 57.9
+     "probability": 0.084,
+     "first_share_pct": 57.7
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.045,
-     "first_share_pct": 55.5
+     "probability": 0.05,
+     "first_share_pct": 55.2
     }
    ]
   },
@@ -3873,17 +3873,17 @@
    "incumbent": "OTH_IND",
    "win": {
     "ALP": 0.001,
-    "LIB_NAT": 0.02,
-    "ONP": 0.46,
+    "LIB_NAT": 0.013,
+    "ONP": 0.459,
     "GRN": 0.0,
-    "OTH_IND": 0.519
+    "OTH_IND": 0.527
    },
    "primary_pct": {
-    "ALP": 8.0,
-    "LIB_NAT": 14.3,
-    "ONP": 33.9,
-    "GRN": 5.0,
-    "OTH_IND": 38.8
+    "ALP": 7.9,
+    "LIB_NAT": 13.5,
+    "ONP": 34.4,
+    "GRN": 4.4,
+    "OTH_IND": 39.8
    },
    "prior_2023_pct": {
     "ALP": 9.7,
@@ -3892,31 +3892,31 @@
     "GRN": 4.2,
     "OTH_IND": 63.3
    },
-   "exhausted_pct": 19.1,
+   "exhausted_pct": 18.5,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.809,
-     "first_share_pct": 45.5
+     "probability": 0.839,
+     "first_share_pct": 45.6
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.118,
-     "first_share_pct": 39.7
+     "probability": 0.098,
+     "first_share_pct": 38.8
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.037,
-     "first_share_pct": 37.1
+     "probability": 0.028,
+     "first_share_pct": 37.2
     }
    ]
   },
@@ -3926,18 +3926,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.043,
-    "LIB_NAT": 0.45,
-    "ONP": 0.376,
-    "GRN": 0.116,
-    "OTH_IND": 0.017
+    "ALP": 0.042,
+    "LIB_NAT": 0.422,
+    "ONP": 0.426,
+    "GRN": 0.083,
+    "OTH_IND": 0.027
    },
    "primary_pct": {
-    "ALP": 12.8,
-    "LIB_NAT": 27.9,
-    "ONP": 29.1,
-    "GRN": 19.4,
-    "OTH_IND": 10.8
+    "ALP": 12.9,
+    "LIB_NAT": 27.1,
+    "ONP": 30.3,
+    "GRN": 17.5,
+    "OTH_IND": 12.2
    },
    "prior_2023_pct": {
     "ALP": 18.6,
@@ -3946,31 +3946,31 @@
     "GRN": 14.0,
     "OTH_IND": 19.4
    },
-   "exhausted_pct": 22.6,
+   "exhausted_pct": 22.7,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.469,
-     "first_share_pct": 50.9
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.193,
-     "first_share_pct": 54.4
+     "probability": 0.527,
+     "first_share_pct": 49.9
     },
     {
      "pair": [
       "ONP",
       "GRN"
      ],
-     "probability": 0.182,
-     "first_share_pct": 52.9
+     "probability": 0.155,
+     "first_share_pct": 53.7
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "GRN"
+     ],
+     "probability": 0.124,
+     "first_share_pct": 55.2
     }
    ]
   },
@@ -3980,17 +3980,17 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.888,
-    "LIB_NAT": 0.089,
+    "ALP": 0.905,
+    "LIB_NAT": 0.081,
     "ONP": 0.003,
-    "GRN": 0.019,
+    "GRN": 0.011,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 43.0,
-    "LIB_NAT": 27.1,
-    "ONP": 12.3,
-    "GRN": 17.5,
+    "ALP": 44.1,
+    "LIB_NAT": 26.8,
+    "ONP": 13.0,
+    "GRN": 16.1,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -4000,31 +4000,31 @@
     "GRN": 10.0,
     "OTH_IND": 2.3
    },
-   "exhausted_pct": 14.9,
+   "exhausted_pct": 14.6,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.795,
-     "first_share_pct": 61.2
+     "probability": 0.822,
+     "first_share_pct": 61.9
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.155,
-     "first_share_pct": 62.0
+     "probability": 0.119,
+     "first_share_pct": 63.4
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.036,
-     "first_share_pct": 66.6
+     "probability": 0.049,
+     "first_share_pct": 66.0
     }
    ]
   },
@@ -4034,18 +4034,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.532,
-    "LIB_NAT": 0.176,
-    "ONP": 0.29,
+    "ALP": 0.523,
+    "LIB_NAT": 0.153,
+    "ONP": 0.322,
     "GRN": 0.0,
-    "OTH_IND": 0.001
+    "OTH_IND": 0.002
    },
    "primary_pct": {
     "ALP": 30.8,
-    "LIB_NAT": 25.6,
-    "ONP": 30.1,
-    "GRN": 6.7,
-    "OTH_IND": 6.8
+    "LIB_NAT": 24.6,
+    "ONP": 31.0,
+    "GRN": 6.0,
+    "OTH_IND": 7.6
    },
    "prior_2023_pct": {
     "ALP": 38.3,
@@ -4061,24 +4061,24 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.506,
-     "first_share_pct": 51.9
+     "probability": 0.558,
+     "first_share_pct": 51.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.325,
-     "first_share_pct": 53.7
+     "probability": 0.279,
+     "first_share_pct": 54.0
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.163,
-     "first_share_pct": 48.6
+     "probability": 0.155,
+     "first_share_pct": 48.0
     }
    ]
   },
@@ -4088,18 +4088,18 @@
    "region": "Greater Sydney",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.002,
-    "LIB_NAT": 0.434,
-    "ONP": 0.035,
-    "GRN": 0.003,
-    "OTH_IND": 0.527
+    "ALP": 0.001,
+    "LIB_NAT": 0.385,
+    "ONP": 0.043,
+    "GRN": 0.002,
+    "OTH_IND": 0.57
    },
    "primary_pct": {
     "ALP": 8.9,
-    "LIB_NAT": 31.3,
-    "ONP": 17.1,
-    "GRN": 10.1,
-    "OTH_IND": 32.6
+    "LIB_NAT": 30.3,
+    "ONP": 17.7,
+    "GRN": 9.1,
+    "OTH_IND": 34.0
    },
    "prior_2023_pct": {
     "ALP": 10.1,
@@ -4108,31 +4108,31 @@
     "GRN": 6.8,
     "OTH_IND": 37.9
    },
-   "exhausted_pct": 18.0,
+   "exhausted_pct": 17.8,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.709,
-     "first_share_pct": 43.7
+     "probability": 0.698,
+     "first_share_pct": 42.6
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.151,
-     "first_share_pct": 57.7
+     "probability": 0.157,
+     "first_share_pct": 57.1
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.068,
-     "first_share_pct": 38.3
+     "probability": 0.092,
+     "first_share_pct": 37.4
     }
    ]
   },
@@ -4143,17 +4143,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.092,
-    "LIB_NAT": 0.527,
-    "ONP": 0.361,
-    "GRN": 0.002,
-    "OTH_IND": 0.018
+    "LIB_NAT": 0.476,
+    "ONP": 0.408,
+    "GRN": 0.001,
+    "OTH_IND": 0.022
    },
    "primary_pct": {
-    "ALP": 15.3,
-    "LIB_NAT": 43.7,
-    "ONP": 26.5,
-    "GRN": 8.5,
-    "OTH_IND": 6.0
+    "ALP": 15.4,
+    "LIB_NAT": 42.5,
+    "ONP": 27.6,
+    "GRN": 7.7,
+    "OTH_IND": 6.8
    },
    "prior_2023_pct": {
     "ALP": 19.1,
@@ -4169,24 +4169,24 @@
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.508,
-     "first_share_pct": 48.9
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "LIB_NAT"
-     ],
-     "probability": 0.186,
-     "first_share_pct": 100.0
+     "probability": 0.527,
+     "first_share_pct": 48.3
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.143,
-     "first_share_pct": 46.3
+     "probability": 0.164,
+     "first_share_pct": 45.8
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "LIB_NAT"
+     ],
+     "probability": 0.155,
+     "first_share_pct": 100.0
     }
    ]
   },
@@ -4196,18 +4196,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.765,
+    "ALP": 0.748,
     "LIB_NAT": 0.002,
-    "ONP": 0.233,
+    "ONP": 0.249,
     "GRN": 0.0,
-    "OTH_IND": 0.0
+    "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 42.3,
-    "LIB_NAT": 15.0,
-    "ONP": 32.6,
-    "GRN": 6.0,
-    "OTH_IND": 4.1
+    "ALP": 42.2,
+    "LIB_NAT": 14.4,
+    "ONP": 33.5,
+    "GRN": 5.4,
+    "OTH_IND": 4.5
    },
    "prior_2023_pct": {
     "ALP": 53.6,
@@ -4216,31 +4216,31 @@
     "GRN": 4.8,
     "OTH_IND": 5.9
    },
-   "exhausted_pct": 14.3,
+   "exhausted_pct": 14.0,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.927,
-     "first_share_pct": 57.1
+     "probability": 0.947,
+     "first_share_pct": 56.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.066,
-     "first_share_pct": 65.1
+     "probability": 0.045,
+     "first_share_pct": 65.0
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.004,
-     "first_share_pct": 64.1
+     "probability": 0.005,
+     "first_share_pct": 63.1
     }
    ]
   },
@@ -4250,18 +4250,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.883,
-    "LIB_NAT": 0.084,
-    "ONP": 0.032,
+    "ALP": 0.887,
+    "LIB_NAT": 0.07,
+    "ONP": 0.042,
     "GRN": 0.001,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 39.8,
-    "LIB_NAT": 24.3,
-    "ONP": 20.2,
-    "GRN": 10.3,
-    "OTH_IND": 5.3
+    "ALP": 40.1,
+    "LIB_NAT": 23.5,
+    "ONP": 21.0,
+    "GRN": 9.3,
+    "OTH_IND": 6.0
    },
    "prior_2023_pct": {
     "ALP": 48.8,
@@ -4270,31 +4270,31 @@
     "GRN": 7.2,
     "OTH_IND": 7.3
    },
-   "exhausted_pct": 18.2,
+   "exhausted_pct": 18.3,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.64,
-     "first_share_pct": 60.0
+     "probability": 0.597,
+     "first_share_pct": 60.3
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.323,
-     "first_share_pct": 61.8
+     "probability": 0.373,
+     "first_share_pct": 61.7
     },
     {
      "pair": [
-      "ALP",
-      "GRN"
+      "LIB_NAT",
+      "ONP"
      ],
-     "probability": 0.018,
-     "first_share_pct": 67.3
+     "probability": 0.014,
+     "first_share_pct": 50.2
     }
    ]
   },
@@ -4304,18 +4304,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.814,
-    "LIB_NAT": 0.177,
-    "ONP": 0.006,
-    "GRN": 0.002,
-    "OTH_IND": 0.001
+    "ALP": 0.833,
+    "LIB_NAT": 0.158,
+    "ONP": 0.007,
+    "GRN": 0.001,
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 38.9,
-    "LIB_NAT": 28.8,
-    "ONP": 14.6,
-    "GRN": 10.9,
-    "OTH_IND": 6.8
+    "ALP": 39.3,
+    "LIB_NAT": 28.0,
+    "ONP": 15.3,
+    "GRN": 9.8,
+    "OTH_IND": 7.7
    },
    "prior_2023_pct": {
     "ALP": 43.8,
@@ -4324,31 +4324,31 @@
     "GRN": 7.1,
     "OTH_IND": 8.7
    },
-   "exhausted_pct": 17.5,
+   "exhausted_pct": 17.8,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.888,
-     "first_share_pct": 57.8
+     "probability": 0.868,
+     "first_share_pct": 58.4
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.077,
-     "first_share_pct": 64.3
+     "probability": 0.1,
+     "first_share_pct": 64.0
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.019,
-     "first_share_pct": 64.3
+     "probability": 0.011,
+     "first_share_pct": 65.5
     }
    ]
   },
@@ -4358,18 +4358,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.95,
-    "LIB_NAT": 0.026,
+    "ALP": 0.956,
+    "LIB_NAT": 0.023,
     "ONP": 0.009,
-    "GRN": 0.011,
-    "OTH_IND": 0.004
+    "GRN": 0.007,
+    "OTH_IND": 0.005
    },
    "primary_pct": {
-    "ALP": 42.2,
-    "LIB_NAT": 20.2,
-    "ONP": 16.0,
-    "GRN": 16.8,
-    "OTH_IND": 4.8
+    "ALP": 42.9,
+    "LIB_NAT": 19.7,
+    "ONP": 16.7,
+    "GRN": 15.3,
+    "OTH_IND": 5.4
    },
    "prior_2023_pct": {
     "ALP": 52.4,
@@ -4378,31 +4378,31 @@
     "GRN": 10.7,
     "OTH_IND": 6.6
    },
-   "exhausted_pct": 18.7,
+   "exhausted_pct": 18.5,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.523,
-     "first_share_pct": 64.2
-    },
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.238,
-     "first_share_pct": 64.1
+     "probability": 0.515,
+     "first_share_pct": 64.8
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.217,
-     "first_share_pct": 66.0
+     "probability": 0.278,
+     "first_share_pct": 66.1
+    },
+    {
+     "pair": [
+      "ALP",
+      "GRN"
+     ],
+     "probability": 0.179,
+     "first_share_pct": 65.1
     }
    ]
   },
@@ -4412,17 +4412,17 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.574,
-    "LIB_NAT": 0.393,
-    "ONP": 0.0,
-    "GRN": 0.034,
+    "ALP": 0.612,
+    "LIB_NAT": 0.371,
+    "ONP": 0.001,
+    "GRN": 0.017,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 34.7,
-    "LIB_NAT": 36.0,
-    "ONP": 10.6,
-    "GRN": 18.8,
+    "ALP": 35.7,
+    "LIB_NAT": 35.7,
+    "ONP": 11.3,
+    "GRN": 17.3,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -4432,31 +4432,31 @@
     "GRN": 10.6,
     "OTH_IND": 4.9
    },
-   "exhausted_pct": 14.2,
+   "exhausted_pct": 13.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.83,
-     "first_share_pct": 52.1
+     "probability": 0.878,
+     "first_share_pct": 52.7
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.086,
-     "first_share_pct": 58.0
+     "probability": 0.064,
+     "first_share_pct": 59.1
     },
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.075,
-     "first_share_pct": 54.3
+     "probability": 0.046,
+     "first_share_pct": 54.5
     }
    ]
   },
@@ -4466,18 +4466,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.745,
+    "ALP": 0.71,
     "LIB_NAT": 0.0,
-    "ONP": 0.183,
+    "ONP": 0.2,
     "GRN": 0.0,
-    "OTH_IND": 0.071
+    "OTH_IND": 0.09
    },
    "primary_pct": {
-    "ALP": 37.3,
-    "LIB_NAT": 8.3,
-    "ONP": 29.6,
-    "GRN": 7.5,
-    "OTH_IND": 17.3
+    "ALP": 36.7,
+    "LIB_NAT": 7.9,
+    "ONP": 30.0,
+    "GRN": 6.5,
+    "OTH_IND": 18.9
    },
    "prior_2023_pct": {
     "ALP": 49.9,
@@ -4493,24 +4493,24 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.821,
-     "first_share_pct": 57.7
+     "probability": 0.803,
+     "first_share_pct": 57.1
     },
     {
      "pair": [
       "ALP",
       "OTH_IND"
      ],
-     "probability": 0.143,
-     "first_share_pct": 53.3
+     "probability": 0.155,
+     "first_share_pct": 51.9
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.024,
-     "first_share_pct": 45.6
+     "probability": 0.035,
+     "first_share_pct": 46.2
     }
    ]
   },
@@ -4520,18 +4520,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.44,
-    "LIB_NAT": 0.096,
-    "ONP": 0.231,
-    "GRN": 0.225,
-    "OTH_IND": 0.009
+    "ALP": 0.478,
+    "LIB_NAT": 0.085,
+    "ONP": 0.276,
+    "GRN": 0.15,
+    "OTH_IND": 0.011
    },
    "primary_pct": {
-    "ALP": 23.5,
-    "LIB_NAT": 19.5,
-    "ONP": 26.0,
-    "GRN": 22.2,
-    "OTH_IND": 8.8
+    "ALP": 23.8,
+    "LIB_NAT": 19.0,
+    "ONP": 27.2,
+    "GRN": 20.1,
+    "OTH_IND": 9.9
    },
    "prior_2023_pct": {
     "ALP": 33.6,
@@ -4547,24 +4547,24 @@
       "ALP",
       "ONP"
      ],
-     "probability": 0.346,
-     "first_share_pct": 53.0
+     "probability": 0.438,
+     "first_share_pct": 52.3
     },
     {
      "pair": [
       "ONP",
       "GRN"
      ],
-     "probability": 0.193,
-     "first_share_pct": 49.0
+     "probability": 0.153,
+     "first_share_pct": 49.9
     },
     {
      "pair": [
       "ALP",
-      "GRN"
+      "LIB_NAT"
      ],
-     "probability": 0.168,
-     "first_share_pct": 51.7
+     "probability": 0.133,
+     "first_share_pct": 54.0
     }
    ]
   },
@@ -4574,18 +4574,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.941,
-    "LIB_NAT": 0.052,
-    "ONP": 0.002,
-    "GRN": 0.005,
+    "ALP": 0.948,
+    "LIB_NAT": 0.045,
+    "ONP": 0.003,
+    "GRN": 0.003,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 43.6,
-    "LIB_NAT": 23.5,
-    "ONP": 13.8,
-    "GRN": 14.8,
-    "OTH_IND": 4.3
+    "ALP": 44.3,
+    "LIB_NAT": 23.0,
+    "ONP": 14.4,
+    "GRN": 13.4,
+    "OTH_IND": 4.9
    },
    "prior_2023_pct": {
     "ALP": 51.3,
@@ -4601,24 +4601,24 @@
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.724,
-     "first_share_pct": 63.2
-    },
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.14,
-     "first_share_pct": 66.2
+     "probability": 0.725,
+     "first_share_pct": 63.8
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.119,
-     "first_share_pct": 66.9
+     "probability": 0.151,
+     "first_share_pct": 67.1
+    },
+    {
+     "pair": [
+      "ALP",
+      "GRN"
+     ],
+     "probability": 0.1,
+     "first_share_pct": 67.4
     }
    ]
   },
@@ -4628,18 +4628,18 @@
    "region": "Greater Sydney",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.431,
+    "ALP": 0.535,
     "LIB_NAT": 0.0,
     "ONP": 0.0,
-    "GRN": 0.569,
+    "GRN": 0.465,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 36.2,
-    "LIB_NAT": 9.8,
-    "ONP": 9.3,
-    "GRN": 41.1,
-    "OTH_IND": 3.6
+    "ALP": 37.7,
+    "LIB_NAT": 9.9,
+    "ONP": 10.0,
+    "GRN": 38.3,
+    "OTH_IND": 4.2
    },
    "prior_2023_pct": {
     "ALP": 51.6,
@@ -4648,31 +4648,31 @@
     "GRN": 25.1,
     "OTH_IND": 5.8
    },
-   "exhausted_pct": 14.5,
+   "exhausted_pct": 15.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.992,
-     "first_share_pct": 48.4
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "GRN"
-     ],
-     "probability": 0.002,
-     "first_share_pct": 34.3
+     "probability": 0.987,
+     "first_share_pct": 50.9
     },
     {
      "pair": [
       "ALP",
-      "OTH_IND"
+      "ONP"
      ],
-     "probability": 0.002,
-     "first_share_pct": 62.0
+     "probability": 0.004,
+     "first_share_pct": 66.2
+    },
+    {
+     "pair": [
+      "ALP",
+      "LIB_NAT"
+     ],
+     "probability": 0.003,
+     "first_share_pct": 69.0
     }
    ]
   },
@@ -4682,18 +4682,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.85,
-    "LIB_NAT": 0.015,
-    "ONP": 0.132,
-    "GRN": 0.003,
-    "OTH_IND": 0.001
+    "ALP": 0.834,
+    "LIB_NAT": 0.013,
+    "ONP": 0.15,
+    "GRN": 0.002,
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 38.8,
-    "LIB_NAT": 17.1,
-    "ONP": 26.6,
-    "GRN": 11.4,
-    "OTH_IND": 6.1
+    "ALP": 38.9,
+    "LIB_NAT": 16.5,
+    "ONP": 27.5,
+    "GRN": 10.2,
+    "OTH_IND": 6.9
    },
    "prior_2023_pct": {
     "ALP": 53.0,
@@ -4702,31 +4702,31 @@
     "GRN": 8.5,
     "OTH_IND": 9.8
    },
-   "exhausted_pct": 18.7,
+   "exhausted_pct": 18.4,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.762,
-     "first_share_pct": 59.3
+     "probability": 0.799,
+     "first_share_pct": 58.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.193,
-     "first_share_pct": 62.4
+     "probability": 0.163,
+     "first_share_pct": 62.6
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.026,
-     "first_share_pct": 64.3
+     "probability": 0.015,
+     "first_share_pct": 65.6
     }
    ]
   },
@@ -4736,18 +4736,18 @@
    "region": "Greater Sydney",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.166,
-    "LIB_NAT": 0.037,
-    "ONP": 0.001,
-    "GRN": 0.149,
-    "OTH_IND": 0.648
+    "ALP": 0.174,
+    "LIB_NAT": 0.034,
+    "ONP": 0.002,
+    "GRN": 0.095,
+    "OTH_IND": 0.696
    },
    "primary_pct": {
-    "ALP": 18.6,
-    "LIB_NAT": 16.5,
-    "ONP": 8.6,
-    "GRN": 20.5,
-    "OTH_IND": 35.8
+    "ALP": 18.8,
+    "LIB_NAT": 16.0,
+    "ONP": 9.0,
+    "GRN": 18.5,
+    "OTH_IND": 37.7
    },
    "prior_2023_pct": {
     "ALP": 21.5,
@@ -4756,31 +4756,31 @@
     "GRN": 12.1,
     "OTH_IND": 42.7
    },
-   "exhausted_pct": 21.7,
+   "exhausted_pct": 21.3,
    "final_pairs": [
+    {
+     "pair": [
+      "ALP",
+      "OTH_IND"
+     ],
+     "probability": 0.396,
+     "first_share_pct": 37.6
+    },
     {
      "pair": [
       "GRN",
       "OTH_IND"
      ],
-     "probability": 0.338,
-     "first_share_pct": 37.1
+     "probability": 0.269,
+     "first_share_pct": 36.0
     },
     {
      "pair": [
-      "ALP",
+      "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.303,
-     "first_share_pct": 38.2
-    },
-    {
-     "pair": [
-      "ALP",
-      "GRN"
-     ],
-     "probability": 0.129,
-     "first_share_pct": 51.6
+     "probability": 0.133,
+     "first_share_pct": 33.3
     }
    ]
   },
@@ -4791,17 +4791,17 @@
    "incumbent": "LIB_NAT",
    "win": {
     "ALP": 0.001,
-    "LIB_NAT": 0.435,
-    "ONP": 0.469,
+    "LIB_NAT": 0.376,
+    "ONP": 0.507,
     "GRN": 0.0,
-    "OTH_IND": 0.096
+    "OTH_IND": 0.117
    },
    "primary_pct": {
-    "ALP": 9.5,
-    "LIB_NAT": 32.9,
-    "ONP": 35.7,
-    "GRN": 3.5,
-    "OTH_IND": 18.3
+    "ALP": 9.4,
+    "LIB_NAT": 31.2,
+    "ONP": 36.3,
+    "GRN": 3.1,
+    "OTH_IND": 20.1
    },
    "prior_2023_pct": {
     "ALP": 12.9,
@@ -4810,31 +4810,31 @@
     "GRN": 3.3,
     "OTH_IND": 31.6
    },
-   "exhausted_pct": 16.9,
+   "exhausted_pct": 17.4,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.807,
-     "first_share_pct": 49.4
+     "probability": 0.762,
+     "first_share_pct": 48.3
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.088,
-     "first_share_pct": 49.9
+     "probability": 0.127,
+     "first_share_pct": 51.1
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.086,
-     "first_share_pct": 49.9
+     "probability": 0.09,
+     "first_share_pct": 49.1
     }
    ]
   },
@@ -4844,18 +4844,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.562,
-    "LIB_NAT": 0.378,
-    "ONP": 0.049,
-    "GRN": 0.01,
-    "OTH_IND": 0.002
+    "ALP": 0.584,
+    "LIB_NAT": 0.346,
+    "ONP": 0.061,
+    "GRN": 0.006,
+    "OTH_IND": 0.003
    },
    "primary_pct": {
-    "ALP": 30.8,
-    "LIB_NAT": 31.5,
-    "ONP": 20.5,
-    "GRN": 13.9,
-    "OTH_IND": 3.3
+    "ALP": 31.3,
+    "LIB_NAT": 30.8,
+    "ONP": 21.5,
+    "GRN": 12.6,
+    "OTH_IND": 3.7
    },
    "prior_2023_pct": {
     "ALP": 38.7,
@@ -4871,24 +4871,24 @@
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.708,
-     "first_share_pct": 51.6
+     "probability": 0.679,
+     "first_share_pct": 52.0
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.162,
-     "first_share_pct": 57.0
+     "probability": 0.202,
+     "first_share_pct": 56.7
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.077,
-     "first_share_pct": 53.8
+     "probability": 0.085,
+     "first_share_pct": 53.3
     }
    ]
   },
@@ -4898,18 +4898,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.777,
-    "LIB_NAT": 0.083,
-    "ONP": 0.136,
-    "GRN": 0.003,
+    "ALP": 0.772,
+    "LIB_NAT": 0.072,
+    "ONP": 0.154,
+    "GRN": 0.0,
     "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 33.9,
-    "LIB_NAT": 22.1,
-    "ONP": 25.5,
-    "GRN": 11.7,
-    "OTH_IND": 6.8
+    "ALP": 34.1,
+    "LIB_NAT": 21.4,
+    "ONP": 26.4,
+    "GRN": 10.5,
+    "OTH_IND": 7.7
    },
    "prior_2023_pct": {
     "ALP": 44.6,
@@ -4918,31 +4918,31 @@
     "GRN": 8.5,
     "OTH_IND": 10.9
    },
-   "exhausted_pct": 20.6,
+   "exhausted_pct": 20.5,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.551,
-     "first_share_pct": 56.8
+     "probability": 0.605,
+     "first_share_pct": 56.5
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.371,
-     "first_share_pct": 57.8
+     "probability": 0.328,
+     "first_share_pct": 57.9
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.045,
-     "first_share_pct": 50.4
+     "probability": 0.043,
+     "first_share_pct": 49.7
     }
    ]
   },
@@ -4952,18 +4952,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.365,
-    "LIB_NAT": 0.403,
-    "ONP": 0.157,
-    "GRN": 0.074,
-    "OTH_IND": 0.001
+    "ALP": 0.385,
+    "LIB_NAT": 0.376,
+    "ONP": 0.192,
+    "GRN": 0.045,
+    "OTH_IND": 0.003
    },
    "primary_pct": {
-    "ALP": 22.6,
-    "LIB_NAT": 28.2,
-    "ONP": 23.9,
-    "GRN": 17.2,
-    "OTH_IND": 8.1
+    "ALP": 22.9,
+    "LIB_NAT": 27.4,
+    "ONP": 25.0,
+    "GRN": 15.5,
+    "OTH_IND": 9.2
    },
    "prior_2023_pct": {
     "ALP": 30.6,
@@ -4972,31 +4972,31 @@
     "GRN": 11.7,
     "OTH_IND": 13.3
    },
-   "exhausted_pct": 23.5,
+   "exhausted_pct": 23.6,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.394,
-     "first_share_pct": 49.8
-    },
-    {
-     "pair": [
-      "LIB_NAT",
-      "ONP"
-     ],
-     "probability": 0.195,
-     "first_share_pct": 53.1
+     "probability": 0.389,
+     "first_share_pct": 50.2
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.195,
-     "first_share_pct": 52.6
+     "probability": 0.24,
+     "first_share_pct": 51.9
+    },
+    {
+     "pair": [
+      "LIB_NAT",
+      "ONP"
+     ],
+     "probability": 0.21,
+     "first_share_pct": 52.4
     }
    ]
   },
@@ -5006,18 +5006,18 @@
    "region": "Rest of NSW",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.204,
-    "LIB_NAT": 0.206,
-    "ONP": 0.567,
+    "ALP": 0.198,
+    "LIB_NAT": 0.172,
+    "ONP": 0.601,
     "GRN": 0.0,
-    "OTH_IND": 0.022
+    "OTH_IND": 0.03
    },
    "primary_pct": {
-    "ALP": 20.6,
-    "LIB_NAT": 22.9,
-    "ONP": 33.6,
-    "GRN": 7.0,
-    "OTH_IND": 15.9
+    "ALP": 20.3,
+    "LIB_NAT": 21.8,
+    "ONP": 34.2,
+    "GRN": 6.2,
+    "OTH_IND": 17.5
    },
    "prior_2023_pct": {
     "ALP": 28.6,
@@ -5026,31 +5026,31 @@
     "GRN": 5.9,
     "OTH_IND": 27.9
    },
-   "exhausted_pct": 23.6,
+   "exhausted_pct": 23.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.432,
-     "first_share_pct": 45.5
+     "probability": 0.458,
+     "first_share_pct": 45.0
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.387,
-     "first_share_pct": 46.6
+     "probability": 0.371,
+     "first_share_pct": 45.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.135,
-     "first_share_pct": 49.7
+     "probability": 0.113,
+     "first_share_pct": 50.2
     }
    ]
   },
@@ -5060,18 +5060,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.024,
-    "LIB_NAT": 0.714,
+    "ALP": 0.033,
+    "LIB_NAT": 0.683,
     "ONP": 0.001,
-    "GRN": 0.105,
-    "OTH_IND": 0.157
+    "GRN": 0.08,
+    "OTH_IND": 0.204
    },
    "primary_pct": {
-    "ALP": 13.8,
-    "LIB_NAT": 38.9,
-    "ONP": 9.6,
-    "GRN": 20.9,
-    "OTH_IND": 16.8
+    "ALP": 14.0,
+    "LIB_NAT": 38.0,
+    "ONP": 10.1,
+    "GRN": 19.0,
+    "OTH_IND": 18.9
    },
    "prior_2023_pct": {
     "ALP": 15.0,
@@ -5080,31 +5080,31 @@
     "GRN": 11.6,
     "OTH_IND": 22.8
    },
-   "exhausted_pct": 19.0,
+   "exhausted_pct": 19.3,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.502,
-     "first_share_pct": 57.7
+     "probability": 0.4,
+     "first_share_pct": 58.2
     },
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.293,
-     "first_share_pct": 50.3
+     "probability": 0.365,
+     "first_share_pct": 49.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.164,
-     "first_share_pct": 40.2
+     "probability": 0.186,
+     "first_share_pct": 40.9
     }
    ]
   },
@@ -5114,18 +5114,18 @@
    "region": "Rest of NSW",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.009,
-    "LIB_NAT": 0.004,
+    "ALP": 0.006,
+    "LIB_NAT": 0.002,
     "ONP": 0.442,
-    "GRN": 0.002,
-    "OTH_IND": 0.543
+    "GRN": 0.0,
+    "OTH_IND": 0.55
    },
    "primary_pct": {
-    "ALP": 9.8,
-    "LIB_NAT": 16.5,
-    "ONP": 31.0,
-    "GRN": 6.5,
-    "OTH_IND": 36.2
+    "ALP": 9.7,
+    "LIB_NAT": 15.7,
+    "ONP": 31.6,
+    "GRN": 5.7,
+    "OTH_IND": 37.4
    },
    "prior_2023_pct": {
     "ALP": 13.5,
@@ -5134,31 +5134,31 @@
     "GRN": 5.5,
     "OTH_IND": 52.3
    },
-   "exhausted_pct": 23.6,
+   "exhausted_pct": 22.8,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.804,
-     "first_share_pct": 45.0
+     "probability": 0.833,
+     "first_share_pct": 45.2
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.102,
-     "first_share_pct": 37.7
+     "probability": 0.092,
+     "first_share_pct": 36.5
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.031,
-     "first_share_pct": 36.1
+     "probability": 0.027,
+     "first_share_pct": 35.3
     }
    ]
   },
@@ -5168,18 +5168,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.144,
-    "LIB_NAT": 0.633,
+    "ALP": 0.172,
+    "LIB_NAT": 0.634,
     "ONP": 0.001,
-    "GRN": 0.199,
-    "OTH_IND": 0.023
+    "GRN": 0.16,
+    "OTH_IND": 0.033
    },
    "primary_pct": {
-    "ALP": 19.8,
-    "LIB_NAT": 37.3,
-    "ONP": 9.7,
-    "GRN": 24.3,
-    "OTH_IND": 8.8
+    "ALP": 20.4,
+    "LIB_NAT": 36.9,
+    "ONP": 10.3,
+    "GRN": 22.3,
+    "OTH_IND": 10.1
    },
    "prior_2023_pct": {
     "ALP": 22.9,
@@ -5188,31 +5188,31 @@
     "GRN": 13.8,
     "OTH_IND": 12.3
    },
-   "exhausted_pct": 19.4,
+   "exhausted_pct": 20.1,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "GRN"
      ],
-     "probability": 0.548,
-     "first_share_pct": 54.4
+     "probability": 0.456,
+     "first_share_pct": 54.8
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.351,
-     "first_share_pct": 45.6
+     "probability": 0.425,
+     "first_share_pct": 45.9
     },
     {
      "pair": [
-      "ALP",
-      "GRN"
+      "LIB_NAT",
+      "OTH_IND"
      ],
-     "probability": 0.05,
-     "first_share_pct": 50.6
+     "probability": 0.046,
+     "first_share_pct": 51.9
     }
    ]
   },
@@ -5222,18 +5222,18 @@
    "region": "Greater Sydney",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.041,
-    "LIB_NAT": 0.27,
-    "ONP": 0.046,
-    "GRN": 0.013,
-    "OTH_IND": 0.631
+    "ALP": 0.038,
+    "LIB_NAT": 0.24,
+    "ONP": 0.053,
+    "GRN": 0.005,
+    "OTH_IND": 0.662
    },
    "primary_pct": {
     "ALP": 12.4,
-    "LIB_NAT": 25.3,
-    "ONP": 16.9,
-    "GRN": 11.5,
-    "OTH_IND": 33.9
+    "LIB_NAT": 24.4,
+    "ONP": 17.5,
+    "GRN": 10.3,
+    "OTH_IND": 35.4
    },
    "prior_2023_pct": {
     "ALP": 14.7,
@@ -5242,31 +5242,31 @@
     "GRN": 7.7,
     "OTH_IND": 40.1
    },
-   "exhausted_pct": 20.4,
+   "exhausted_pct": 20.1,
    "final_pairs": [
     {
      "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.565,
-     "first_share_pct": 39.4
+     "probability": 0.549,
+     "first_share_pct": 38.7
     },
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.123,
-     "first_share_pct": 36.0
+     "probability": 0.159,
+     "first_share_pct": 35.9
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.089,
-     "first_share_pct": 55.0
+     "probability": 0.092,
+     "first_share_pct": 54.3
     }
    ]
   },
@@ -5276,17 +5276,17 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.937,
+    "ALP": 0.93,
     "LIB_NAT": 0.0,
-    "ONP": 0.056,
-    "GRN": 0.007,
+    "ONP": 0.066,
+    "GRN": 0.004,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 49.2,
-    "LIB_NAT": 8.9,
-    "ONP": 25.9,
-    "GRN": 16.0,
+    "ALP": 49.8,
+    "LIB_NAT": 8.7,
+    "ONP": 27.0,
+    "GRN": 14.5,
     "OTH_IND": 0.0
    },
    "prior_2023_pct": {
@@ -5296,31 +5296,31 @@
     "GRN": 10.7,
     "OTH_IND": 5.0
    },
-   "exhausted_pct": 12.4,
+   "exhausted_pct": 11.6,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.811,
-     "first_share_pct": 65.1
+     "probability": 0.873,
+     "first_share_pct": 64.9
     },
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.178,
-     "first_share_pct": 68.1
+     "probability": 0.119,
+     "first_share_pct": 69.0
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.007,
-     "first_share_pct": 71.8
+     "probability": 0.005,
+     "first_share_pct": 70.7
     }
    ]
   },
@@ -5330,18 +5330,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.141,
-    "LIB_NAT": 0.602,
+    "ALP": 0.146,
+    "LIB_NAT": 0.553,
     "ONP": 0.001,
-    "GRN": 0.016,
-    "OTH_IND": 0.24
+    "GRN": 0.009,
+    "OTH_IND": 0.289
    },
    "primary_pct": {
-    "ALP": 19.5,
-    "LIB_NAT": 36.7,
-    "ONP": 9.4,
-    "GRN": 13.8,
-    "OTH_IND": 20.5
+    "ALP": 19.6,
+    "LIB_NAT": 35.5,
+    "ONP": 9.7,
+    "GRN": 12.4,
+    "OTH_IND": 22.8
    },
    "prior_2023_pct": {
     "ALP": 19.8,
@@ -5354,27 +5354,27 @@
    "final_pairs": [
     {
      "pair": [
-      "ALP",
-      "LIB_NAT"
-     ],
-     "probability": 0.444,
-     "first_share_pct": 43.7
-    },
-    {
-     "pair": [
       "LIB_NAT",
       "OTH_IND"
      ],
-     "probability": 0.381,
-     "first_share_pct": 48.8
+     "probability": 0.429,
+     "first_share_pct": 47.4
     },
     {
      "pair": [
-      "LIB_NAT",
-      "GRN"
+      "ALP",
+      "LIB_NAT"
      ],
-     "probability": 0.1,
-     "first_share_pct": 58.9
+     "probability": 0.425,
+     "first_share_pct": 44.1
+    },
+    {
+     "pair": [
+      "ALP",
+      "OTH_IND"
+     ],
+     "probability": 0.067,
+     "first_share_pct": 44.0
     }
    ]
   },
@@ -5384,18 +5384,18 @@
    "region": "Greater Sydney",
    "incumbent": "LIB_NAT",
    "win": {
-    "ALP": 0.564,
-    "LIB_NAT": 0.414,
-    "ONP": 0.015,
-    "GRN": 0.006,
-    "OTH_IND": 0.001
+    "ALP": 0.588,
+    "LIB_NAT": 0.389,
+    "ONP": 0.018,
+    "GRN": 0.003,
+    "OTH_IND": 0.002
    },
    "primary_pct": {
-    "ALP": 32.3,
-    "LIB_NAT": 34.0,
-    "ONP": 17.1,
-    "GRN": 13.0,
-    "OTH_IND": 3.5
+    "ALP": 32.9,
+    "LIB_NAT": 33.3,
+    "ONP": 18.0,
+    "GRN": 11.8,
+    "OTH_IND": 4.0
    },
    "prior_2023_pct": {
     "ALP": 39.1,
@@ -5404,31 +5404,31 @@
     "GRN": 8.7,
     "OTH_IND": 4.2
    },
-   "exhausted_pct": 17.3,
+   "exhausted_pct": 17.5,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.862,
-     "first_share_pct": 51.5
+     "probability": 0.854,
+     "first_share_pct": 52.0
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.064,
-     "first_share_pct": 58.8
+     "probability": 0.081,
+     "first_share_pct": 58.4
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.032,
-     "first_share_pct": 55.7
+     "probability": 0.038,
+     "first_share_pct": 55.8
     }
    ]
   },
@@ -5438,18 +5438,18 @@
    "region": "Greater Sydney",
    "incumbent": "OTH_IND",
    "win": {
-    "ALP": 0.094,
-    "LIB_NAT": 0.135,
-    "ONP": 0.44,
-    "GRN": 0.001,
-    "OTH_IND": 0.33
+    "ALP": 0.084,
+    "LIB_NAT": 0.113,
+    "ONP": 0.461,
+    "GRN": 0.0,
+    "OTH_IND": 0.343
    },
    "primary_pct": {
-    "ALP": 17.3,
-    "LIB_NAT": 21.9,
-    "ONP": 31.7,
-    "GRN": 6.2,
-    "OTH_IND": 22.9
+    "ALP": 17.2,
+    "LIB_NAT": 20.9,
+    "ONP": 32.5,
+    "GRN": 5.5,
+    "OTH_IND": 23.8
    },
    "prior_2023_pct": {
     "ALP": 22.0,
@@ -5458,31 +5458,31 @@
     "GRN": 5.0,
     "OTH_IND": 27.5
    },
-   "exhausted_pct": 20.9,
+   "exhausted_pct": 20.5,
    "final_pairs": [
     {
      "pair": [
       "ONP",
       "OTH_IND"
      ],
-     "probability": 0.335,
-     "first_share_pct": 45.8
+     "probability": 0.372,
+     "first_share_pct": 45.9
     },
     {
      "pair": [
       "LIB_NAT",
       "ONP"
      ],
-     "probability": 0.246,
-     "first_share_pct": 45.5
+     "probability": 0.227,
+     "first_share_pct": 44.9
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.201,
-     "first_share_pct": 45.0
+     "probability": 0.209,
+     "first_share_pct": 44.2
     }
    ]
   },
@@ -5492,18 +5492,18 @@
    "region": "Illawarra and South Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.849,
+    "ALP": 0.896,
     "LIB_NAT": 0.002,
-    "ONP": 0.021,
-    "GRN": 0.128,
+    "ONP": 0.025,
+    "GRN": 0.076,
     "OTH_IND": 0.001
    },
    "primary_pct": {
-    "ALP": 39.4,
-    "LIB_NAT": 12.9,
-    "ONP": 19.6,
-    "GRN": 25.2,
-    "OTH_IND": 3.0
+    "ALP": 40.2,
+    "LIB_NAT": 12.7,
+    "ONP": 20.7,
+    "GRN": 23.0,
+    "OTH_IND": 3.5
    },
    "prior_2023_pct": {
     "ALP": 55.9,
@@ -5512,31 +5512,31 @@
     "GRN": 16.6,
     "OTH_IND": 4.7
    },
-   "exhausted_pct": 19.4,
+   "exhausted_pct": 19.2,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "GRN"
      ],
-     "probability": 0.632,
-     "first_share_pct": 58.7
+     "probability": 0.536,
+     "first_share_pct": 60.2
     },
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.279,
-     "first_share_pct": 63.1
+     "probability": 0.379,
+     "first_share_pct": 63.0
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.052,
-     "first_share_pct": 66.0
+     "probability": 0.059,
+     "first_share_pct": 67.1
     }
    ]
   },
@@ -5546,18 +5546,18 @@
    "region": "Hunter and Central Coast",
    "incumbent": "ALP",
    "win": {
-    "ALP": 0.673,
-    "LIB_NAT": 0.003,
-    "ONP": 0.324,
-    "GRN": 0.001,
+    "ALP": 0.637,
+    "LIB_NAT": 0.002,
+    "ONP": 0.361,
+    "GRN": 0.0,
     "OTH_IND": 0.0
    },
    "primary_pct": {
-    "ALP": 38.1,
-    "LIB_NAT": 13.0,
-    "ONP": 35.2,
-    "GRN": 10.7,
-    "OTH_IND": 2.9
+    "ALP": 38.2,
+    "LIB_NAT": 12.5,
+    "ONP": 36.4,
+    "GRN": 9.6,
+    "OTH_IND": 3.3
    },
    "prior_2023_pct": {
     "ALP": 52.2,
@@ -5566,23 +5566,23 @@
     "GRN": 8.1,
     "OTH_IND": 4.0
    },
-   "exhausted_pct": 14.5,
+   "exhausted_pct": 13.9,
    "final_pairs": [
     {
      "pair": [
       "ALP",
       "ONP"
      ],
-     "probability": 0.963,
-     "first_share_pct": 54.5
+     "probability": 0.969,
+     "first_share_pct": 53.6
     },
     {
      "pair": [
       "ALP",
       "LIB_NAT"
      ],
-     "probability": 0.026,
-     "first_share_pct": 61.8
+     "probability": 0.022,
+     "first_share_pct": 62.8
     },
     {
      "pair": [
@@ -5590,7 +5590,7 @@
       "ONP"
      ],
      "probability": 0.004,
-     "first_share_pct": 45.6
+     "first_share_pct": 47.4
     }
    ]
   }
@@ -5609,108 +5609,108 @@
     "chamber_mean": 14.3
    },
    "LIB_NAT": {
-    "mean": 4.4,
+    "mean": 4.2,
     "p10": 4.0,
     "median": 4.0,
     "p90": 5.0,
     "continuing": 7,
-    "chamber_mean": 11.4
+    "chamber_mean": 11.2
    },
    "ONP": {
-    "mean": 5.2,
-    "p10": 4.0,
+    "mean": 5.4,
+    "p10": 5.0,
     "median": 5.0,
     "p90": 6.0,
     "continuing": 1,
-    "chamber_mean": 6.2
+    "chamber_mean": 6.4
    },
    "GRN": {
-    "mean": 3.1,
-    "p10": 3.0,
+    "mean": 2.8,
+    "p10": 2.0,
     "median": 3.0,
-    "p90": 4.0,
+    "p90": 3.0,
     "continuing": 2,
-    "chamber_mean": 5.1
+    "chamber_mean": 4.8
    },
    "OTH_IND": {
-    "mean": 2.1,
-    "p10": 1.0,
+    "mean": 2.3,
+    "p10": 2.0,
     "median": 2.0,
     "p90": 3.0,
     "continuing": 3,
-    "chamber_mean": 5.1
+    "chamber_mean": 5.3
    }
   },
   "groups": [
    {
     "name": "LABOR",
     "family": "ALP",
-    "vote_pct": 28.2,
-    "seats_mean": 6.29,
+    "vote_pct": 28.4,
+    "seats_mean": 6.32,
     "p_at_least_one": 1.0
    },
    {
     "name": "ONE NATION",
     "family": "ONP",
-    "vote_pct": 23.6,
-    "seats_mean": 5.16,
+    "vote_pct": 24.5,
+    "seats_mean": 5.36,
     "p_at_least_one": 1.0
    },
    {
     "name": "LIBERAL / THE NATIONALS",
     "family": "LIB_NAT",
-    "vote_pct": 19.8,
-    "seats_mean": 4.37,
+    "vote_pct": 19.2,
+    "seats_mean": 4.22,
     "p_at_least_one": 1.0
    },
    {
     "name": "THE GREENS",
     "family": "GRN",
-    "vote_pct": 14.0,
-    "seats_mean": 3.08,
+    "vote_pct": 12.6,
+    "seats_mean": 2.79,
     "p_at_least_one": 1.0
    },
    {
     "name": "LEGALISE CANNABIS PARTY",
     "family": "OTH_IND",
-    "vote_pct": 2.8,
-    "seats_mean": 0.73,
-    "p_at_least_one": 0.735
+    "vote_pct": 3.0,
+    "seats_mean": 0.77,
+    "p_at_least_one": 0.77
    },
    {
     "name": "LIBERAL DEMOCRATS",
     "family": "OTH_IND",
-    "vote_pct": 2.7,
-    "seats_mean": 0.65,
-    "p_at_least_one": 0.653
+    "vote_pct": 2.9,
+    "seats_mean": 0.71,
+    "p_at_least_one": 0.712
    },
    {
     "name": "SHOOTERS, FISHERS AND FARMERS",
     "family": "OTH_IND",
-    "vote_pct": 2.4,
-    "seats_mean": 0.45,
-    "p_at_least_one": 0.454
+    "vote_pct": 2.6,
+    "seats_mean": 0.51,
+    "p_at_least_one": 0.508
    },
    {
     "name": "ANIMAL JUSTICE PARTY",
     "family": "OTH_IND",
-    "vote_pct": 1.7,
-    "seats_mean": 0.16,
-    "p_at_least_one": 0.161
+    "vote_pct": 1.8,
+    "seats_mean": 0.2,
+    "p_at_least_one": 0.2
    },
    {
     "name": "Group A",
     "family": "OTH_IND",
     "vote_pct": 1.0,
-    "seats_mean": 0.04,
-    "p_at_least_one": 0.037
+    "seats_mean": 0.05,
+    "p_at_least_one": 0.045
    },
    {
     "name": "ELIZABETH FARRELLY INDEPENDENTS",
     "family": "OTH_IND",
-    "vote_pct": 1.0,
-    "seats_mean": 0.04,
-    "p_at_least_one": 0.042
+    "vote_pct": 1.1,
+    "seats_mean": 0.05,
+    "p_at_least_one": 0.051
    }
   ],
   "exhaustion": 0.664,
@@ -5956,5 +5956,5 @@
   "One Nation's district pattern combines its 2023 Legislative Council vote with five Census measures, weighted as they predicted One Nation's VIC 2026 vote.",
   "One Nation preference flows and exhaustion come from its few 2015-2023 NSW counts and are the least certain input."
  ],
- "inputs_sha256": "928d6c44785a059ef5ab98bb5efd70180cdff1e67760e5fe8e648bee222299eb"
+ "inputs_sha256": "d3c206980b88bb5b683d7addc6cb5f03fca47b829465b274aab9c5f78e2c059d"
 }

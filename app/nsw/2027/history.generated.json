@@ -44,5 +44,28 @@
   "alp_majority": 0.431,
   "no_majority": 0.569,
   "coalition_majority": 0.001
+ },
+ {
+  "cutoff": "2026-12-21",
+  "polls_used": 16,
+  "latest_poll": "2026-12-09",
+  "inputs_sha256": "d3c206980b88bb5b683d7addc6cb5f03fca47b829465b274aab9c5f78e2c059d",
+  "vote": {
+   "ALP": 30.2,
+   "LIB_NAT": 22.9,
+   "ONP": 24.5,
+   "GRN": 12.9,
+   "OTH_IND": 9.5
+  },
+  "seats": {
+   "ALP": 45.6,
+   "LIB_NAT": 19.8,
+   "ONP": 15.0,
+   "GRN": 5.3,
+   "OTH_IND": 7.4
+  },
+  "alp_majority": 0.464,
+  "no_majority": 0.536,
+  "coalition_majority": 0.0
  }
 ]
