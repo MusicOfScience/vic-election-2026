@@ -1,0 +1,454 @@
+2025 Federal Election House of Representatives Two Candidate Preferred Preference Flow By State By Party [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:09 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]
+State,FromPartyGroupID,FromPartyGroupAb,FromPartyGroupNm,FromPartyOrderOfAppearance,ToPartyGroupID,ToPartyDisplayAb,ToPartyGroupNm,ToPartyOrderOfAppearance,TransferVotes,TransferPercentage
+NSW,2,ALP,Australian Labor Party,1,2,ALP,Australian Labor Party,1,0,0.00
+NSW,2,ALP,Australian Labor Party,1,4,LP,Liberal,2,19321,18.03
+NSW,2,ALP,Australian Labor Party,1,20,NP,The Nationals,3,5804,5.42
+NSW,2,ALP,Australian Labor Party,1,40,IND,Independent,4,82009,76.55
+NSW,2,ALP,Australian Labor Party,1,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,2,ALP,Australian Labor Party,1,37,GRN,The Greens,6,0,0.00
+NSW,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,48404,61.00
+NSW,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+NSW,4,LP,Liberal,2,20,NP,The Nationals,3,0,0.00
+NSW,4,LP,Liberal,2,40,IND,Independent,4,14065,17.72
+NSW,4,LP,Liberal,2,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,4,LP,Liberal,2,37,GRN,The Greens,6,16885,21.28
+NSW,20,NP,The Nationals,3,2,ALP,Australian Labor Party,1,3461,17.06
+NSW,20,NP,The Nationals,3,4,LP,Liberal,2,0,0.00
+NSW,20,NP,The Nationals,3,20,NP,The Nationals,3,0,0.00
+NSW,20,NP,The Nationals,3,40,IND,Independent,4,0,0.00
+NSW,20,NP,The Nationals,3,1082,ON,Pauline Hanson's One Nation,5,16829,82.94
+NSW,20,NP,The Nationals,3,37,GRN,The Greens,6,0,0.00
+NSW,40,IND,Independent,4,2,ALP,Australian Labor Party,1,95228,51.24
+NSW,40,IND,Independent,4,4,LP,Liberal,2,43440,23.37
+NSW,40,IND,Independent,4,20,NP,The Nationals,3,25461,13.70
+NSW,40,IND,Independent,4,40,IND,Independent,4,20341,10.94
+NSW,40,IND,Independent,4,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,40,IND,Independent,4,37,GRN,The Greens,6,1381,0.74
+NSW,1082,ON,Pauline Hanson's One Nation,5,2,ALP,Australian Labor Party,1,68802,25.42
+NSW,1082,ON,Pauline Hanson's One Nation,5,4,LP,Liberal,2,129262,47.76
+NSW,1082,ON,Pauline Hanson's One Nation,5,20,NP,The Nationals,3,52567,19.42
+NSW,1082,ON,Pauline Hanson's One Nation,5,40,IND,Independent,4,15496,5.73
+NSW,1082,ON,Pauline Hanson's One Nation,5,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,1082,ON,Pauline Hanson's One Nation,5,37,GRN,The Greens,6,4538,1.68
+NSW,37,GRN,The Greens,6,2,ALP,Australian Labor Party,1,349185,76.70
+NSW,37,GRN,The Greens,6,4,LP,Liberal,2,44819,9.85
+NSW,37,GRN,The Greens,6,20,NP,The Nationals,3,11741,2.58
+NSW,37,GRN,The Greens,6,40,IND,Independent,4,48442,10.64
+NSW,37,GRN,The Greens,6,1082,ON,Pauline Hanson's One Nation,5,1045,0.23
+NSW,37,GRN,The Greens,6,37,GRN,The Greens,6,0,0.00
+NSW,100570,CYA,Trumpet of Patriots,7,2,ALP,Australian Labor Party,1,28734,32.71
+NSW,100570,CYA,Trumpet of Patriots,7,4,LP,Liberal,2,36546,41.60
+NSW,100570,CYA,Trumpet of Patriots,7,20,NP,The Nationals,3,10937,12.45
+NSW,100570,CYA,Trumpet of Patriots,7,40,IND,Independent,4,5737,6.53
+NSW,100570,CYA,Trumpet of Patriots,7,1082,ON,Pauline Hanson's One Nation,5,3065,3.49
+NSW,100570,CYA,Trumpet of Patriots,7,37,GRN,The Greens,6,2827,3.22
+NSW,1125,FFP,Family First Party Australia,8,2,ALP,Australian Labor Party,1,20609,32.29
+NSW,1125,FFP,Family First Party Australia,8,4,LP,Liberal,2,23636,37.04
+NSW,1125,FFP,Family First Party Australia,8,20,NP,The Nationals,3,11140,17.46
+NSW,1125,FFP,Family First Party Australia,8,40,IND,Independent,4,5824,9.13
+NSW,1125,FFP,Family First Party Australia,8,1082,ON,Pauline Hanson's One Nation,5,1825,2.86
+NSW,1125,FFP,Family First Party Australia,8,37,GRN,The Greens,6,784,1.23
+NSW,367686247,LTP,Libertarian Party,9,2,ALP,Australian Labor Party,1,12851,24.65
+NSW,367686247,LTP,Libertarian Party,9,4,LP,Liberal,2,22341,42.86
+NSW,367686247,LTP,Libertarian Party,9,20,NP,The Nationals,3,11662,22.37
+NSW,367686247,LTP,Libertarian Party,9,40,IND,Independent,4,5270,10.11
+NSW,367686247,LTP,Libertarian Party,9,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,367686247,LTP,Libertarian Party,9,37,GRN,The Greens,6,0,0.00
+NSW,1096,HMP,Legalise Cannabis Australia,10,2,ALP,Australian Labor Party,1,20498,45.79
+NSW,1096,HMP,Legalise Cannabis Australia,10,4,LP,Liberal,2,7639,17.07
+NSW,1096,HMP,Legalise Cannabis Australia,10,20,NP,The Nationals,3,8423,18.82
+NSW,1096,HMP,Legalise Cannabis Australia,10,40,IND,Independent,4,5461,12.20
+NSW,1096,HMP,Legalise Cannabis Australia,10,1082,ON,Pauline Hanson's One Nation,5,2743,6.13
+NSW,1096,HMP,Legalise Cannabis Australia,10,37,GRN,The Greens,6,0,0.00
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,2,ALP,Australian Labor Party,1,7105,30.22
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,4,LP,Liberal,2,2632,11.19
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,20,NP,The Nationals,3,8975,38.17
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,40,IND,Independent,4,3225,13.72
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,1082,ON,Pauline Hanson's One Nation,5,1574,6.69
+NSW,1010,ASP,"Shooters, Fishers and Farmers Party",11,37,GRN,The Greens,6,0,0.00
+NSW,1081,CEC,Australian Citizens Party,12,2,ALP,Australian Labor Party,1,3069,49.08
+NSW,1081,CEC,Australian Citizens Party,12,4,LP,Liberal,2,1382,22.10
+NSW,1081,CEC,Australian Citizens Party,12,20,NP,The Nationals,3,1802,28.82
+NSW,1081,CEC,Australian Citizens Party,12,40,IND,Independent,4,0,0.00
+NSW,1081,CEC,Australian Citizens Party,12,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,1081,CEC,Australian Citizens Party,12,37,GRN,The Greens,6,0,0.00
+NSW,100565,AJP,Animal Justice Party,13,2,ALP,Australian Labor Party,1,6530,64.90
+NSW,100565,AJP,Animal Justice Party,13,4,LP,Liberal,2,2878,28.60
+NSW,100565,AJP,Animal Justice Party,13,20,NP,The Nationals,3,0,0.00
+NSW,100565,AJP,Animal Justice Party,13,40,IND,Independent,4,0,0.00
+NSW,100565,AJP,Animal Justice Party,13,1082,ON,Pauline Hanson's One Nation,5,654,6.50
+NSW,100565,AJP,Animal Justice Party,13,37,GRN,The Greens,6,0,0.00
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,2,ALP,Australian Labor Party,1,3087,70.25
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,4,LP,Liberal,2,1052,23.94
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,20,NP,The Nationals,3,71,1.62
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,40,IND,Independent,4,184,4.19
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,14,37,GRN,The Greens,6,0,0.00
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,2,ALP,Australian Labor Party,1,1205,30.77
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,4,LP,Liberal,2,2711,69.23
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,20,NP,The Nationals,3,0,0.00
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,40,IND,Independent,4,0,0.00
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),15,37,GRN,The Greens,6,0,0.00
+NSW,367686246,GRPF,Gerard Rennick People First,16,2,ALP,Australian Labor Party,1,587,10.79
+NSW,367686246,GRPF,Gerard Rennick People First,16,4,LP,Liberal,2,1051,19.31
+NSW,367686246,GRPF,Gerard Rennick People First,16,20,NP,The Nationals,3,2777,51.03
+NSW,367686246,GRPF,Gerard Rennick People First,16,40,IND,Independent,4,1027,18.87
+NSW,367686246,GRPF,Gerard Rennick People First,16,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,367686246,GRPF,Gerard Rennick People First,16,37,GRN,The Greens,6,0,0.00
+NSW,1127,SAL,Socialist Alliance,17,2,ALP,Australian Labor Party,1,1049,26.02
+NSW,1127,SAL,Socialist Alliance,17,4,LP,Liberal,2,0,0.00
+NSW,1127,SAL,Socialist Alliance,17,20,NP,The Nationals,3,0,0.00
+NSW,1127,SAL,Socialist Alliance,17,40,IND,Independent,4,0,0.00
+NSW,1127,SAL,Socialist Alliance,17,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,1127,SAL,Socialist Alliance,17,37,GRN,The Greens,6,2983,73.98
+NSW,183839553,AUD,Australian Democrats,18,2,ALP,Australian Labor Party,1,467,67.88
+NSW,183839553,AUD,Australian Democrats,18,4,LP,Liberal,2,221,32.12
+NSW,183839553,AUD,Australian Democrats,18,20,NP,The Nationals,3,0,0.00
+NSW,183839553,AUD,Australian Democrats,18,40,IND,Independent,4,0,0.00
+NSW,183839553,AUD,Australian Democrats,18,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,183839553,AUD,Australian Democrats,18,37,GRN,The Greens,6,0,0.00
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,2,ALP,Australian Labor Party,1,1990,63.84
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,4,LP,Liberal,2,0,0.00
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,20,NP,The Nationals,3,1127,36.16
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,40,IND,Independent,4,0,0.00
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,367682525,IAP,Indigenous - Aboriginal Party of Australia,19,37,GRN,The Greens,6,0,0.00
+NSW,41,NAFD,Non Affiliated,20,2,ALP,Australian Labor Party,1,434,48.87
+NSW,41,NAFD,Non Affiliated,20,4,LP,Liberal,2,0,0.00
+NSW,41,NAFD,Non Affiliated,20,20,NP,The Nationals,3,0,0.00
+NSW,41,NAFD,Non Affiliated,20,40,IND,Independent,4,0,0.00
+NSW,41,NAFD,Non Affiliated,20,1082,ON,Pauline Hanson's One Nation,5,0,0.00
+NSW,41,NAFD,Non Affiliated,20,37,GRN,The Greens,6,454,51.13
+NSW,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,1579860,46.97
+NSW,0,,First Preferences,9999,4,LP,Liberal,2,1081405,32.15
+NSW,0,,First Preferences,9999,20,NP,The Nationals,3,330187,9.82
+NSW,0,,First Preferences,9999,40,IND,Independent,4,279337,8.30
+NSW,0,,First Preferences,9999,1082,ON,Pauline Hanson's One Nation,5,18011,0.54
+NSW,0,,First Preferences,9999,37,GRN,The Greens,6,75070,2.23
+VIC,2,ALP,Australian Labor Party,1,2,ALP,Australian Labor Party,1,0,0.00
+VIC,2,ALP,Australian Labor Party,1,4,LP,Liberal,2,16125,21.40
+VIC,2,ALP,Australian Labor Party,1,20,NP,The Nationals,3,0,0.00
+VIC,2,ALP,Australian Labor Party,1,37,GRN,The Greens,4,0,0.00
+VIC,2,ALP,Australian Labor Party,1,40,IND,Independent,5,59242,78.60
+VIC,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,54576,58.64
+VIC,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+VIC,4,LP,Liberal,2,20,NP,The Nationals,3,9782,10.51
+VIC,4,LP,Liberal,2,37,GRN,The Greens,4,18793,20.19
+VIC,4,LP,Liberal,2,40,IND,Independent,5,9920,10.66
+VIC,37,GRN,The Greens,4,2,ALP,Australian Labor Party,1,342560,81.74
+VIC,37,GRN,The Greens,4,4,LP,Liberal,2,38107,9.09
+VIC,37,GRN,The Greens,4,20,NP,The Nationals,3,7920,1.89
+VIC,37,GRN,The Greens,4,37,GRN,The Greens,4,0,0.00
+VIC,37,GRN,The Greens,4,40,IND,Independent,5,30487,7.27
+VIC,40,IND,Independent,5,2,ALP,Australian Labor Party,1,72804,62.32
+VIC,40,IND,Independent,5,4,LP,Liberal,2,31732,27.16
+VIC,40,IND,Independent,5,20,NP,The Nationals,3,549,0.47
+VIC,40,IND,Independent,5,37,GRN,The Greens,4,1609,1.38
+VIC,40,IND,Independent,5,40,IND,Independent,5,10126,8.67
+VIC,1082,ON,Pauline Hanson's One Nation,6,2,ALP,Australian Labor Party,1,61189,26.10
+VIC,1082,ON,Pauline Hanson's One Nation,6,4,LP,Liberal,2,123219,52.55
+VIC,1082,ON,Pauline Hanson's One Nation,6,20,NP,The Nationals,3,35943,15.33
+VIC,1082,ON,Pauline Hanson's One Nation,6,37,GRN,The Greens,4,4888,2.08
+VIC,1082,ON,Pauline Hanson's One Nation,6,40,IND,Independent,5,9243,3.94
+VIC,1125,FFP,Family First Party Australia,7,2,ALP,Australian Labor Party,1,32128,35.86
+VIC,1125,FFP,Family First Party Australia,7,4,LP,Liberal,2,43956,49.07
+VIC,1125,FFP,Family First Party Australia,7,20,NP,The Nationals,3,7963,8.89
+VIC,1125,FFP,Family First Party Australia,7,37,GRN,The Greens,4,2455,2.74
+VIC,1125,FFP,Family First Party Australia,7,40,IND,Independent,5,3082,3.44
+VIC,100570,CYA,Trumpet of Patriots,8,2,ALP,Australian Labor Party,1,14479,28.69
+VIC,100570,CYA,Trumpet of Patriots,8,4,LP,Liberal,2,24487,48.52
+VIC,100570,CYA,Trumpet of Patriots,8,20,NP,The Nationals,3,6272,12.43
+VIC,100570,CYA,Trumpet of Patriots,8,37,GRN,The Greens,4,0,0.00
+VIC,100570,CYA,Trumpet of Patriots,8,40,IND,Independent,5,5233,10.37
+VIC,367686247,LTP,Libertarian Party,9,2,ALP,Australian Labor Party,1,5538,22.38
+VIC,367686247,LTP,Libertarian Party,9,4,LP,Liberal,2,12268,49.58
+VIC,367686247,LTP,Libertarian Party,9,20,NP,The Nationals,3,5509,22.26
+VIC,367686247,LTP,Libertarian Party,9,37,GRN,The Greens,4,263,1.06
+VIC,367686247,LTP,Libertarian Party,9,40,IND,Independent,5,1166,4.71
+VIC,1096,HMP,Legalise Cannabis Australia,10,2,ALP,Australian Labor Party,1,31012,55.27
+VIC,1096,HMP,Legalise Cannabis Australia,10,4,LP,Liberal,2,14155,25.23
+VIC,1096,HMP,Legalise Cannabis Australia,10,20,NP,The Nationals,3,1535,2.74
+VIC,1096,HMP,Legalise Cannabis Australia,10,37,GRN,The Greens,4,4054,7.22
+VIC,1096,HMP,Legalise Cannabis Australia,10,40,IND,Independent,5,5358,9.55
+VIC,1081,CEC,Australian Citizens Party,11,2,ALP,Australian Labor Party,1,3936,53.60
+VIC,1081,CEC,Australian Citizens Party,11,4,LP,Liberal,2,895,12.19
+VIC,1081,CEC,Australian Citizens Party,11,20,NP,The Nationals,3,1245,16.95
+VIC,1081,CEC,Australian Citizens Party,11,37,GRN,The Greens,4,0,0.00
+VIC,1081,CEC,Australian Citizens Party,11,40,IND,Independent,5,1267,17.25
+VIC,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,12,2,ALP,Australian Labor Party,1,2473,50.79
+VIC,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,12,4,LP,Liberal,2,483,9.92
+VIC,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,12,20,NP,The Nationals,3,0,0.00
+VIC,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,12,37,GRN,The Greens,4,1913,39.29
+VIC,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,12,40,IND,Independent,5,0,0.00
+VIC,183839563,VNS,Victorian Socialists,13,2,ALP,Australian Labor Party,1,8901,37.63
+VIC,183839563,VNS,Victorian Socialists,13,4,LP,Liberal,2,1227,5.19
+VIC,183839563,VNS,Victorian Socialists,13,20,NP,The Nationals,3,181,0.77
+VIC,183839563,VNS,Victorian Socialists,13,37,GRN,The Greens,4,13343,56.41
+VIC,183839563,VNS,Victorian Socialists,13,40,IND,Independent,5,0,0.00
+VIC,100565,AJP,Animal Justice Party,14,2,ALP,Australian Labor Party,1,4593,70.14
+VIC,100565,AJP,Animal Justice Party,14,4,LP,Liberal,2,1955,29.86
+VIC,100565,AJP,Animal Justice Party,14,20,NP,The Nationals,3,0,0.00
+VIC,100565,AJP,Animal Justice Party,14,37,GRN,The Greens,4,0,0.00
+VIC,100565,AJP,Animal Justice Party,14,40,IND,Independent,5,0,0.00
+VIC,367686246,GRPF,Gerard Rennick People First,15,2,ALP,Australian Labor Party,1,1538,25.72
+VIC,367686246,GRPF,Gerard Rennick People First,15,4,LP,Liberal,2,4441,74.28
+VIC,367686246,GRPF,Gerard Rennick People First,15,20,NP,The Nationals,3,0,0.00
+VIC,367686246,GRPF,Gerard Rennick People First,15,37,GRN,The Greens,4,0,0.00
+VIC,367686246,GRPF,Gerard Rennick People First,15,40,IND,Independent,5,0,0.00
+VIC,1127,SAL,Socialist Alliance,16,2,ALP,Australian Labor Party,1,3800,31.62
+VIC,1127,SAL,Socialist Alliance,16,4,LP,Liberal,2,855,7.11
+VIC,1127,SAL,Socialist Alliance,16,20,NP,The Nationals,3,0,0.00
+VIC,1127,SAL,Socialist Alliance,16,37,GRN,The Greens,4,7362,61.26
+VIC,1127,SAL,Socialist Alliance,16,40,IND,Independent,5,0,0.00
+VIC,41,NAFD,Non Affiliated,17,2,ALP,Australian Labor Party,1,175,35.93
+VIC,41,NAFD,Non Affiliated,17,4,LP,Liberal,2,0,0.00
+VIC,41,NAFD,Non Affiliated,17,20,NP,The Nationals,3,0,0.00
+VIC,41,NAFD,Non Affiliated,17,37,GRN,The Greens,4,0,0.00
+VIC,41,NAFD,Non Affiliated,17,40,IND,Independent,5,312,64.07
+VIC,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,1300628,45.92
+VIC,0,,First Preferences,9999,4,LP,Liberal,2,1024807,36.18
+VIC,0,,First Preferences,9999,20,NP,The Nationals,3,187058,6.60
+VIC,0,,First Preferences,9999,37,GRN,The Greens,4,131585,4.65
+VIC,0,,First Preferences,9999,40,IND,Independent,5,188364,6.65
+QLD,2,ALP,Australian Labor Party,1,2,ALP,Australian Labor Party,1,0,0.00
+QLD,2,ALP,Australian Labor Party,1,49261,LNP,Liberal National Party of Queensland,2,23723,30.42
+QLD,2,ALP,Australian Labor Party,1,37,GRN,The Greens,3,22590,28.97
+QLD,2,ALP,Australian Labor Party,1,100573,KAP,Katter's Australian Party (KAP),4,11971,15.35
+QLD,2,ALP,Australian Labor Party,1,1082,ON,Pauline Hanson's One Nation,6,6603,8.47
+QLD,2,ALP,Australian Labor Party,1,40,IND,Independent,15,13094,16.79
+QLD,49261,LNP,Liberal National Party of Queensland,2,2,ALP,Australian Labor Party,1,22944,79.05
+QLD,49261,LNP,Liberal National Party of Queensland,2,49261,LNP,Liberal National Party of Queensland,2,0,0.00
+QLD,49261,LNP,Liberal National Party of Queensland,2,37,GRN,The Greens,3,6081,20.95
+QLD,49261,LNP,Liberal National Party of Queensland,2,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,49261,LNP,Liberal National Party of Queensland,2,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,49261,LNP,Liberal National Party of Queensland,2,40,IND,Independent,15,0,0.00
+QLD,37,GRN,The Greens,3,2,ALP,Australian Labor Party,1,249796,81.70
+QLD,37,GRN,The Greens,3,49261,LNP,Liberal National Party of Queensland,2,45951,15.03
+QLD,37,GRN,The Greens,3,37,GRN,The Greens,3,0,0.00
+QLD,37,GRN,The Greens,3,100573,KAP,Katter's Australian Party (KAP),4,3425,1.12
+QLD,37,GRN,The Greens,3,1082,ON,Pauline Hanson's One Nation,6,1774,0.58
+QLD,37,GRN,The Greens,3,40,IND,Independent,15,4811,1.57
+QLD,100573,KAP,Katter's Australian Party (KAP),4,2,ALP,Australian Labor Party,1,4472,35.62
+QLD,100573,KAP,Katter's Australian Party (KAP),4,49261,LNP,Liberal National Party of Queensland,2,8084,64.38
+QLD,100573,KAP,Katter's Australian Party (KAP),4,37,GRN,The Greens,3,0,0.00
+QLD,100573,KAP,Katter's Australian Party (KAP),4,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,100573,KAP,Katter's Australian Party (KAP),4,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,100573,KAP,Katter's Australian Party (KAP),4,40,IND,Independent,15,0,0.00
+QLD,1125,FFP,Family First Party Australia,5,2,ALP,Australian Labor Party,1,24432,29.24
+QLD,1125,FFP,Family First Party Australia,5,49261,LNP,Liberal National Party of Queensland,2,54187,64.85
+QLD,1125,FFP,Family First Party Australia,5,37,GRN,The Greens,3,771,0.92
+QLD,1125,FFP,Family First Party Australia,5,100573,KAP,Katter's Australian Party (KAP),4,1107,1.32
+QLD,1125,FFP,Family First Party Australia,5,1082,ON,Pauline Hanson's One Nation,6,1666,1.99
+QLD,1125,FFP,Family First Party Australia,5,40,IND,Independent,15,1397,1.67
+QLD,1082,ON,Pauline Hanson's One Nation,6,2,ALP,Australian Labor Party,1,56513,24.04
+QLD,1082,ON,Pauline Hanson's One Nation,6,49261,LNP,Liberal National Party of Queensland,2,167470,71.25
+QLD,1082,ON,Pauline Hanson's One Nation,6,37,GRN,The Greens,3,1208,0.51
+QLD,1082,ON,Pauline Hanson's One Nation,6,100573,KAP,Katter's Australian Party (KAP),4,5542,2.36
+QLD,1082,ON,Pauline Hanson's One Nation,6,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,1082,ON,Pauline Hanson's One Nation,6,40,IND,Independent,15,4320,1.84
+QLD,100570,CYA,Trumpet of Patriots,7,2,ALP,Australian Labor Party,1,35673,34.54
+QLD,100570,CYA,Trumpet of Patriots,7,49261,LNP,Liberal National Party of Queensland,2,61176,59.23
+QLD,100570,CYA,Trumpet of Patriots,7,37,GRN,The Greens,3,954,0.92
+QLD,100570,CYA,Trumpet of Patriots,7,100573,KAP,Katter's Australian Party (KAP),4,1708,1.65
+QLD,100570,CYA,Trumpet of Patriots,7,1082,ON,Pauline Hanson's One Nation,6,2096,2.03
+QLD,100570,CYA,Trumpet of Patriots,7,40,IND,Independent,15,1680,1.63
+QLD,367686246,GRPF,Gerard Rennick People First,8,2,ALP,Australian Labor Party,1,12957,21.43
+QLD,367686246,GRPF,Gerard Rennick People First,8,49261,LNP,Liberal National Party of Queensland,2,42355,70.04
+QLD,367686246,GRPF,Gerard Rennick People First,8,37,GRN,The Greens,3,1247,2.06
+QLD,367686246,GRPF,Gerard Rennick People First,8,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,367686246,GRPF,Gerard Rennick People First,8,1082,ON,Pauline Hanson's One Nation,6,3912,6.47
+QLD,367686246,GRPF,Gerard Rennick People First,8,40,IND,Independent,15,0,0.00
+QLD,1096,HMP,Legalise Cannabis Australia,9,2,ALP,Australian Labor Party,1,12404,65.59
+QLD,1096,HMP,Legalise Cannabis Australia,9,49261,LNP,Liberal National Party of Queensland,2,6506,34.41
+QLD,1096,HMP,Legalise Cannabis Australia,9,37,GRN,The Greens,3,0,0.00
+QLD,1096,HMP,Legalise Cannabis Australia,9,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,1096,HMP,Legalise Cannabis Australia,9,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,1096,HMP,Legalise Cannabis Australia,9,40,IND,Independent,15,0,0.00
+QLD,367686247,LTP,Libertarian Party,10,2,ALP,Australian Labor Party,1,1453,22.00
+QLD,367686247,LTP,Libertarian Party,10,49261,LNP,Liberal National Party of Queensland,2,4011,60.72
+QLD,367686247,LTP,Libertarian Party,10,37,GRN,The Greens,3,0,0.00
+QLD,367686247,LTP,Libertarian Party,10,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,367686247,LTP,Libertarian Party,10,1082,ON,Pauline Hanson's One Nation,6,1142,17.29
+QLD,367686247,LTP,Libertarian Party,10,40,IND,Independent,15,0,0.00
+QLD,100565,AJP,Animal Justice Party,11,2,ALP,Australian Labor Party,1,3860,62.10
+QLD,100565,AJP,Animal Justice Party,11,49261,LNP,Liberal National Party of Queensland,2,2356,37.90
+QLD,100565,AJP,Animal Justice Party,11,37,GRN,The Greens,3,0,0.00
+QLD,100565,AJP,Animal Justice Party,11,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,100565,AJP,Animal Justice Party,11,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,100565,AJP,Animal Justice Party,11,40,IND,Independent,15,0,0.00
+QLD,1081,CEC,Australian Citizens Party,12,2,ALP,Australian Labor Party,1,1774,69.05
+QLD,1081,CEC,Australian Citizens Party,12,49261,LNP,Liberal National Party of Queensland,2,795,30.95
+QLD,1081,CEC,Australian Citizens Party,12,37,GRN,The Greens,3,0,0.00
+QLD,1081,CEC,Australian Citizens Party,12,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,1081,CEC,Australian Citizens Party,12,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,1081,CEC,Australian Citizens Party,12,40,IND,Independent,15,0,0.00
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,2,ALP,Australian Labor Party,1,813,38.68
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,49261,LNP,Liberal National Party of Queensland,2,526,25.02
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,37,GRN,The Greens,3,763,36.30
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,13,40,IND,Independent,15,0,0.00
+QLD,1127,SAL,Socialist Alliance,14,2,ALP,Australian Labor Party,1,733,44.86
+QLD,1127,SAL,Socialist Alliance,14,49261,LNP,Liberal National Party of Queensland,2,901,55.14
+QLD,1127,SAL,Socialist Alliance,14,37,GRN,The Greens,3,0,0.00
+QLD,1127,SAL,Socialist Alliance,14,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,1127,SAL,Socialist Alliance,14,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,1127,SAL,Socialist Alliance,14,40,IND,Independent,15,0,0.00
+QLD,40,IND,Independent,15,2,ALP,Australian Labor Party,1,61405,61.08
+QLD,40,IND,Independent,15,49261,LNP,Liberal National Party of Queensland,2,35450,35.26
+QLD,40,IND,Independent,15,37,GRN,The Greens,3,0,0.00
+QLD,40,IND,Independent,15,100573,KAP,Katter's Australian Party (KAP),4,916,0.91
+QLD,40,IND,Independent,15,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,40,IND,Independent,15,40,IND,Independent,15,2756,2.74
+QLD,41,NAFD,Non Affiliated,16,2,ALP,Australian Labor Party,1,943,65.71
+QLD,41,NAFD,Non Affiliated,16,49261,LNP,Liberal National Party of Queensland,2,492,34.29
+QLD,41,NAFD,Non Affiliated,16,37,GRN,The Greens,3,0,0.00
+QLD,41,NAFD,Non Affiliated,16,100573,KAP,Katter's Australian Party (KAP),4,0,0.00
+QLD,41,NAFD,Non Affiliated,16,1082,ON,Pauline Hanson's One Nation,6,0,0.00
+QLD,41,NAFD,Non Affiliated,16,40,IND,Independent,15,0,0.00
+QLD,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,897867,42.72
+QLD,0,,First Preferences,9999,49261,LNP,Liberal National Party of Queensland,2,1070598,50.93
+QLD,0,,First Preferences,9999,37,GRN,The Greens,3,64556,3.07
+QLD,0,,First Preferences,9999,100573,KAP,Katter's Australian Party (KAP),4,39219,1.87
+QLD,0,,First Preferences,9999,1082,ON,Pauline Hanson's One Nation,6,12018,0.57
+QLD,0,,First Preferences,9999,40,IND,Independent,15,17694,0.84
+WA,2,ALP,Australian Labor Party,1,2,ALP,Australian Labor Party,1,0,0.00
+WA,2,ALP,Australian Labor Party,1,4,LP,Liberal,2,3365,21.53
+WA,2,ALP,Australian Labor Party,1,40,IND,Independent,4,12261,78.47
+WA,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,4524,23.50
+WA,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+WA,4,LP,Liberal,2,40,IND,Independent,4,14730,76.50
+WA,20,NP,The Nationals,3,2,ALP,Australian Labor Party,1,7391,16.05
+WA,20,NP,The Nationals,3,4,LP,Liberal,2,38671,83.95
+WA,20,NP,The Nationals,3,40,IND,Independent,4,0,0.00
+WA,40,IND,Independent,4,2,ALP,Australian Labor Party,1,20314,66.53
+WA,40,IND,Independent,4,4,LP,Liberal,2,10221,33.47
+WA,40,IND,Independent,4,40,IND,Independent,4,0,0.00
+WA,1082,ON,Pauline Hanson's One Nation,5,2,ALP,Australian Labor Party,1,28455,23.39
+WA,1082,ON,Pauline Hanson's One Nation,5,4,LP,Liberal,2,87642,72.06
+WA,1082,ON,Pauline Hanson's One Nation,5,40,IND,Independent,4,5533,4.55
+WA,37,GRN,The Greens,6,2,ALP,Australian Labor Party,1,154270,80.61
+WA,37,GRN,The Greens,6,4,LP,Liberal,2,23435,12.24
+WA,37,GRN,The Greens,6,40,IND,Independent,4,13684,7.15
+WA,1096,HMP,Legalise Cannabis Australia,7,2,ALP,Australian Labor Party,1,37316,56.07
+WA,1096,HMP,Legalise Cannabis Australia,7,4,LP,Liberal,2,27636,41.53
+WA,1096,HMP,Legalise Cannabis Australia,7,40,IND,Independent,4,1595,2.40
+WA,100576,AUC,Australian Christians,8,2,ALP,Australian Labor Party,1,7745,24.69
+WA,100576,AUC,Australian Christians,8,4,LP,Liberal,2,23620,75.31
+WA,100576,AUC,Australian Christians,8,40,IND,Independent,4,0,0.00
+WA,100570,CYA,Trumpet of Patriots,9,2,ALP,Australian Labor Party,1,2664,28.33
+WA,100570,CYA,Trumpet of Patriots,9,4,LP,Liberal,2,6740,71.67
+WA,100570,CYA,Trumpet of Patriots,9,40,IND,Independent,4,0,0.00
+WA,1081,CEC,Australian Citizens Party,10,2,ALP,Australian Labor Party,1,730,36.21
+WA,1081,CEC,Australian Citizens Party,10,4,LP,Liberal,2,626,31.05
+WA,1081,CEC,Australian Citizens Party,10,40,IND,Independent,4,660,32.74
+WA,367682525,IAP,Indigenous - Aboriginal Party of Australia,11,2,ALP,Australian Labor Party,1,1276,68.16
+WA,367682525,IAP,Indigenous - Aboriginal Party of Australia,11,4,LP,Liberal,2,596,31.84
+WA,367682525,IAP,Indigenous - Aboriginal Party of Australia,11,40,IND,Independent,4,0,0.00
+WA,1127,SAL,Socialist Alliance,12,2,ALP,Australian Labor Party,1,402,41.44
+WA,1127,SAL,Socialist Alliance,12,4,LP,Liberal,2,0,0.00
+WA,1127,SAL,Socialist Alliance,12,40,IND,Independent,4,568,58.56
+WA,183839557,GAP,The Great Australian Party,13,2,ALP,Australian Labor Party,1,608,40.29
+WA,183839557,GAP,The Great Australian Party,13,4,LP,Liberal,2,901,59.71
+WA,183839557,GAP,The Great Australian Party,13,40,IND,Independent,4,0,0.00
+WA,41,NAFD,Non Affiliated,14,2,ALP,Australian Labor Party,1,4892,46.05
+WA,41,NAFD,Non Affiliated,14,4,LP,Liberal,2,5731,53.95
+WA,41,NAFD,Non Affiliated,14,40,IND,Independent,4,0,0.00
+WA,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,553269,52.71
+WA,0,,First Preferences,9999,4,LP,Liberal,2,438933,41.82
+WA,0,,First Preferences,9999,40,IND,Independent,4,57452,5.47
+SA,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,3859,13.06
+SA,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+SA,4,LP,Liberal,2,1639881,XEN,Centre Alliance,4,25692,86.94
+SA,20,NP,The Nationals,3,2,ALP,Australian Labor Party,1,2332,45.01
+SA,20,NP,The Nationals,3,4,LP,Liberal,2,2849,54.99
+SA,20,NP,The Nationals,3,1639881,XEN,Centre Alliance,4,0,0.00
+SA,1082,ON,Pauline Hanson's One Nation,5,2,ALP,Australian Labor Party,1,20331,29.19
+SA,1082,ON,Pauline Hanson's One Nation,5,4,LP,Liberal,2,43861,62.97
+SA,1082,ON,Pauline Hanson's One Nation,5,1639881,XEN,Centre Alliance,4,5458,7.84
+SA,37,GRN,The Greens,6,2,ALP,Australian Labor Party,1,127813,84.13
+SA,37,GRN,The Greens,6,4,LP,Liberal,2,16307,10.73
+SA,37,GRN,The Greens,6,1639881,XEN,Centre Alliance,4,7795,5.13
+SA,100570,CYA,Trumpet of Patriots,7,2,ALP,Australian Labor Party,1,13533,37.81
+SA,100570,CYA,Trumpet of Patriots,7,4,LP,Liberal,2,19702,55.04
+SA,100570,CYA,Trumpet of Patriots,7,1639881,XEN,Centre Alliance,4,2558,7.15
+SA,1125,FFP,Family First Party Australia,8,2,ALP,Australian Labor Party,1,10451,35.68
+SA,1125,FFP,Family First Party Australia,8,4,LP,Liberal,2,16567,56.56
+SA,1125,FFP,Family First Party Australia,8,1639881,XEN,Centre Alliance,4,2275,7.77
+SA,100565,AJP,Animal Justice Party,9,2,ALP,Australian Labor Party,1,7454,66.39
+SA,100565,AJP,Animal Justice Party,9,4,LP,Liberal,2,3774,33.61
+SA,100565,AJP,Animal Justice Party,9,1639881,XEN,Centre Alliance,4,0,0.00
+SA,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,10,2,ALP,Australian Labor Party,1,2122,70.52
+SA,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,10,4,LP,Liberal,2,887,29.48
+SA,367682527,SOPA,FUSION | Planet Rescue | Whistleblower Protection | Innovation,10,1639881,XEN,Centre Alliance,4,0,0.00
+SA,40,IND,Independent,11,2,ALP,Australian Labor Party,1,23746,62.39
+SA,40,IND,Independent,11,4,LP,Liberal,2,14317,37.61
+SA,40,IND,Independent,11,1639881,XEN,Centre Alliance,4,0,0.00
+SA,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,433738,57.18
+SA,0,,First Preferences,9999,4,LP,Liberal,2,287364,37.88
+SA,0,,First Preferences,9999,1639881,XEN,Centre Alliance,4,37453,4.94
+TAS,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,10505,44.43
+TAS,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+TAS,4,LP,Liberal,2,40,IND,Independent,3,13137,55.57
+TAS,40,IND,Independent,3,2,ALP,Australian Labor Party,1,9586,58.77
+TAS,40,IND,Independent,3,4,LP,Liberal,2,4794,29.39
+TAS,40,IND,Independent,3,40,IND,Independent,3,1930,11.83
+TAS,1082,ON,Pauline Hanson's One Nation,4,2,ALP,Australian Labor Party,1,7395,33.40
+TAS,1082,ON,Pauline Hanson's One Nation,4,4,LP,Liberal,2,10325,46.64
+TAS,1082,ON,Pauline Hanson's One Nation,4,40,IND,Independent,3,4420,19.96
+TAS,37,GRN,The Greens,5,2,ALP,Australian Labor Party,1,27588,67.56
+TAS,37,GRN,The Greens,5,4,LP,Liberal,2,2515,6.16
+TAS,37,GRN,The Greens,5,40,IND,Independent,3,10730,26.28
+TAS,100570,CYA,Trumpet of Patriots,6,2,ALP,Australian Labor Party,1,3851,41.52
+TAS,100570,CYA,Trumpet of Patriots,6,4,LP,Liberal,2,5424,58.48
+TAS,100570,CYA,Trumpet of Patriots,6,40,IND,Independent,3,0,0.00
+TAS,1081,CEC,Australian Citizens Party,7,2,ALP,Australian Labor Party,1,625,51.06
+TAS,1081,CEC,Australian Citizens Party,7,4,LP,Liberal,2,599,48.94
+TAS,1081,CEC,Australian Citizens Party,7,40,IND,Independent,3,0,0.00
+TAS,1010,ASP,"Shooters, Fishers and Farmers Party",8,2,ALP,Australian Labor Party,1,1851,53.54
+TAS,1010,ASP,"Shooters, Fishers and Farmers Party",8,4,LP,Liberal,2,1606,46.46
+TAS,1010,ASP,"Shooters, Fishers and Farmers Party",8,40,IND,Independent,3,0,0.00
+TAS,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,134435,53.69
+TAS,0,,First Preferences,9999,4,LP,Liberal,2,66346,26.50
+TAS,0,,First Preferences,9999,40,IND,Independent,3,49597,19.81
+ACT,4,LP,Liberal,2,2,ALP,Australian Labor Party,1,17246,42.30
+ACT,4,LP,Liberal,2,4,LP,Liberal,2,0,0.00
+ACT,4,LP,Liberal,2,37,GRN,The Greens,3,4578,11.23
+ACT,4,LP,Liberal,2,40,IND,Independent,7,18942,46.47
+ACT,37,GRN,The Greens,3,2,ALP,Australian Labor Party,1,19089,75.60
+ACT,37,GRN,The Greens,3,4,LP,Liberal,2,1222,4.84
+ACT,37,GRN,The Greens,3,37,GRN,The Greens,3,0,0.00
+ACT,37,GRN,The Greens,3,40,IND,Independent,7,4938,19.56
+ACT,100565,AJP,Animal Justice Party,4,2,ALP,Australian Labor Party,1,538,42.77
+ACT,100565,AJP,Animal Justice Party,4,4,LP,Liberal,2,0,0.00
+ACT,100565,AJP,Animal Justice Party,4,37,GRN,The Greens,3,720,57.23
+ACT,100565,AJP,Animal Justice Party,4,40,IND,Independent,7,0,0.00
+ACT,1125,FFP,Family First Party Australia,5,2,ALP,Australian Labor Party,1,2999,40.39
+ACT,1125,FFP,Family First Party Australia,5,4,LP,Liberal,2,4427,59.61
+ACT,1125,FFP,Family First Party Australia,5,37,GRN,The Greens,3,0,0.00
+ACT,1125,FFP,Family First Party Australia,5,40,IND,Independent,7,0,0.00
+ACT,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),6,2,ALP,Australian Labor Party,1,782,63.99
+ACT,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),6,4,LP,Liberal,2,0,0.00
+ACT,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),6,37,GRN,The Greens,3,440,36.01
+ACT,183839559,IMO,Health Environment Accountability Rights Transparency (HEART),6,40,IND,Independent,7,0,0.00
+ACT,40,IND,Independent,7,2,ALP,Australian Labor Party,1,5960,58.51
+ACT,40,IND,Independent,7,4,LP,Liberal,2,0,0.00
+ACT,40,IND,Independent,7,37,GRN,The Greens,3,4227,41.49
+ACT,40,IND,Independent,7,40,IND,Independent,7,0,0.00
+ACT,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,138110,67.55
+ACT,0,,First Preferences,9999,4,LP,Liberal,2,20723,10.14
+ACT,0,,First Preferences,9999,37,GRN,The Greens,3,18504,9.05
+ACT,0,,First Preferences,9999,40,IND,Independent,7,27120,13.26
+NT,1081,CEC,Australian Citizens Party,3,2,ALP,Australian Labor Party,1,642,47.03
+NT,1081,CEC,Australian Citizens Party,3,26,CLP,Country Liberal Party (NT),2,723,52.97
+NT,1082,ON,Pauline Hanson's One Nation,4,2,ALP,Australian Labor Party,1,1492,18.27
+NT,1082,ON,Pauline Hanson's One Nation,4,26,CLP,Country Liberal Party (NT),2,6673,81.73
+NT,37,GRN,The Greens,5,2,ALP,Australian Labor Party,1,8780,81.20
+NT,37,GRN,The Greens,5,26,CLP,Country Liberal Party (NT),2,2033,18.80
+NT,367682525,IAP,Indigenous - Aboriginal Party of Australia,6,2,ALP,Australian Labor Party,1,957,72.67
+NT,367682525,IAP,Indigenous - Aboriginal Party of Australia,6,26,CLP,Country Liberal Party (NT),2,360,27.33
+NT,40,IND,Independent,7,2,ALP,Australian Labor Party,1,5383,65.69
+NT,40,IND,Independent,7,26,CLP,Country Liberal Party (NT),2,2811,34.31
+NT,0,,First Preferences,9999,2,ALP,Australian Labor Party,1,40123,52.86
+NT,0,,First Preferences,9999,26,CLP,Country Liberal Party (NT),2,35785,47.14

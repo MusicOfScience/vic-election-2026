@@ -1,0 +1,79 @@
+{
+  "year": 2019,
+  "event": 24310,
+  "licence": "CC BY 4.0, (c) Commonwealth of Australia (AEC)",
+  "files": {
+    "HouseCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseCandidatesDownload-24310.csv",
+      "bytes": 69984,
+      "sha256": "baf5198dd3949409df5a96ef92014f007ce0b5c74ba2f3d76aadf8f5a613bfd9",
+      "aec_stamp": "2019 Federal Election House of Representatives Candidates [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:44 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseMembersElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseMembersElectedDownload-24310.csv",
+      "bytes": 9058,
+      "sha256": "b5e02956edd3d5588a937d2ce0af483443a36fb13773a817cd7cc6d52a7a86c1",
+      "aec_stamp": "2019 Federal Election House of Representatives Members Elected [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:44 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-24310.csv",
+      "bytes": 117828,
+      "sha256": "44493b87fdf5093f748d5c0c0da0c997f65c2f8897ed803ab4cc9259932b0590",
+      "aec_stamp": "2019 Federal Election House of Representatives First Preferences By Candidate By Vote Type [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:45 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseTcpByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-24310.csv",
+      "bytes": 30251,
+      "sha256": "d20412bc41cd435a1060475e84dc2fc11670ceb99fb3c1a727d98c593d13f71b",
+      "aec_stamp": "2019 Federal Election House of Representatives Two Candidate Preferred By Candidate By Vote Type [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:45 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseTppByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTppByDivisionDownload-24310.csv",
+      "bytes": 8881,
+      "sha256": "33fb2d43a91cf3591b96b3fddb985199fbd14e48b130117a5ffe8a2dbefedeb2",
+      "aec_stamp": "2019 Federal Election House of Representatives Two Party Preferred By Division [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:55 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseTcpFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTcpFlowByStateByPartyDownload-24310.csv",
+      "bytes": 32344,
+      "sha256": "1401e3114e26e681d6c18d7f11cfae39a88fe030d946955ae29741e16ecc3de9",
+      "aec_stamp": "2019 Federal Election House of Representatives Two Candidate Preferred Preference Flow By State By Party [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:56 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseTppFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseTppFlowByStateByPartyDownload-24310.csv",
+      "bytes": 6351,
+      "sha256": "3a84af2407a2d37cd96a571fde25e501dfccfbc6fe238004fbcd45d33eb18fc1",
+      "aec_stamp": "2019 Federal Election House of Representatives Two Party Preferred Flow of Preferences By State By Party [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:55 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "HouseDopByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/HouseDopByDivisionDownload-24310.csv",
+      "bytes": 2426147,
+      "sha256": "dc797df1ac390e1a6a66ae5f121b0a2e32d46cf757ec4089743738cc82ad7e2a",
+      "aec_stamp": "2019 Federal Election House of Representatives Distribution of Preferences By Division [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:53 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "GeneralEnrolmentByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/GeneralEnrolmentByDivisionDownload-24310.csv",
+      "bytes": 7159,
+      "sha256": "c427386bbb8046606d3ceef827c6ec9fd1c5ce39b6e7bdbfb4d871bd4c6dd883",
+      "aec_stamp": "2019 Federal Election Enrolment By Division [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:36 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "SenateCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateCandidatesDownload-24310.csv",
+      "bytes": 26545,
+      "sha256": "e1035312033225171cbe04234f783d260e30b2e9ccc469706708f3af2d714219",
+      "aec_stamp": "2019 Federal Election Senate Candidates [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:30 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "SenateSenatorsElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateSenatorsElectedDownload-24310.csv",
+      "bytes": 1944,
+      "sha256": "bd5cea7bd10ed2936fa5f1b59c3f7884e53bd4b715da80d3891789051da9db2f",
+      "aec_stamp": "2019 Federal Election Senators Elected [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:31 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    },
+    "SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/24310/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-24310.csv",
+      "bytes": 16225,
+      "sha256": "7f83bad440862ef42e1a75a86eb696dff898ac6d45aecc34b5f457d3c3480b69",
+      "aec_stamp": "2019 Federal Election Senate First Preferences By Group By Vote Type By State [Event:24310 Phase:FinalResults Generated:2019-07-30T11:10:32 Cycle:02109509-c159-4199-88f6-389818be8a1c Created:2019-07-26T10:57:31 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.7.17.56581]"
+    }
+  }
+}

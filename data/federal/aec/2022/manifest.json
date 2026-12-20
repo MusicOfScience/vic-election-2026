@@ -1,0 +1,79 @@
+{
+  "year": 2022,
+  "event": 27966,
+  "licence": "CC BY 4.0, (c) Commonwealth of Australia (AEC)",
+  "files": {
+    "HouseCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseCandidatesDownload-27966.csv",
+      "bytes": 78803,
+      "sha256": "81910802b893f412fa4f83e6151a43e1714de3f34cf75c2f42309764e152838c",
+      "aec_stamp": "2022 Federal Election House of Representatives Candidates [Event:27966 Phase:FinalResults Generated:2022-07-19T10:29:58 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseMembersElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseMembersElectedDownload-27966.csv",
+      "bytes": 9539,
+      "sha256": "896160ee4de192338dcd50ccec178e37105b84b6053c0b78e9d1e72263b2389c",
+      "aec_stamp": "2022 Federal Election House of Representatives Members Elected [Event:27966 Phase:FinalResults Generated:2022-07-19T10:29:58 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-27966.csv",
+      "bytes": 131203,
+      "sha256": "92e28be82f1d87d94079d36c3c0f9843aa0344202c8b1368b2529e3647856221",
+      "aec_stamp": "2022 Federal Election House of Representatives First Preferences By Candidate By Vote Type [Event:27966 Phase:FinalResults Generated:2022-07-19T10:29:59 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseTcpByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-27966.csv",
+      "bytes": 30091,
+      "sha256": "5e2573e0e87e19dbc1713e6f44ddcfcf3231715887a7164d1060470f04afd0f8",
+      "aec_stamp": "2022 Federal Election House of Representatives Two Candidate Preferred By Candidate By Vote Type [Event:27966 Phase:FinalResults Generated:2022-07-19T10:29:59 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseTppByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTppByDivisionDownload-27966.csv",
+      "bytes": 8965,
+      "sha256": "7782fd17727f8f0b79ac8415e88bdb2a958616d8adb15beb7c69a969de20e09a",
+      "aec_stamp": "2022 Federal Election House of Representatives Two Party Preferred By Division [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:12 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseTcpFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTcpFlowByStateByPartyDownload-27966.csv",
+      "bytes": 35373,
+      "sha256": "2349a70b65666f41652ec8579a7c0648d1212fb7d08896976c0b52f887386f62",
+      "aec_stamp": "2022 Federal Election House of Representatives Two Candidate Preferred Preference Flow By State By Party [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:14 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseTppFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseTppFlowByStateByPartyDownload-27966.csv",
+      "bytes": 6381,
+      "sha256": "892ae2d218cd5abf2df6582043f3d25f4a6cd3fd7ca4a7ce4f12660c4035ac68",
+      "aec_stamp": "2022 Federal Election House of Representatives Two Party Preferred Flow of Preferences By State By Party [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:12 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "HouseDopByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/HouseDopByDivisionDownload-27966.csv",
+      "bytes": 3170598,
+      "sha256": "b5d4b053d4351865a39a236c0c82856519c983801afc8aa1a5e1efbd66016a8d",
+      "aec_stamp": "2022 Federal Election House of Representatives Distribution of Preferences By Division [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:09 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "GeneralEnrolmentByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/GeneralEnrolmentByDivisionDownload-27966.csv",
+      "bytes": 7205,
+      "sha256": "bc3908ce7a9664dfadca0c3c11d36e72ea7a9f0644b949d6dfa1b08035929fa0",
+      "aec_stamp": "2022 Federal Election Enrolment By Division [Event:27966 Phase:FinalResults Generated:2022-07-19T10:31:27 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "SenateCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateCandidatesDownload-27966.csv",
+      "bytes": 23350,
+      "sha256": "518bb02ec9d49de5c00cfb882055603f0412d8d4340ef1e59993d518513d47d8",
+      "aec_stamp": "2022 Federal Election Senate Candidates [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:16 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "SenateSenatorsElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateSenatorsElectedDownload-27966.csv",
+      "bytes": 1937,
+      "sha256": "af7a1eacd959687d1da3de71fc47a81968334f38b697467079b55395fc73ca90",
+      "aec_stamp": "2022 Federal Election Senators Elected [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:16 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    },
+    "SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/27966/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-27966.csv",
+      "bytes": 14340,
+      "sha256": "4a7a82826db6c85314a24aad34097aea275038ed6fd8ae4c4022d0230d1b70cf",
+      "aec_stamp": "2022 Federal Election Senate First Preferences By Group By Vote Type By State [Event:27966 Phase:FinalResults Generated:2022-07-19T10:30:16 Cycle:06578790-03c6-4cf4-b786-103cfb915abd Created:2022-07-19T10:24:10 Environment:PROD Site:CANBERRA Server:TALLYROOM Version:10.9.9.0]"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "year": 2025,
+  "event": 31496,
+  "licence": "CC BY 4.0, (c) Commonwealth of Australia (AEC)",
+  "files": {
+    "HouseCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseCandidatesDownload-31496.csv",
+      "bytes": 70226,
+      "sha256": "d540eef112c69909a88eaee332812002a3d266e92d2a95077bc5921bb1a00935",
+      "aec_stamp": "2025 Federal Election House of Representatives Candidates [Event:31496 Phase:FinalResults Generated:2025-06-16T10:38:37 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseMembersElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseMembersElectedDownload-31496.csv",
+      "bytes": 9554,
+      "sha256": "2bb8da54d136fcb93b2b775d59f0d234998583966e00d35645f4df8e4d38b32c",
+      "aec_stamp": "2025 Federal Election House of Representatives Members Elected [Event:31496 Phase:FinalResults Generated:2025-06-16T10:38:38 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseFirstPrefsByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseFirstPrefsByCandidateByVoteTypeDownload-31496.csv",
+      "bytes": 120059,
+      "sha256": "b4ff38969ed49fc09c89a5c84a7d5b6a4046ad53b5f4e3492e0e4e73beba17a9",
+      "aec_stamp": "2025 Federal Election House of Representatives First Preferences By Candidate By Vote Type [Event:31496 Phase:FinalResults Generated:2025-06-16T10:38:40 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseTcpByCandidateByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTcpByCandidateByVoteTypeDownload-31496.csv",
+      "bytes": 28907,
+      "sha256": "870d7d326df7f59cf3c0638045eb0a42722f39b2b40b1b7e475d31a15bd221b7",
+      "aec_stamp": "2025 Federal Election House of Representatives Two Candidate Preferred By Candidate By Vote Type [Event:31496 Phase:FinalResults Generated:2025-06-16T10:38:41 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseTppByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTppByDivisionDownload-31496.csv",
+      "bytes": 8872,
+      "sha256": "6f48350be330f9d3424137f94b8f936dee47840f1eb2731606ce5ce673ebdde4",
+      "aec_stamp": "2025 Federal Election House of Representatives Two Party Preferred By Division [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:06 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseTcpFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTcpFlowByStateByPartyDownload-31496.csv",
+      "bytes": 34938,
+      "sha256": "76600e80579400422fce56239b62be2d62c470b062c4c93ade9cf1622a03422e",
+      "aec_stamp": "2025 Federal Election House of Representatives Two Candidate Preferred Preference Flow By State By Party [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:09 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseTppFlowByStateByPartyDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseTppFlowByStateByPartyDownload-31496.csv",
+      "bytes": 5549,
+      "sha256": "b2a0b876902d7c70f9ab04a8f6b3410cbfa4d5023dc4ab5d9537fb73f439649c",
+      "aec_stamp": "2025 Federal Election House of Representatives Two Party Preferred Flow of Preferences By State By Party [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:06 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "HouseDopByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/HouseDopByDivisionDownload-31496.csv",
+      "bytes": 2691352,
+      "sha256": "5964cde553c850202d243992212e83e5b0f307c095f7b32019b615f376f19551",
+      "aec_stamp": "2025 Federal Election House of Representatives Distribution of Preferences By Division [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:02 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "GeneralEnrolmentByDivisionDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/GeneralEnrolmentByDivisionDownload-31496.csv",
+      "bytes": 7027,
+      "sha256": "19bc25f89362e14a910b2ed4857459b5daa63c3acba8582a0b9c132fe491c4f3",
+      "aec_stamp": "2025 Federal Election Enrolment By Division [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:14 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "SenateCandidatesDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateCandidatesDownload-31496.csv",
+      "bytes": 18228,
+      "sha256": "6594918e9b53ac53e65482dde49422bd8e76c34b3d4fe283e88c75913547ec46",
+      "aec_stamp": "2025 Federal Election Senate Candidates [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:12 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "SenateSenatorsElectedDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateSenatorsElectedDownload-31496.csv",
+      "bytes": 1969,
+      "sha256": "e1c24bfd933feb8b23ea6e451d07e39f70f7af59a1cf991c0e1e1ced42071c01",
+      "aec_stamp": "2025 Federal Election Senators Elected [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:12 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    },
+    "SenateFirstPrefsByStateByGroupByVoteTypeDownload.csv": {
+      "url": "https://results.aec.gov.au/31496/Website/Downloads/SenateFirstPrefsByStateByGroupByVoteTypeDownload-31496.csv",
+      "bytes": 12036,
+      "sha256": "084c7f88e18f62db0b1a18099b081c7ae12680240435a5f4c9aa14e92b29efd5",
+      "aec_stamp": "2025 Federal Election Senate First Preferences By Group By Vote Type By State [Event:31496 Phase:FinalResults Generated:2025-06-16T10:39:12 Cycle:194a421d-c559-4a18-a78a-90c7cf2acb4e Created:2025-06-16T10:36:42 Environment:PROD Site:CANBERRA Server:Internal Version:10.11.386.0]"
+    }
+  }
+}

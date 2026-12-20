@@ -43,6 +43,8 @@ def group_of(party: object) -> str:
         return "ALP"
     if "LIBERAL DEMOCRAT" in p:
         return "RMIN"
+    if "LIBERAL NATIONAL" in p:  # LNP (Qld) stands one Coalition candidate and counts as LIB
+        return "LIB"
     if "NATIONAL" in p and "CONSERVATIVE" not in p:
         return "NAT"
     if "LIBERAL" in p or p in {"COALITION", "LIBERAL/NATIONAL COALITION"}:
