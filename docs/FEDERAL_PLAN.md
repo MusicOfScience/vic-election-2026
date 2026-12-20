@@ -133,3 +133,37 @@ How far to trust it:
 - The backtests had One Nation at 5-7% of the vote. At 26% its seats depend on two things no past federal election tested: where its vote lands (taken from its 2025 Senate vote by division) and how Coalition voters split between Labor and One Nation (23:77 from the 2025 full counts, about 30 counts with that choice).
 - No state polls exist yet for this term, and no seat poll falls inside the 120-day window, so every state moves with the national swing apart from its random state shock.
 - The ballot is the 2025 field plus One Nation in every seat.
+
+## Step 3: Senate
+
+20 December 2026. `federal/senate.py`.
+
+**Count.** The NSW Legislative Council ticket count, run per state (6 seats, quota formal/7 + 1) and territory (2 seats, formal/3 + 1). When a ticket is excluded, a share of its ballots exhausts and the rest follows the House flow model. The exhaustion share is the pooled share of ballots leaving a ticket that exhausted, per state, from the previous election's AEC Senate distributions of preferences (`data/federal/senate/exhaustion.json`; about 0.2 in the big states, under 0.1 in the territories).
+
+**Check on actual votes** (each election's real ticket votes, flows and exhaustion from the election before):
+
+| Election | Senators right |
+|---|---|
+| 2019 | 40 / 40 |
+| 2022 | 39 / 40 (WA: Labor's third seat went to One Nation) |
+| 2025 | 39 / 40 (NSW: One Nation's seat went to Labor's third) |
+
+**From polls.** Each House simulation's national draw becomes a state House vote (the state's previous deviation, its state-poll shift and a random state shock), then a Senate vote using each state's Senate-to-House ratio from the previous election. Within a family, tickets keep their previous share; Ind/Other is split among its tickets with random noise, so a ticket like Pocock's or Lambie's keeps its own vote. Continuing senators (the 36 state senators elected in 2025) are added for the chamber.
+
+| | 2022 | 2025 |
+|---|---|---|
+| Senators right, most likely split | 35 / 40 | 35 / 40 |
+| Senators right, expected | 34.3 | 34.8 |
+| Repeat the previous half-Senate split by family | 36 / 40 | 36 / 40 |
+
+The Senate from polls is one seat behind simply repeating the last result. The misses are a new candidate with no earlier vote (Pocock in 2022), One Nation's 2025 seats (the polls had One Nation 2.3 points low) and Labor's third seat in close states.
+
+**First Senate forecast** (same run as the House, 20 December 2026):
+
+| | Labor | Coalition | One Nation | Greens | Ind/Other |
+|---|---|---|---|---|---|
+| Elected of 40, mean (80% range) | 12.6 (11-14) | 9.2 (7-12) | 10.7 (9-13) | 6.0 (5-7) | 1.5 (1-2) |
+| Continuing (elected 2025) | 14 | 12 | 3 | 6 | 1 |
+| Chamber of 76, mean | 26.6 | 21.2 | 13.7 | 12.0 | 2.5 |
+
+Continuing senators are counted by the party they were elected for in 2025, not by any later change of party.

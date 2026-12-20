@@ -212,6 +212,156 @@
   "Hasluck: ALP won, forecast LIB_NAT",
   "Corangamite: ALP won, forecast LIB_NAT"
  ],
+ "senate": {
+  "seats": 40,
+  "expected_seats_right": 34.33,
+  "most_likely_split_seats_right": 35,
+  "elected_by_family": {
+   "ALP": {
+    "mean": 14.6,
+    "p10": 13.0,
+    "p90": 17.0
+   },
+   "LIB_NAT": {
+    "mean": 14.2,
+    "p10": 12.0,
+    "p90": 17.0
+   },
+   "ONP": {
+    "mean": 2.5,
+    "p10": 0.0,
+    "p90": 6.0
+   },
+   "GRN": {
+    "mean": 6.1,
+    "p10": 5.0,
+    "p90": 7.0
+   },
+   "OTH_IND": {
+    "mean": 2.6,
+    "p10": 1.0,
+    "p90": 4.0
+   }
+  },
+  "exhaustion": {
+   "NSW": 0.189,
+   "VIC": 0.203,
+   "QLD": 0.135,
+   "WA": 0.165,
+   "SA": 0.124,
+   "TAS": 0.078,
+   "ACT": 0.012,
+   "NT": 0.0
+  },
+  "states": {
+   "ACT": {
+    "actual": {
+     "Australian Labor Party": 1,
+     "David Pocock": 1
+    },
+    "forecast_mean": {
+     "Liberal": 0.36,
+     "Australian Labor Party": 1.1,
+     "The Greens": 0.55
+    }
+   },
+   "NSW": {
+    "actual": {
+     "Liberal Party of Australia,NSW Division-National Party of Australia NSW": 3,
+     "Labor": 2,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Liberal Party of Australia,NSW Division-National Party of Australia NSW": 2.27,
+     "Labor": 2.16,
+     "The Greens": 0.86,
+     "Pauline Hanson's One Nation": 0.5
+    }
+   },
+   "NT": {
+    "actual": {
+     "NT CLP": 1,
+     "A.L.P.": 1
+    },
+    "forecast_mean": {
+     "NT CLP": 0.93,
+     "A.L.P.": 1.02
+    }
+   },
+   "QLD": {
+    "actual": {
+     "Liberal National Party of Queensland": 2,
+     "Australian Labor Party": 2,
+     "Pauline Hanson's One Nation": 1,
+     "Queensland Greens": 1
+    },
+    "forecast_mean": {
+     "Liberal National Party of Queensland": 2.12,
+     "Australian Labor Party": 1.64,
+     "Pauline Hanson's One Nation": 0.71,
+     "Queensland Greens": 0.9,
+     "UAP": 0.59
+    }
+   },
+   "SA": {
+    "actual": {
+     "Liberal": 3,
+     "Australian Labor Party": 2,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Liberal": 2.26,
+     "Australian Labor Party": 2.34,
+     "The Greens": 0.96,
+     "Pauline Hanson's One Nation": 0.34
+    }
+   },
+   "TAS": {
+    "actual": {
+     "Liberal": 2,
+     "Australian Labor Party": 2,
+     "The Greens": 1,
+     "Jacqui Lambie Network": 1
+    },
+    "forecast_mean": {
+     "Liberal": 1.87,
+     "Australian Labor Party": 2.0,
+     "The Greens": 0.95,
+     "Jacqui Lambie Network": 0.95,
+     "Pauline Hanson's One Nation": 0.19
+    }
+   },
+   "VIC": {
+    "actual": {
+     "Liberal/The Nationals": 2,
+     "Australian Labor Party": 2,
+     "The Greens": 1,
+     "UAP": 1
+    },
+    "forecast_mean": {
+     "Liberal/The Nationals": 2.13,
+     "Australian Labor Party": 2.07,
+     "The Greens": 0.92,
+     "Derryn Hinch's Justice Party": 0.23,
+     "Pauline Hanson's One Nation": 0.25,
+     "UAP": 0.36
+    }
+   },
+   "WA": {
+    "actual": {
+     "Liberal": 2,
+     "Australian Labor Party": 3,
+     "The Greens (WA)": 1
+    },
+    "forecast_mean": {
+     "Liberal": 2.25,
+     "Australian Labor Party": 2.25,
+     "The Greens (WA)": 0.95,
+     "Pauline Hanson's One Nation": 0.49
+    }
+   }
+  }
+ },
  "config": {
   "poll": {
    "mode": "v2",
