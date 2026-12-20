@@ -105,3 +105,14 @@ def test_local_information_keeps_national_vote_and_stops_at_polling_day():
     k = d.index[d.district_name == "Kooyong"][0]
     assert d.loc[k, "lp_adj_OTH_IND"] > 0.3              # the teal vote shows in the seat estimate
     assert np.allclose(c2.ballot.groupby("district_id").weight.sum(), cyc.ballot.groupby("district_id").weight.sum())
+
+
+def test_dated_forecast_run():
+    import json
+    runs = sorted((REPO / "data/federal/forecast").glob("????-??-??.json"))
+    assert runs
+    o = json.loads(runs[-1].read_text())
+    assert len(o["divisions"]) == 150
+    assert abs(sum(v["mean"] for v in o["seats_by_family"].values()) - 150) < 0.5
+    for d in o["divisions"]:
+        assert abs(sum(d["win"].values()) - 1) < 0.01

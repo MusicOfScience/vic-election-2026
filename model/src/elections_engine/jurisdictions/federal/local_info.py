@@ -64,7 +64,7 @@ def state_shifts(repo_root, cycle: int, cutoff: date, d: pd.DataFrame, region_sd
     path = Path(repo_root) / f"data/federal/polls/federal_{cycle}_state_polls.csv"
     fam = list(C.FAMILIES)
     out = pd.DataFrame(0.0, index=sorted(d.region_name.unique()), columns=fam)
-    if not path.exists():
+    if not path.exists() or path.stat().st_size < 5:
         return out
     sp = pd.read_csv(path)
     sp["date"] = pd.to_datetime(sp.fieldwork_end)
@@ -96,7 +96,7 @@ def state_shifts(repo_root, cycle: int, cutoff: date, d: pd.DataFrame, region_sd
 
 def seat_poll_table(repo_root, cycle: int, cutoff: date) -> pd.DataFrame:
     path = Path(repo_root) / f"data/federal/polls/federal_{cycle}_seat_polls.csv"
-    if not path.exists():
+    if not path.exists() or path.stat().st_size < 5:
         return pd.DataFrame()
     sp = pd.read_csv(path)
     sp["date"] = pd.to_datetime(sp.fieldwork_end)

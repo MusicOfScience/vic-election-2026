@@ -254,7 +254,7 @@ def parse_state_polls(html: str, source: str, default_year: int) -> pd.DataFrame
         if st is None:
             continue
         df = _read_table(t)
-        if "Seat" in df.columns:
+        if "Seat" in df.columns or "Margin of error" in df.columns:   # seat and Senate tables, not state voting intention
             continue
         firm_col = next((c for c in df.columns if c in ("Polling firm", "Brand", "Firm")), None)
         pv = [c for c in df.columns if c.startswith("Primary vote")]
@@ -323,6 +323,9 @@ def main_sub(cache: Path, out: Path, fetch: bool) -> None:
     for cycle, page in PAGES.items():
         html = (cache / f"{page}.html").read_text()
         sp = parse_state_polls(html, f"https://en.wikipedia.org/wiki/{page}", cycle)
+        if sp.empty:
+            sp = pd.DataFrame(columns=["state", "fieldwork_start", "fieldwork_end", "pollster", "sample_size", "alp", "lnp",
+                                       "grn", "onp", "ind", "oth", "und", "printed_total", "source_page"])
         sp.to_csv(out / f"federal_{cycle}_state_polls.csv", index=False)
         epage = ELECTORATE_PAGES[cycle]
         path = cache / f"{epage}.html"

@@ -117,3 +117,19 @@ No weight was chosen by looking at the 2022 or 2025 results.
 | Seat totals in 80% range | all but Ind/Other (5 forecast, 12 won) | all but Greens (4.1 forecast, 1 won) |
 
 2022 now beats the baseline on winners. 2025 is two seats short of it as the polls stood (the polls had the Coalition 3.7 points too high), and three seats ahead of it with the national vote set to actual. On probability scores the model beats the baseline in both years.
+
+### First forecast (20 December 2026, counted as passing by Hudson)
+
+`python3 model/scripts/federal_forecast.py --cutoff 2026-12-20` writes `data/federal/forecast/2026-12-20.json` (188 polls, latest 15 December; 2,000 simulations).
+
+| | Labor | Coalition | One Nation | Greens | Ind/Other |
+|---|---|---|---|---|---|
+| National primary, centre (80% range) | 24.9 (21.9-28.0) | 25.1 (21.7-28.3) | 25.8 (22.4-28.7) | 13.9 | 10.4 |
+| Seats, mean (80% range) | 51.7 (34-69) | 24.0 (9-41) | 54.6 (38-71) | 7.0 | 12.6 |
+
+Hung parliament in 91% of simulations; One Nation has the most seats in 51%, Labor in 43%. The most common final pairs are Labor v One Nation (48 seats), Labor v Coalition (41) and Coalition v One Nation (33).
+
+How far to trust it:
+- The backtests had One Nation at 5-7% of the vote. At 26% its seats depend on two things no past federal election tested: where its vote lands (taken from its 2025 Senate vote by division) and how Coalition voters split between Labor and One Nation (23:77 from the 2025 full counts, about 30 counts with that choice).
+- No state polls exist yet for this term, and no seat poll falls inside the 120-day window, so every state moves with the national swing apart from its random state shock.
+- The ballot is the 2025 field plus One Nation in every seat.
