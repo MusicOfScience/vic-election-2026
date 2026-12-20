@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import forecast from "./forecast.generated.json";
+import runHistory from "./history.generated.json";
 import "./nsw-forecast.css";
 
 export const metadata: Metadata = {
@@ -25,7 +26,12 @@ type CountCheck = {
   year: number; blind: boolean; winner_accuracy: number; tcp_mae: number; exhausted_mae: number;
   compulsory_tcp_mae: number; compulsory_exhausted_mae: number;
 };
+type RunRow = {
+  cutoff: string; polls_used: number; latest_poll: string; vote: Record<Fam, number>; seats: Record<Fam, number>;
+  alp_majority: number; no_majority: number; coalition_majority: number;
+};
 type Forecast = {
+  frozen?: boolean;
   cutoff: string; sims: number; polls_used: number; latest_poll: string; majority: number;
   probabilities: { alp_majority: number; coalition_majority: number; no_majority: number; alp_most_seats: number };
   exhausted_pct_mean: number;
@@ -41,7 +47,8 @@ type Forecast = {
 };
 
 const f = forecast as unknown as Forecast;
-const pct = (x: number) => `${Math.round(x * 100)}%`;
+const runs = [...(runHistory as unknown as RunRow[])].reverse();
+const pct = (x: number) => (x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`);
 const one = (x: number) => x.toFixed(1);
 
 function Fav({ win }: { win: Record<Fam, number> }) {
@@ -75,7 +82,7 @@ export default function Nsw2027() {
         <p className="eyebrow">NSW state election · 13 March 2027 · experimental forecast</p>
         <h1>NSW 2027 forecast</h1>
         <p className="nsw-meta">
-          Run of {f.cutoff} · {f.polls_used} polls to {f.latest_poll} · {f.sims.toLocaleString("en-AU")} simulations ·
+          {f.frozen ? "Frozen final run" : "Run"} of {f.cutoff} · {f.polls_used} polls to {f.latest_poll} · {f.sims.toLocaleString("en-AU")} simulations ·
           nominations not yet published, so the ballot is assumed (see Method)
         </p>
       </header>
@@ -118,6 +125,34 @@ export default function Nsw2027() {
             </figure>
           ))}
         </div>
+      </section>
+
+      <section>
+        <h2>Run history · weekly, Mondays</h2>
+        <table className="nsw-table nsw-compact">
+          <thead>
+            <tr>
+              <th>Run</th><th className="nsw-num">Polls</th><th>Latest poll</th>
+              {FAMS.map((k) => <th key={k} className="nsw-num">{SHORT[k]} vote</th>)}
+              <th className="nsw-num">ALP seats</th><th className="nsw-num">ONP seats</th>
+              <th className="nsw-num">ALP majority</th><th className="nsw-num">No majority</th>
+            </tr>
+          </thead>
+          <tbody>
+            {runs.map((r) => (
+              <tr key={r.cutoff}>
+                <th scope="row">{r.cutoff}</th><td className="nsw-num">{r.polls_used}</td><td>{r.latest_poll}</td>
+                {FAMS.map((k) => <td key={k} className="nsw-num">{one(r.vote[k])}</td>)}
+                <td className="nsw-num">{one(r.seats.ALP)}</td><td className="nsw-num">{one(r.seats.ONP)}</td>
+                <td className="nsw-num">{pct(r.alp_majority)}</td><td className="nsw-num">{pct(r.no_majority)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="nsw-note">
+          A run is added each Monday when its inputs have changed (new polls, data or model code). The final run is frozen on 12 March 2027,
+          with a SHA-256 manifest of every input, and is not changed after.
+        </p>
       </section>
 
       <section>
