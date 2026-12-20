@@ -1,0 +1,56 @@
+{
+ "2019": {
+  "flows_and_exhaustion_from": 2016,
+  "seats_right": 40,
+  "seats": 40,
+  "exhaustion": {
+   "NSW": 0.288,
+   "VIC": 0.258,
+   "QLD": 0.214,
+   "WA": 0.217,
+   "SA": 0.109,
+   "TAS": 0.12,
+   "ACT": 0.011,
+   "NT": 0.0
+  },
+  "differences": []
+ },
+ "2022": {
+  "flows_and_exhaustion_from": 2019,
+  "seats_right": 39,
+  "seats": 40,
+  "exhaustion": {
+   "NSW": 0.189,
+   "VIC": 0.203,
+   "QLD": 0.135,
+   "WA": 0.165,
+   "SA": 0.124,
+   "TAS": 0.078,
+   "ACT": 0.012,
+   "NT": 0.0
+  },
+  "differences": [
+   "WA Australian Labor Party: model 2, actual 3",
+   "WA Pauline Hanson's One Nation: model 1, actual 0"
+  ]
+ },
+ "2025": {
+  "flows_and_exhaustion_from": 2022,
+  "seats_right": 39,
+  "seats": 40,
+  "exhaustion": {
+   "NSW": 0.22,
+   "VIC": 0.196,
+   "QLD": 0.158,
+   "WA": 0.196,
+   "SA": 0.206,
+   "TAS": 0.135,
+   "ACT": 0.068,
+   "NT": 0.026
+  },
+  "differences": [
+   "NSW Labor: model 3, actual 2",
+   "NSW Pauline Hanson's One Nation: model 0, actual 1"
+  ]
+ }
+}

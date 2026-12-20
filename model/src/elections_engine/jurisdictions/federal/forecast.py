@@ -29,6 +29,9 @@ from ...simulate import simulate
 from . import cycles as C
 from . import local_info as LI
 from . import results as R
+from . import senate as S
+
+AEC_CACHE = Path("/home/claude/aec-cache")   # Senate distribution zips (model/scripts/fetch_aec_federal.py --senate-dop)
 from .count_check import full_count_params
 
 POLL_ERROR_SD = {"ALP": 2.3, "LIB_NAT": 2.7, "ONP": 3.0, "GRN": 2.0, "OTH_IND": 1.5}
@@ -152,6 +155,19 @@ def _cfg(cfg: dict) -> dict:
     return {k: v for k, v in cfg.items() if not k.startswith("_")}
 
 
+def senate_block(repo_root, cyc, res, cfg: dict, L: np.ndarray, year: int, base_year: int, seed: int) -> dict:
+    """Senate seats from the House simulation: state House draws -> Senate family shares -> ticket count."""
+    rng = np.random.default_rng(seed + 7)
+    house_states = S.state_draws(res.state_draws, cyc.districts, FAM, cfg["spatial"]["region_sd"], rng)
+    tickets = S.ticket_table(repo_root, year if year in R.YEARS else base_year, base_year)
+    ratios = S.senate_house_ratios(repo_root, base_year)
+    e = S.exhaustion_rates(repo_root, (base_year,), AEC_CACHE)
+    sim = S.simulate_senate(tickets, house_states, ratios, FAM, L, e, rng)
+    out = S.summarise(sim, FAM)
+    out["exhaustion"] = {k: round(v, 3) for k, v in e.items()}
+    return out, sim
+
+
 def hold_baseline(cyc) -> float:
     """Share of divisions where the family holding the seat going in won it."""
     w = cyc.outcome["winners"]
@@ -174,6 +190,24 @@ def backtest(repo_root, year: int, sims: int = 2000, seed: int = 20280501, local
     oracle_misses = [f"{cyc.districts.set_index('district_id').loc[did, 'district_name']}: {cyc.outcome['winners'][did]} won, "
                      f"forecast {FAM[int(ores.win[k].argmax())]}" for k, did in enumerate(ores.district_ids)
                      if FAM[int(ores.win[k].argmax())] != cyc.outcome["winners"][did]]
+    sen, sim = senate_block(repo_root, cyc, res, cfg, L, year, C.PREVIOUS[year], seed)
+    el = S.elected_tickets(repo_root, year).set_index(["StateAb", "GroupAb"]).elected
+    right, modal_right = [], 0
+    senate_states = {}
+    for st, x in sim.items():
+        t, seats = x["tickets"], x["seats"]
+        act = np.array([int(el.get((st, a), 0)) for a in t.GroupAb])
+        right.append(np.minimum(seats, act[None, :]).sum(axis=1))
+        # most common seat split by ticket vs the actual one
+        modal = np.array([np.bincount(seats[:, k]).argmax() for k in range(seats.shape[1])])
+        modal_right += int(np.minimum(modal, act).sum())
+        senate_states[st] = {"actual": {t.GroupNm.iloc[k]: int(act[k]) for k in np.flatnonzero(act)},
+                             "forecast_mean": {t.GroupNm.iloc[k]: round(float(seats[:, k].mean()), 2)
+                                               for k in range(len(t)) if seats[:, k].mean() >= 0.1}}
+    right = np.sum(right, axis=0)
+    senate = {"seats": 40, "expected_seats_right": round(float(right.mean()), 2),
+              "most_likely_split_seats_right": modal_right, "elected_by_family": sen["elected"],
+              "exhaustion": sen["exhaustion"], "states": senate_states}
     misses = []
     for k, did in enumerate(res.district_ids):
         pred = FAM[int(res.win[k].argmax())]
@@ -186,7 +220,7 @@ def backtest(repo_root, year: int, sims: int = 2000, seed: int = 20280501, local
             "train_years": cfg["_train_years"], "sims": sims,
             "hold_baseline_winner_accuracy": round(hold_baseline(cyc), 4),
             "as_was": as_was, "national_vote_set_to_actual": score(cyc, ores), "as_was_misses": misses,
-            "national_vote_set_to_actual_misses": oracle_misses,
+            "national_vote_set_to_actual_misses": oracle_misses, "senate": senate,
             "config": _cfg(cfg), "personal_vote_cases": cfg["_personal_vote_cases"]}
 
 
@@ -219,6 +253,15 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20280501) -> dict
                           "result_2025_pct": {f: round(100 * float(row[f]), 1) for f in FAM},
                           "final_pairs": pairs})
     state = res.state_draws
+    sen, _ = senate_block(repo_root, cyc, res, cfg, L, 2028, 2025, seed)
+    cont = S.continuing_senators(repo_root, 2025)
+    draws = sen.pop("draws")
+    chamber = {f: {"mean": round(float(draws[:, j].mean()) + cont.get(f, 0), 1),
+                   "p10": float(np.quantile(draws[:, j], .1)) + cont.get(f, 0),
+                   "p90": float(np.quantile(draws[:, j], .9)) + cont.get(f, 0)} for j, f in enumerate(FAM)}
+    senate = {"seats_up": 40, "chamber": 76, "continuing": cont, "elected": sen["elected"], "chamber_seats": chamber,
+              "states": sen["states"], "exhaustion": sen["exhaustion"],
+              "ratios_from": 2025, "tickets_from": "2025 tickets, shares within family as in 2025"}
     flows_out = {s: {"alp_vs_onp_to_alp": round(conditional(flows, s, "ALP", "ONP"), 3),
                      "alp_vs_lib_to_alp": round(conditional(flows, s, "ALP", "LIB"), 3)} for s in ("LIB", "NAT", "GRN", "IND", "RMIN", "ONP")}
     return {
@@ -239,6 +282,7 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20280501) -> dict
             "most_seats": {f: round(float((ch[:, j] > np.max(np.delete(ch, j, 1), axis=1)).mean()), 3) for j, f in enumerate(FAM)},
         },
         "divisions": divisions,
+        "senate": senate,
         "local_information": local_summary,
         "flows": {"source": "AEC 2025 distributions of preferences, every exclusion", "implied": flows_out},
         "config": _cfg(cfg), "train_years": cfg["_train_years"], "personal_vote_cases": cfg["_personal_vote_cases"],

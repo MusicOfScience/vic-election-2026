@@ -214,6 +214,157 @@
   "Durack: LIB_NAT won, forecast ALP",
   "Monash: LIB_NAT won, forecast OTH_IND"
  ],
+ "senate": {
+  "seats": 40,
+  "expected_seats_right": 34.82,
+  "most_likely_split_seats_right": 35,
+  "elected_by_family": {
+   "ALP": {
+    "mean": 15.0,
+    "p10": 13.0,
+    "p90": 17.0
+   },
+   "LIB_NAT": {
+    "mean": 13.9,
+    "p10": 12.0,
+    "p90": 16.0
+   },
+   "ONP": {
+    "mean": 0.4,
+    "p10": 0.0,
+    "p90": 1.0
+   },
+   "GRN": {
+    "mean": 6.1,
+    "p10": 6.0,
+    "p90": 7.0
+   },
+   "OTH_IND": {
+    "mean": 4.7,
+    "p10": 3.0,
+    "p90": 7.0
+   }
+  },
+  "exhaustion": {
+   "NSW": 0.22,
+   "VIC": 0.196,
+   "QLD": 0.158,
+   "WA": 0.196,
+   "SA": 0.206,
+   "TAS": 0.135,
+   "ACT": 0.068,
+   "NT": 0.026
+  },
+  "states": {
+   "ACT": {
+    "actual": {
+     "Australian Labor Party": 1,
+     "David Pocock": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 1.0,
+     "Liberal": 0.19,
+     "David Pocock": 0.8
+    }
+   },
+   "NSW": {
+    "actual": {
+     "Labor": 2,
+     "Liberal & Nationals": 2,
+     "The Greens": 1,
+     "Pauline Hanson's One Nation": 1
+    },
+    "forecast_mean": {
+     "Labor": 2.08,
+     "Liberal & Nationals": 2.5,
+     "The Greens": 1.01,
+     "Legalise Cannabis Party": 0.27,
+     "Animal Justice Party": 0.1
+    }
+   },
+   "NT": {
+    "actual": {
+     "Australian Labor Party (Northern Territory) Branch": 1,
+     "NT CLP": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party (Northern Territory) Branch": 1.0,
+     "NT CLP": 0.69,
+     "Legalise Cannabis Party": 0.27
+    }
+   },
+   "QLD": {
+    "actual": {
+     "Australian Labor Party": 2,
+     "LNP": 2,
+     "Pauline Hanson's One Nation": 1,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 1.84,
+     "LNP": 2.32,
+     "Pauline Hanson's One Nation": 0.2,
+     "The Greens": 0.98,
+     "Legalise Cannabis Party": 0.65
+    }
+   },
+   "SA": {
+    "actual": {
+     "Australian Labor Party": 3,
+     "Liberal": 2,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 2.32,
+     "Liberal": 2.04,
+     "The Greens": 0.95,
+     "Animal Justice Party": 0.13,
+     "Legalise Cannabis Party": 0.54
+    }
+   },
+   "TAS": {
+    "actual": {
+     "Australian Labor Party": 2,
+     "Liberal": 2,
+     "Jacqui Lambie Network": 1,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 2.04,
+     "Liberal": 1.91,
+     "Jacqui Lambie Network": 0.97,
+     "The Greens": 1.02
+    }
+   },
+   "VIC": {
+    "actual": {
+     "Australian Labor Party": 3,
+     "Liberal/The Nationals": 2,
+     "The Greens": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 2.27,
+     "Liberal/The Nationals": 2.23,
+     "The Greens": 1.02,
+     "Legalise Cannabis Party": 0.46
+    }
+   },
+   "WA": {
+    "actual": {
+     "Australian Labor Party": 2,
+     "Liberal": 2,
+     "The Greens (WA)": 1,
+     "One Nation": 1
+    },
+    "forecast_mean": {
+     "Australian Labor Party": 2.47,
+     "Liberal": 2.0,
+     "The Greens (WA)": 1.04,
+     "Legalise Cannabis Party": 0.37
+    }
+   }
+  }
+ },
  "config": {
   "poll": {
    "mode": "v2",

@@ -116,3 +116,28 @@ def test_dated_forecast_run():
     assert abs(sum(v["mean"] for v in o["seats_by_family"].values()) - 150) < 0.5
     for d in o["divisions"]:
         assert abs(sum(d["win"].values()) - 1) < 0.01
+
+
+def test_senate_count_on_actual_votes():
+    import json
+    r = json.loads((REPO / "data/federal/backtests/senate_count_check.json").read_text())
+    assert r["2019"]["seats_right"] == 40
+    assert r["2022"]["seats_right"] >= 39 and r["2025"]["seats_right"] >= 39
+
+
+def test_senate_inputs():
+    from elections_engine.jurisdictions.federal import senate as S
+    e = S.exhaustion_rates(REPO, (2022,), Path("/nonexistent"))   # read from data/federal/senate/exhaustion.json
+    assert 0.05 < e["NSW"] < 0.4 and e["NT"] < 0.1
+    t = S.ticket_table(REPO, 2025, 2022)
+    assert np.allclose(t.groupby(["StateAb", "family"]).within.sum(), 1)
+    cont = S.continuing_senators(REPO, 2025)
+    assert sum(cont.values()) == 36
+
+
+def test_forecast_senate_chamber_adds_up():
+    import json
+    o = json.loads(sorted((REPO / "data/federal/forecast").glob("????-??-??.json"))[-1].read_text())
+    s = o["senate"]
+    assert abs(sum(v["mean"] for v in s["elected"].values()) - 40) < 0.5
+    assert abs(sum(v["mean"] for v in s["chamber_seats"].values()) - 76) < 0.5

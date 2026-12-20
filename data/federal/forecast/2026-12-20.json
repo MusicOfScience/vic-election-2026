@@ -8798,6 +8798,367 @@
    ]
   }
  ],
+ "senate": {
+  "seats_up": 40,
+  "chamber": 76,
+  "continuing": {
+   "ALP": 14,
+   "LIB_NAT": 12,
+   "GRN": 6,
+   "ONP": 3,
+   "OTH_IND": 1
+  },
+  "elected": {
+   "ALP": {
+    "mean": 12.6,
+    "p10": 11.0,
+    "p90": 14.0
+   },
+   "LIB_NAT": {
+    "mean": 9.2,
+    "p10": 7.0,
+    "p90": 12.0
+   },
+   "ONP": {
+    "mean": 10.7,
+    "p10": 9.0,
+    "p90": 13.0
+   },
+   "GRN": {
+    "mean": 6.0,
+    "p10": 5.0,
+    "p90": 7.0
+   },
+   "OTH_IND": {
+    "mean": 1.5,
+    "p10": 1.0,
+    "p90": 2.0
+   }
+  },
+  "chamber_seats": {
+   "ALP": {
+    "mean": 26.6,
+    "p10": 25.0,
+    "p90": 28.0
+   },
+   "LIB_NAT": {
+    "mean": 21.2,
+    "p10": 19.0,
+    "p90": 24.0
+   },
+   "ONP": {
+    "mean": 13.7,
+    "p10": 12.0,
+    "p90": 16.0
+   },
+   "GRN": {
+    "mean": 12.0,
+    "p10": 11.0,
+    "p90": 13.0
+   },
+   "OTH_IND": {
+    "mean": 2.5,
+    "p10": 2.0,
+    "p90": 3.0
+   }
+  },
+  "states": {
+   "ACT": {
+    "seats": 2,
+    "families": {
+     "ALP": 0.97,
+     "LIB_NAT": 0.0,
+     "ONP": 0.0,
+     "GRN": 0.0,
+     "OTH_IND": 1.02
+    },
+    "tickets": [
+     {
+      "ticket": "David Pocock",
+      "family": "OTH_IND",
+      "seats_mean": 1.02,
+      "p_at_least_one": 0.997
+     },
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 0.97,
+      "p_at_least_one": 0.975
+     }
+    ]
+   },
+   "NSW": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.85,
+     "LIB_NAT": 1.52,
+     "ONP": 1.71,
+     "GRN": 0.92,
+     "OTH_IND": 0.0
+    },
+    "tickets": [
+     {
+      "ticket": "Labor",
+      "family": "ALP",
+      "seats_mean": 1.85,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 1.71,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Liberal & Nationals",
+      "family": "LIB_NAT",
+      "seats_mean": 1.52,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens",
+      "family": "GRN",
+      "seats_mean": 0.92,
+      "p_at_least_one": 0.915
+     }
+    ]
+   },
+   "NT": {
+    "seats": 2,
+    "families": {
+     "ALP": 0.94,
+     "LIB_NAT": 0.18,
+     "ONP": 0.89,
+     "GRN": 0.0,
+     "OTH_IND": 0.0
+    },
+    "tickets": [
+     {
+      "ticket": "Australian Labor Party (Northern Territory) Branch",
+      "family": "ALP",
+      "seats_mean": 0.94,
+      "p_at_least_one": 0.936
+     },
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 0.89,
+      "p_at_least_one": 0.886
+     },
+     {
+      "ticket": "NT CLP",
+      "family": "LIB_NAT",
+      "seats_mean": 0.18,
+      "p_at_least_one": 0.176
+     }
+    ]
+   },
+   "QLD": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.32,
+     "LIB_NAT": 1.7,
+     "ONP": 2.03,
+     "GRN": 0.92,
+     "OTH_IND": 0.04
+    },
+    "tickets": [
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 2.03,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "LNP",
+      "family": "LIB_NAT",
+      "seats_mean": 1.7,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 1.32,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens",
+      "family": "GRN",
+      "seats_mean": 0.92,
+      "p_at_least_one": 0.923
+     },
+     {
+      "ticket": "Gerard Rennick People First|Katter's Australian Party",
+      "family": "OTH_IND",
+      "seats_mean": 0.02,
+      "p_at_least_one": 0.022
+     }
+    ]
+   },
+   "SA": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.95,
+     "LIB_NAT": 1.42,
+     "ONP": 1.62,
+     "GRN": 1.0,
+     "OTH_IND": 0.01
+    },
+    "tickets": [
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 1.95,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 1.62,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Liberal",
+      "family": "LIB_NAT",
+      "seats_mean": 1.42,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens",
+      "family": "GRN",
+      "seats_mean": 1.0,
+      "p_at_least_one": 0.992
+     }
+    ]
+   },
+   "TAS": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.86,
+     "LIB_NAT": 1.13,
+     "ONP": 1.51,
+     "GRN": 1.13,
+     "OTH_IND": 0.37
+    },
+    "tickets": [
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 1.86,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 1.51,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Liberal",
+      "family": "LIB_NAT",
+      "seats_mean": 1.13,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens",
+      "family": "GRN",
+      "seats_mean": 1.13,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Jacqui Lambie Network",
+      "family": "OTH_IND",
+      "seats_mean": 0.37,
+      "p_at_least_one": 0.366
+     }
+    ]
+   },
+   "VIC": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.91,
+     "LIB_NAT": 1.91,
+     "ONP": 1.16,
+     "GRN": 1.01,
+     "OTH_IND": 0.01
+    },
+    "tickets": [
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 1.91,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Liberal/The Nationals",
+      "family": "LIB_NAT",
+      "seats_mean": 1.91,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Pauline Hanson's One Nation",
+      "family": "ONP",
+      "seats_mean": 1.16,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens",
+      "family": "GRN",
+      "seats_mean": 1.01,
+      "p_at_least_one": 0.997
+     }
+    ]
+   },
+   "WA": {
+    "seats": 6,
+    "families": {
+     "ALP": 1.83,
+     "LIB_NAT": 1.32,
+     "ONP": 1.84,
+     "GRN": 0.99,
+     "OTH_IND": 0.01
+    },
+    "tickets": [
+     {
+      "ticket": "One Nation",
+      "family": "ONP",
+      "seats_mean": 1.84,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Australian Labor Party",
+      "family": "ALP",
+      "seats_mean": 1.83,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "Liberal",
+      "family": "LIB_NAT",
+      "seats_mean": 1.32,
+      "p_at_least_one": 1.0
+     },
+     {
+      "ticket": "The Greens (WA)",
+      "family": "GRN",
+      "seats_mean": 0.99,
+      "p_at_least_one": 0.987
+     }
+    ]
+   }
+  },
+  "exhaustion": {
+   "NSW": 0.138,
+   "VIC": 0.152,
+   "QLD": 0.188,
+   "WA": 0.132,
+   "SA": 0.116,
+   "TAS": 0.068,
+   "ACT": 0.011,
+   "NT": 0.02
+  },
+  "ratios_from": 2025,
+  "tickets_from": "2025 tickets, shares within family as in 2025"
+ },
  "local_information": {
   "state_shifts": {
    "ACT": {
