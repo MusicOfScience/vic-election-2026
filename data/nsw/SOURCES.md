@@ -121,3 +121,8 @@ Checks: group totals equal formal votes; quota equals formal/22 + 1 and the prin
 ## VIC 2021 Census district profiles (One Nation test, 20 December 2026)
 
 `data/vic/census/2021/`: the same build as the NSW profiles (`model/scripts/build_census_profiles.py --state vic`), for the 88 VIC districts on the 2021 boundaries used in 2022 and 2026. ABS, CC BY 4.0; ABS does not endorse this project. SED 2022, 2024 and 2025 are identical for VIC. Persons match the ABS VIC total within 0.003%; interpolated medians match ABS for incomes and are 0.4 years high for age.
+
+## 2019 notional results on the 2021 boundaries (2023 backtest, 20 December 2026)
+
+- `history/notional_2019_on_2021_boundaries.csv`: the "Redistributed Totals" table of every district in Antony Green, *2020/21 NSW Redistribution: Analysis of Final Electoral Boundaries* (NSW Parliamentary Research Service, Background Paper 01/2021). Parsed from the PDF's text by `model/scripts/parse_nsw_notional_2019.py`; the PDF (SHA-256 `1c51528c801cea718e7aee76841629c58bf6f14a094498ecd9e344188adc06db`) is not stored here. Each district's first preferences sum to its formal vote, and the 93 names match NSWEC 2023.
+- `history/by_elections_2019_2023.csv`: the 2022 Bega by-election first preferences (the one party change of the term), from The Tally Room's 2023 Bega guide. They add up to the printed percentages.

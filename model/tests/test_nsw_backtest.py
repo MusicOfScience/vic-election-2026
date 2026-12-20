@@ -39,3 +39,25 @@ def test_committed_2019_fold_is_complete():
         v = r["settings"][s]
         assert sum(v["seats_actual"].values()) == 93
         assert 0 < v["winner_accuracy"] <= 1 and 0 < v["favourite_mean_prob"] <= 1
+
+
+def test_notional_2019_results_balance_and_cover_the_2023_districts():
+    import pandas as pd
+    n = pd.read_csv(ROOT / "data/nsw/history/notional_2019_on_2021_boundaries.csv")
+    t = pd.read_csv(ROOT / "data/nsw/history/2023/la_turnout.csv")
+    assert set(n.slug) == set(t.slug)
+    g = n.groupby("slug")
+    assert (g.first_preference_votes.sum() == g.formal_votes.first()).all()
+    B.notional(ROOT)   # every party label maps to a group
+
+
+def test_2023_fold_uses_the_notional_base_and_bega():
+    cyc = B.load_fold(ROOT, 2023)
+    d = cyc.districts.set_index("district_id")
+    assert len(d) == 93 and np.allclose(d.loc[:, list(cyc.families)].sum(axis=1), 1)
+    assert d.loc["bega", "incumbent"] == "ALP" and "HOLLAND Michael" in set(cyc.ballot[cyc.ballot.district_id == "bega"].candidate)
+    assert d.loc["sydney", "incumbent"] == "OTH_IND" and d.loc["upper-hunter", "incumbent"] == "LIB_NAT"
+    assert B.load_polls(ROOT, 2023).date.max() < np.datetime64("2023-03-25")
+    r = json.loads((ROOT / "data/nsw/backtests/forecast_2023.json").read_text())
+    assert r["count_train_years"] == [2015, 2019]
+    assert sum(r["settings"]["as_was"]["seats_actual"].values()) == 93

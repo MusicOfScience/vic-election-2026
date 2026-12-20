@@ -1,12 +1,12 @@
 # NSW full-forecast backtest
 
-20 December 2026. Fold run: **2019**. The 2023 fold waits on notional 2019 results on the 2021 boundaries (see the end).
+20 December 2026. Folds: **2019** and **2023**.
 
 ```
-python3 model/scripts/nsw_backtest.py --years 2019
+python3 model/scripts/nsw_backtest.py --years 2019 2023
 ```
 
-Output: `data/nsw/backtests/forecast_2019.json`. Code: `model/src/elections_engine/jurisdictions/nsw/backtest.py`.
+Output: `data/nsw/backtests/forecast_<year>.json`. Code: `model/src/elections_engine/jurisdictions/nsw/backtest.py`.
 
 ## What the fold may use
 
@@ -48,6 +48,37 @@ Benchmark: "every seat stays with the party that held it" gets 95.7% of 2019 win
 3. **The seat calls are underconfident.** Favourites got 77% on average and won 90–92% of the time. The district and regional spread (VIC 2010–2018 here; the larger of NSW 2019 and VIC in 2027) is probably too wide for NSW. One fold is not enough to narrow it.
 4. **Crossbench seats are the weak spot.** Most misses are SFF and independent wins the 2015 base could not see: Barwon, Murray, Orange. The model also loses Lismore (Labor won from third) and Coogee.
 
-## 2023 fold: what it needs
+## 2023 fold
 
-The 2021 redistribution changed the boundaries, so the 2023 fold needs 2019 first preferences on the new districts. Antony Green's NSW Parliamentary Library paper on the 2021 final boundaries publishes exactly this for all 93 districts, but its PDF can't be downloaded from this environment. The web reader I can use cuts it off partway through Lismore.
+Same rules, run as of 24 March 2023.
+
+| Input | 2023 fold |
+|---|---|
+| Polls | 27 polls from 2019 to 24 March 2023 (`nsw_2023_polls.csv`). One Essential poll that printed only two-party preferred is left out. |
+| District prior | The 2019 result re-cut onto the 2021 boundaries: Antony Green, *2020/21 NSW Redistribution: Analysis of Final Electoral Boundaries*, NSW Parliamentary Research Service Background Paper 01/2021 (`data/nsw/history/notional_2019_on_2021_boundaries.csv`, parsed by `model/scripts/parse_nsw_notional_2019.py`). Every district's first preferences sum to its formal vote. The holder is the family with the most two-candidate votes. |
+| By-elections | Bega (Labor, 2022) changed party. The new member had not stood in 2019, so the by-election replaces the prior and ballot. |
+| Spatial spread | The larger of VIC 2010–2022 and NSW 2015→2019, as the 2027 run does. |
+| Personal vote, count | All defences and NSW counts before 2023 (ρ = 0.45; 2015 and 2019 counts, 2022 federal flows). |
+
+| | As it was | Statewide vote set to actual |
+|---|---|---|
+| Statewide error, pts (ALP / L/NP / GRN / OTH) | −0.3 / +0.2 / +0.7 / −0.7 | 0 |
+| Actual inside 80% range | all | all |
+| Seats, mean (ALP / L/NP / GRN / OTH) | 43.3 / 36.9 / 3.4 / 9.4 | 43.6 / 36.5 / 3.1 / 9.8 |
+| Actual seats | 45 / 36 / 3 / 9 | 45 / 36 / 3 / 9 |
+| Actual seats inside 80% range | all four | all four |
+| District winners right | 87.1% | 87.1% |
+| Mean probability given to the favourite | 79.8% | 79.5% |
+| Brier / log loss | 0.196 / 0.391 | 0.197 / 0.390 |
+| Final pair right / 2CP error | 82.8% / 5.1 pts | 83.9% / 5.0 pts |
+
+Benchmark: "every seat stays with its notional holder" gets 89.2%.
+
+Misses: new independents the 2019 base could not see (Wakehurst, Kiama, Wollondilly), Labor gains from the Coalition in marginal seats (Camden, Monaro, Parramatta, Riverstone, South Coast), and a few the model called wrongly the other way (Dubbo, Goulburn, Upper Hunter, Lismore).
+
+## Both folds together
+
+1. **Seat ranges are honest in both.** All eight party seat totals fell inside their 80% ranges.
+2. **Seat calls are underconfident in both.** Favourites were given 77% and 80% and won 90% and 87%. The district and regional spread is wider than NSW needs. Two folds point the same way, so narrowing it is worth considering before the final run. That would be a separate, tested change.
+3. **No systematic Labor polling error in NSW.** Labor was overstated by 3.1 points in 2019 but not in 2023 (−0.3). VIC 2026 (+2.8) is the other case. The current width (2.3 points) stays.
+4. **New independents are the blind spot.** Every fold misses independents who had not stood before. The model only sees candidates on the previous ballot until nominations are published.

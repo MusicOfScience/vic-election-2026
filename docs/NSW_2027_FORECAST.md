@@ -90,9 +90,9 @@ Workflow: `.github/workflows/nsw-weekly-forecast.yml`. Bookkeeping: `model/src/e
 ## Known weaknesses of this first run
 
 1. **One Nation has no NSW Assembly history at this size.** Its flows and exhaustion come from a few small 2015–2023 counts, and its geography comes from a 6% Council vote.
-2. **One full-forecast backtest fold.** NSW 2019 is in `docs/NSW_BACKTEST.md`: seat ranges honest, seat calls underconfident, Labor overstated by the polls. The 2023 fold waits on notional 2019 results on the 2021 boundaries.
+2. **Two full-forecast backtest folds.** NSW 2019 and 2023 are in `docs/NSW_BACKTEST.md`: seat ranges honest in both, seat calls underconfident in both, and new independents missed.
 3. **Ballot.** The ballot is assumed until nominations are published.
 
 ## Next
 
-- The 2023 backtest fold (needs notional 2019 results on the 2021 boundaries).
+- Test a narrower district spread on the 2019 and 2023 folds (seat calls are underconfident in both).
