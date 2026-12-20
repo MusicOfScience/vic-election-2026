@@ -75,6 +75,18 @@ In a seat held by an independent, the Ind/Other share follows only part of the s
   - The rest goes to the 2023 minor groups in their 2023 proportions, with Dirichlet noise.
 - **Chamber of 42.** This adds the 21 members elected in 2023 by the ticket they were elected on. Later changes of party are not tracked.
 
+## Weekly runs and the frozen final run
+
+Workflow: `.github/workflows/nsw-weekly-forecast.yml`. Bookkeeping: `model/src/elections_engine/jurisdictions/nsw/runs.py`.
+
+- **When.** Every Monday at 07:00 AEDT, with that day as the cutoff. It can also be started by hand.
+- **Only when something changed.** Each dated run records `inputs_sha256`, a hash of every file the forecast reads: the NSW and shared data, the engine code, `nsw.yml` and the VIC calibration file. If the hash matches the latest dated run, nothing is written. A new poll, a data fix or a model change triggers a run. Moving the cutoff alone does not, because it shifts the result by at most 0.1 points (tested: 19 and 28 December, same polls).
+- **Review.** A changed run goes up as a pull request titled "NSW 2027 weekly run (date)". Its description lists the polls added since the previous run and the change in each party's vote, seats and the majority chances. The NSW tests run in the workflow first, because a pull request opened by the workflow does not trigger the other checks.
+- **History.** `app/nsw/2027/history.generated.json` has one row per dated run and is rebuilt from the dated files every time. The page shows it as the run history table.
+- **Polls.** The workflow does not collect polls. New polls are added to `data/nsw/polls/nsw_2027_polls.csv` by pull request, and the next Monday run picks them up.
+- **Frozen final run.** On 12 March 2027 at 20:00 AEDT the workflow writes `data/nsw/forecast/2027/final/forecast.json` with 10,000 simulations and a `manifest.json` holding the SHA-256 of every input and of the output. It pushes the tag `nsw-2027-final`, whose time on GitHub is the record of the freeze, and opens a pull request. The script refuses a cutoff after 12 March and refuses a second freeze. Weekly runs stop once the freeze exists. The test suite re-hashes the manifest, so any later change to a frozen input fails the tests.
+- **Reproducibility.** Under the pinned versions in `model/constraints.txt`, re-running 19 December reproduces the committed file byte for byte, apart from the added hash.
+
 ## Known weaknesses of this first run
 
 1. **One Nation has no NSW Assembly history at this size.** Its flows and exhaustion come from a few small 2015–2023 counts, and its geography comes from a 6% Council vote.
@@ -83,5 +95,4 @@ In a seat held by an independent, the Ind/Other share follows only part of the s
 
 ## Next
 
-- A weekly run as polls arrive, and the frozen final run before 13 March 2027.
 - 2015 and 2019 polls for a full backtest.
