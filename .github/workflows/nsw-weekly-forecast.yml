@@ -1,0 +1,89 @@
+name: NSW 2027 weekly forecast
+
+# Every Monday at 07:00 AEDT: re-run the NSW 2027 forecast on the inputs committed to main.
+# When the inputs (polls, data or model code) have changed since the latest dated run, the
+# new run goes up as a pull request for review; when nothing changed, nothing is written.
+# On 12 March 2027 at 20:00 AEDT the frozen final run is written instead, tagged
+# nsw-2027-final, and raised as a pull request. The tag records the freeze time on GitHub.
+on:
+  schedule:
+    - cron: "0 20 * * 0"   # Sunday 20:00 UTC = Monday 07:00 AEDT
+    - cron: "0 9 12 3 *"   # 12 March 09:00 UTC = 20:00 AEDT (acts only in 2027)
+  workflow_dispatch:
+    inputs:
+      freeze:
+        description: Write the frozen final run (only on or before 12 March 2027)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: nsw-weekly-forecast
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -c model/constraints.txt -e './model[dev]'
+      - name: Decide the mode and cutoff
+        id: mode
+        shell: bash
+        run: |
+          cutoff="$(TZ=Australia/Melbourne date +%F)"
+          mode=weekly
+          if [[ "${{ github.event_name }}" == "schedule" && "${{ github.event.schedule }}" == "0 9 12 3 *" ]]; then
+            if [[ "$cutoff" != "2027-03-12" ]]; then echo "Freeze schedule fired outside 2027; nothing to do."; mode=none; else mode=freeze; fi
+          fi
+          if [[ "${{ inputs.freeze }}" == "true" ]]; then mode=freeze; fi
+          echo "cutoff=$cutoff" >> "$GITHUB_OUTPUT"
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Run the forecast
+        if: steps.mode.outputs.mode != 'none'
+        shell: bash
+        run: |
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            python model/scripts/nsw_forecast.py --cutoff "${{ steps.mode.outputs.cutoff }}" --freeze --sims 10000 --summary run-summary.md
+          else
+            python model/scripts/nsw_forecast.py --cutoff "${{ steps.mode.outputs.cutoff }}" --skip-if-unchanged --summary run-summary.md
+          fi
+      - name: Check for a new run
+        id: changed
+        shell: bash
+        run: |
+          if [[ -n "$(git status --porcelain -- data/nsw/forecast app/nsw/2027)" ]]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      # Pull requests opened with the workflow token do not trigger other workflows, so the NSW tests run here.
+      - name: Test
+        if: steps.changed.outputs.changed == 'true'
+        run: python -m pytest model/tests/test_nsw_*.py -q
+      - name: Open the pull request
+        if: steps.changed.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          cutoff="${{ steps.mode.outputs.cutoff }}"
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            branch="nsw-2027-final-run"; title="NSW 2027 frozen final run ($cutoff)"
+          else
+            branch="nsw-weekly/$cutoff"; title="NSW 2027 weekly run ($cutoff)"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A data/nsw/forecast app/nsw/2027
+          git commit -m "$title"
+          git push origin "$branch"
+          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
+            git tag -a nsw-2027-final -m "NSW 2027 frozen final run, cutoff $cutoff"
+            git push origin nsw-2027-final
+          fi
+          gh pr create --base main --head "$branch" --title "$title" --body-file run-summary.md
