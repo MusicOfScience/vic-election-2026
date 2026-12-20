@@ -143,7 +143,8 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20270313) -> dict
     council = {"seats_up": C.SEATS, "quota": "formal / 22", "chamber": 42, "families": lc_fam, "groups": lc_groups,
                "exhaustion": round(lc["exhaustion"], 3), "lc_la_ratios": {k: round(v, 3) for k, v in lc["ratios"].items()},
                "backtest": C.backtest(repo_root, lambda y: affinity_matrix(fitted_inputs(repo_root, y)["state"]))}
-    return {
+    expert = _expert_blend(repo_root, districts, fam)
+    out = {
         "election": "nsw-2027", "house": "Legislative Assembly", "seats": SEATS, "majority": MAJORITY,
         "cutoff": cutoff.isoformat(), "sims": sims, "seed": seed,
         "polls_used": len(cyc.polls), "latest_poll": cyc.polls.date.max().date().isoformat(),
@@ -176,3 +177,27 @@ def run(repo_root, cutoff: date, sims: int = 2000, seed: int = 20270313) -> dict
             "One Nation preference flows and exhaustion come from its few 2015-2023 NSW counts and are the least certain input.",
         ],
     }
+    if expert is not None:
+        out["expert"] = expert
+    return out
+
+
+def _expert_blend(repo_root, districts: list, fam: list) -> dict | None:
+    """When a NSW seat-level MRP has been added (data/nsw/expert/mrp.csv), blend it into each district's
+    win probabilities with the weight set on VIC 2026 (elections_engine.expert). The simulated seat
+    distribution is left as the model's own; the blend adds expected seats beside it."""
+    from ...expert import MRP_WEIGHT, PARTY_FAMILY, blend, mrp_matrix, nsw_mrp
+    m = nsw_mrp(repo_root)
+    if m is None:
+        return None
+    m = m.set_index("district_id")
+    rows = [x for x in districts if x["id"] in m.index]
+    P = np.array([[x["win"][f] for f in fam] for x in rows])
+    M = mrp_matrix([PARTY_FAMILY[m.loc[x["id"], "projected_party"]] for x in rows],
+                   np.array([m.loc[x["id"], "chance_pct"] / 100 for x in rows]), P, fam)
+    B = blend(P, M, MRP_WEIGHT)
+    for x, b in zip(rows, B):
+        x["win_blended"] = {f: round(float(v), 3) for f, v in zip(fam, b)}
+        x["mrp"] = {"projected": PARTY_FAMILY[m.loc[x["id"], "projected_party"]], "chance": float(m.loc[x["id"], "chance_pct"]) / 100}
+    return {"source": str(m.source.iloc[0]), "published": str(m.published.iloc[0]), "weight": MRP_WEIGHT,
+            "districts": len(rows), "expected_seats_blended": {f: round(float(B[:, j].sum()), 1) for j, f in enumerate(fam)}}
