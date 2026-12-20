@@ -4,7 +4,8 @@ Every fold uses only what existed before its polling day:
 
 * polls: the term's published voting-intention polls with fieldwork ending before polling day
   (the election-day exit poll is left out);
-* districts: the previous election's first preferences on the same boundaries, with incumbents
+* districts: the previous election's first preferences on the same boundaries (for 2023, the 2019 result re-cut
+  onto the 2021 boundaries in Antony Green's NSW Parliamentary Research Service paper), with incumbents
   updated for by-elections that changed party. Where the new member did not stand at the previous
   general election, the by-election's first preferences and field replace that district's prior
   and ballot (the 2027 forecast does the same for Kiama);
@@ -41,17 +42,30 @@ from .count_check import fitted_inputs
 from .cycles import _by_election_group, _district_frame, _fam
 from .forecast import POLL_ERROR_SD, personal_vote_retention
 
-POLLING_DAY = {2019: date(2019, 3, 23)}
-BASE_YEAR = {2019: 2015}
+POLLING_DAY = {2019: date(2019, 3, 23), 2023: date(2023, 3, 25)}
+# 2023 is on the 2021 boundaries, so its base is the 2019 result re-cut onto them (NOTIONAL_2019).
+BASE_YEAR = {2019: 2015, 2023: 2019}
+NOTIONAL_2019 = "history/notional_2019_on_2021_boundaries.csv"
+# Party labels as printed in the notional tables, mapped to engine groups (as parties.PARTY_GROUP does for NSWEC codes).
+NOTIONAL_PARTY_GROUP = {
+    "Liberal Party": "LIB", "National Party": "NAT", "Labor Party": "ALP", "Country Labor": "ALP", "Greens": "GRN",
+    "Pauline Hanson's One Nation": "ONP", "Shooters and Fishers Party": "RMIN", "Christian Democratic Party": "RMIN",
+    "Australian Conservatives": "RMIN", "Liberal Democratic Party": "RMIN", "Small Business Party": "RMIN",
+    "Australia First": "RMIN", "Animal Justice Party": "LMIN", "Keep Sydney Open": "LMIN", "Sustainable Australia": "LMIN",
+    "Flux": "LMIN", "Socialist Alliance": "VS", "Independent": "IND", "Others": "IND"}
 FAMILIES_4 = ("ALP", "LIB_NAT", "GRN", "OTH_IND")
 # Seats that changed party at a by-election during the term (List of NSW state by-elections), and the
 # file of their by-election first preferences. In both 2019 cases the new member had not stood in 2015.
-BY_ELECTION_INCUMBENT = {2019: {"orange": "OTH_IND", "wagga-wagga": "OTH_IND"}}
-BY_ELECTION_FILE = {2019: "history/by_elections_2015_2019.csv"}
+BY_ELECTION_INCUMBENT = {2019: {"orange": "OTH_IND", "wagga-wagga": "OTH_IND"}, 2023: {"bega": "ALP"}}
+BY_ELECTION_FILE = {2019: "history/by_elections_2015_2019.csv", 2023: "history/by_elections_2019_2023.csv"}
 # VIC staged-run fit trained on the VIC cycles held before the fold's polling day.
-VIC_SPATIAL = {2019: "model/data/engine_v2/staged_run/2022.json"}   # leave-2022-out fit = VIC 2010, 2014, 2018
+VIC_SPATIAL = {2019: "model/data/engine_v2/staged_run/2022.json",   # leave-2022-out fit = VIC 2010, 2014, 2018
+               2023: "model/data/engine_v2/staged_run/2026.json"}   # VIC 2010-2022, all before March 2023
+# Like the 2027 run, a fold takes the larger of the VIC spread and the NSW 2015 -> 2019 calibration where the
+# latter existed before polling day (2023 only).
+NSW_CALIBRATION = {2019: False, 2023: True}
 # Sitting-independent defences that happened after the fold's polling day.
-PERSONAL_VOTE_EXCLUDE = {2019: ("VIC2022", "NSW2019")}
+PERSONAL_VOTE_EXCLUDE = {2019: ("VIC2022", "NSW2019"), 2023: ()}
 HOUSE = {"YouGov-Galaxy": "Galaxy", "UComms-ReachTEL": "ReachTEL", "Fairfax-ReachTEL": "ReachTEL"}
 MIN_OTHER_SHARE = 0.03
 
@@ -60,6 +74,7 @@ def load_polls(repo_root, year: int, families=FAMILIES_4) -> pd.DataFrame:
     p = pd.read_csv(R.data_root(repo_root) / f"polls/nsw_{year}_polls.csv")
     p["date"] = pd.to_datetime(p.fieldwork_end)
     p = p[p.date < pd.Timestamp(POLLING_DAY[year])].copy()
+    p = p[p.loc[:, ["alp", "lnp", "grn"]].notna().all(axis=1)]   # a poll that printed only two-party preferred
     oth = p.oth.fillna(0) + (p.onp.fillna(0) if "ONP" not in families else 0)
     out = pd.DataFrame({"date": p.date, "pollster": p.pollster.map(lambda s: HOUSE.get(s, s)),
                         "n": p.sample_size.fillna(1000).astype(float),
@@ -80,6 +95,43 @@ def assumed_ballot(repo_root, base_year: int, families) -> pd.DataFrame:
             rows.append({"district_id": r.slug, "candidate": r.candidate, "group": r.group,
                          "family": fam if fam in families else "OTH_IND", "weight": max(float(r.share), 1e-3)})
     return pd.DataFrame(rows)
+
+
+def notional(repo_root) -> pd.DataFrame:
+    n = pd.read_csv(R.data_root(repo_root) / NOTIONAL_2019, keep_default_na=False)
+    n["group"] = n.party.map(lambda p: NOTIONAL_PARTY_GROUP.get(p, "IND" if p.endswith("(IND)") else None))
+    if n.group.isna().any():
+        raise KeyError(f"unmapped notional party labels: {sorted(n.party[n.group.isna()].unique())}")
+    n["share"] = n.first_preference_votes / n.formal_votes
+    return n
+
+
+def notional_frame(repo_root, families) -> pd.DataFrame:
+    """The 2019 result on the 2021 boundaries, as _district_frame gives an actual result. The holder is the
+    family with the most two-candidate votes (Liberal and National summed)."""
+    from .regions import region_of
+    n = notional(repo_root)
+    n["family"] = n.group.map(lambda g: FAMILY_OF.get(g, "OTH_IND")).where(lambda f: f.isin(families), "OTH_IND")
+    prim = n.pivot_table(index="slug", columns="family", values="share", aggfunc="sum").reindex(columns=list(families)).fillna(0.0)
+    tcp = pd.to_numeric(n.two_candidate_votes, errors="coerce").fillna(0)
+    holder = n.assign(tcp=tcp).groupby(["slug", "family"]).tcp.sum().unstack().idxmax(axis=1)
+    first = n.groupby("slug").first()
+    d = prim.reset_index().rename(columns={"slug": "district_id"})
+    d["district_name"] = d.district_id.map(first.district)
+    d["region_name"] = d.district_id.map(region_of)
+    d["enrolled_electors"] = d.district_id.map(first.enrolment).astype(float)
+    d["incumbent"] = d.district_id.map(holder)
+    return d
+
+
+def notional_ballot(repo_root, families) -> pd.DataFrame:
+    """The 2027 ballot rule applied to the notional result: each major party, and every other row with at least 3%."""
+    n = notional(repo_root)
+    keep = n.group.isin(["ALP", "LIB", "NAT", "GRN", "ONP"]) | (n.share >= MIN_OTHER_SHARE)
+    n = n[keep]
+    fam = n.group.map(lambda g: FAMILY_OF.get(g, "OTH_IND")).where(lambda f: f.isin(families), "OTH_IND")
+    return pd.DataFrame({"district_id": n.slug, "candidate": n.party, "group": n.group, "family": fam,
+                         "weight": n.share.clip(lower=1e-3)}).reset_index(drop=True)
 
 
 def outcome(repo_root, year: int, families) -> dict:
@@ -107,8 +159,10 @@ def by_election_results(repo_root, year: int) -> pd.DataFrame:
 
 def load_fold(repo_root, year: int) -> Cycle:
     fam = FAMILIES_4
-    d = _district_frame(repo_root, BASE_YEAR[year], fam)
-    ballot = assumed_ballot(repo_root, BASE_YEAR[year], fam)
+    if year == 2023:
+        d, ballot = notional_frame(repo_root, fam), notional_ballot(repo_root, fam)
+    else:
+        d, ballot = _district_frame(repo_root, BASE_YEAR[year], fam), assumed_ballot(repo_root, BASE_YEAR[year], fam)
     be = by_election_results(repo_root, year)
     for slug, f in BY_ELECTION_INCUMBENT[year].items():
         d.loc[d.district_id == slug, "incumbent"] = f
@@ -128,6 +182,14 @@ def load_fold(repo_root, year: int) -> Cycle:
 
 def config(repo_root, year: int, families=FAMILIES_4) -> dict:
     vic = json.loads((Path(repo_root) / VIC_SPATIAL[year]).read_text())["spatial_fit"]
+    if NSW_CALIBRATION[year]:
+        from ...calibrate import fit_spatial, residuals
+        from .cycles import load_calibration_cycle_2019
+        c19 = load_calibration_cycle_2019(repo_root)
+        nsw = fit_spatial([residuals(c19, {})], c19.families)
+        vic = {"incumbency": vic["incumbency"],
+               "region_sd": {f: max(nsw["region_sd"][f], vic["region_sd"][f]) for f in families},
+               "district_sd": {f: max(nsw["district_sd"][f], vic["district_sd"][f]) for f in families}}
     rho = personal_vote_retention(repo_root, exclude=PERSONAL_VOTE_EXCLUDE[year])
     return {"poll": {"mode": "v2", "half_life": 21, "trend": True, "trend_damping": 0.5,
                      "error_sd": {f: POLL_ERROR_SD[f] for f in families}, "rho_alp_coalition": -0.5},

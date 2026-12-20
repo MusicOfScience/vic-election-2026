@@ -117,3 +117,8 @@ Checks: group totals equal formal votes; quota equals formal/22 + 1 and the prin
 
 - `polls/nsw_2019_polls.csv`: the voting-intention table on Wikipedia's "2019 New South Wales state election" page, read from an October 2023 Kiwix copy, because the live page's table could not be fetched. Thirty polls from April 2015 to 22 March 2019. The final-week polls sum to 99–101 and the 22 March Newspoll matches the row on the 2023 election page. Some 2016–2018 ReachTEL and Galaxy rows print primaries that sum to 92–108; their notes say so, and the loader rescales every row to 100.
 - `history/by_elections_2015_2019.csv`: first preferences of the two by-elections that changed party (Orange 2016, Wagga Wagga 2018), from The Tally Room's 2019 seat guides. Both add up to the printed percentages.
+
+## 2019 notional results on the 2021 boundaries (2023 backtest, 20 December 2026)
+
+- `history/notional_2019_on_2021_boundaries.csv`: the "Redistributed Totals" table of every district in Antony Green, *2020/21 NSW Redistribution: Analysis of Final Electoral Boundaries* (NSW Parliamentary Research Service, Background Paper 01/2021). Parsed from the PDF's text by `model/scripts/parse_nsw_notional_2019.py`; the PDF (SHA-256 `1c51528c801cea718e7aee76841629c58bf6f14a094498ecd9e344188adc06db`) is not stored here. Each district's first preferences sum to its formal vote, and the 93 names match NSWEC 2023.
+- `history/by_elections_2019_2023.csv`: the 2022 Bega by-election first preferences (the one party change of the term), from The Tally Room's 2023 Bega guide. They add up to the printed percentages.

@@ -1,0 +1,635 @@
+district,slug,party,first_preference_votes,first_preference_pct,two_candidate_votes,formal_votes,enrolment
+Albury,albury,Liberal Party,26504,56.6,27705,46800,56925
+Albury,albury,Country Labor,11647,24.9,14359,46800,56925
+Albury,albury,Greens,4385,9.4,,46800,56925
+Albury,albury,Keep Sydney Open,991,2.1,,46800,56925
+Albury,albury,Sustainable Australia,3273,7.0,,46800,56925
+Auburn,auburn,Liberal Party,14413,31.2,15421,46207,58455
+Auburn,auburn,Labor Party,25023,54.2,27114,46207,58455
+Auburn,auburn,Greens,3179,6.9,,46207,58455
+Auburn,auburn,Keep Sydney Open,849,1.8,,46207,58455
+Auburn,auburn,Independent,2743,5.9,,46207,58455
+Badgerys Creek,badgerys-creek,Liberal Party,25346,54.1,25961,46861,55146
+Badgerys Creek,badgerys-creek,Labor Party,16113,34.4,17498,46861,55146
+Badgerys Creek,badgerys-creek,Greens,2288,4.9,,46861,55146
+Badgerys Creek,badgerys-creek,Pauline Hanson's One Nation,1112,2.4,,46861,55146
+Badgerys Creek,badgerys-creek,Keep Sydney Open,203,0.4,,46861,55146
+Badgerys Creek,badgerys-creek,Sustainable Australia,1452,3.1,,46861,55146
+Badgerys Creek,badgerys-creek,Independent,347,0.7,,46861,55146
+Ballina,ballina,National Party,18218,37.4,19479,48676,57399
+Ballina,ballina,Country Labor,12169,25.0,,48676,57399
+Ballina,ballina,Greens,15174,31.2,23673,48676,57399
+Ballina,ballina,Animal Justice Party,1211,2.5,,48676,57399
+Ballina,ballina,Keep Sydney Open,814,1.7,,48676,57399
+Ballina,ballina,Sustainable Australia,1090,2.2,,48676,57399
+Balmain,balmain,Liberal Party,9875,20.0,,49299,57805
+Balmain,balmain,Labor Party,14227,28.9,16037,49299,57805
+Balmain,balmain,Greens,21065,42.7,24074,49299,57805
+Balmain,balmain,Animal Justice Party,1103,2.2,,49299,57805
+Balmain,balmain,Keep Sydney Open,2268,4.6,,49299,57805
+Balmain,balmain,Sustainable Australia,761,1.5,,49299,57805
+Bankstown,bankstown,Liberal Party,10941,24.0,12234,45544,56825
+Bankstown,bankstown,Labor Party,27420,60.2,29177,45544,56825
+Bankstown,bankstown,Greens,2072,4.5,,45544,56825
+Bankstown,bankstown,Animal Justice Party,550,1.2,,45544,56825
+Bankstown,bankstown,Christian Democratic Party,2483,5.5,,45544,56825
+Bankstown,bankstown,Keep Sydney Open,680,1.5,,45544,56825
+Bankstown,bankstown,Independent,1398,3.1,,45544,56825
+Barwon,barwon,National Party,14027,30.4,15258,46174,54093
+Barwon,barwon,Country Labor,9661,20.9,,46174,54093
+Barwon,barwon,Greens,1395,3.0,,46174,54093
+Barwon,barwon,Shooters and Fishers Party,15218,33.0,19901,46174,54093
+Barwon,barwon,Animal Justice Party,558,1.2,,46174,54093
+Barwon,barwon,Sustainable Australia,444,1.0,,46174,54093
+Barwon,barwon,Liberal Democratic Party,1571,3.4,,46174,54093
+Barwon,barwon,Independent,3300,7.1,,46174,54093
+Bathurst,bathurst,National Party,28041,55.1,30143,50868,57279
+Bathurst,bathurst,Country Labor,10448,20.5,14253,50868,57279
+Bathurst,bathurst,Greens,2817,5.5,,50868,57279
+Bathurst,bathurst,Shooters and Fishers Party,7505,14.8,,50868,57279
+Bathurst,bathurst,Keep Sydney Open,735,1.4,,50868,57279
+Bathurst,bathurst,Sustainable Australia,1318,2.6,,50868,57279
+Bathurst,bathurst,Others,4,0.0,,50868,57279
+Bega,bega,Liberal Party,24796,48.9,26210,50701,58444
+Bega,bega,Country Labor,15508,30.6,19830,50701,58444
+Bega,bega,Greens,4945,9.8,,50701,58444
+Bega,bega,Shooters and Fishers Party,3275,6.5,,50701,58444
+Bega,bega,Animal Justice Party,1371,2.7,,50701,58444
+Bega,bega,Australian Conservatives,806,1.6,,50701,58444
+Blacktown,blacktown,Liberal Party,13046,26.4,14658,49373,57447
+Blacktown,blacktown,Labor Party,27017,54.7,29310,49373,57447
+Blacktown,blacktown,Greens,3090,6.3,,49373,57447
+Blacktown,blacktown,Pauline Hanson's One Nation,2771,5.6,,49373,57447
+Blacktown,blacktown,Animal Justice Party,82,0.2,,49373,57447
+Blacktown,blacktown,Christian Democratic Party,3076,6.2,,49373,57447
+Blacktown,blacktown,Australian Conservatives,200,0.4,,49373,57447
+Blacktown,blacktown,Independent,91,0.2,,49373,57447
+Blue Mountains,blue-mountains,Liberal Party,15786,29.5,17543,53474,58984
+Blue Mountains,blue-mountains,Labor Party,24448,45.7,30618,53474,58984
+Blue Mountains,blue-mountains,Greens,6457,12.1,,53474,58984
+Blue Mountains,blue-mountains,Shooters and Fishers Party,53,0.1,,53474,58984
+Blue Mountains,blue-mountains,Pauline Hanson's One Nation,125,0.2,,53474,58984
+Blue Mountains,blue-mountains,Animal Justice Party,2083,3.9,,53474,58984
+Blue Mountains,blue-mountains,Christian Democratic Party,1925,3.6,,53474,58984
+Blue Mountains,blue-mountains,Keep Sydney Open,941,1.8,,53474,58984
+Blue Mountains,blue-mountains,Sustainable Australia,1551,2.9,,53474,58984
+Blue Mountains,blue-mountains,Independent,105,0.2,,53474,58984
+Cabramatta,cabramatta,Liberal Party,11194,21.0,5680,53306,60997
+Cabramatta,cabramatta,Labor Party,25890,48.6,27608,53306,60997
+Cabramatta,cabramatta,Greens,2779,5.2,,53306,60997
+Cabramatta,cabramatta,Animal Justice Party,284,0.5,,53306,60997
+Cabramatta,cabramatta,Christian Democratic Party,152,0.3,,53306,60997
+Cabramatta,cabramatta,Sustainable Australia,84,0.2,,53306,60997
+Cabramatta,cabramatta,Dai Le (IND),12923,24.2,12574,53306,60997
+Camden,camden,Liberal Party,19556,42.1,21639,46492,55526
+Camden,camden,Labor Party,13647,29.4,16098,46492,55526
+Camden,camden,Greens,1889,4.1,,46492,55526
+Camden,camden,Pauline Hanson's One Nation,6216,13.4,,46492,55526
+Camden,camden,Keep Sydney Open,1120,2.4,,46492,55526
+Camden,camden,Sustainable Australia,564,1.2,,46492,55526
+Camden,camden,Independent,3500,7.5,,46492,55526
+Campbelltown,campbelltown,Liberal Party,12504,26.8,13797,46665,55901
+Campbelltown,campbelltown,Labor Party,24168,51.8,26332,46665,55901
+Campbelltown,campbelltown,Greens,2407,5.2,,46665,55901
+Campbelltown,campbelltown,Animal Justice Party,1764,3.8,,46665,55901
+Campbelltown,campbelltown,Christian Democratic Party,1859,4.0,,46665,55901
+Campbelltown,campbelltown,Keep Sydney Open,1684,3.6,,46665,55901
+Campbelltown,campbelltown,Sustainable Australia,1024,2.2,,46665,55901
+Campbelltown,campbelltown,Others,462,1.0,,46665,55901
+Campbelltown,campbelltown,Independent,793,1.7,826,46665,55901
+Canterbury,canterbury,Liberal Party,14134,29.7,15230,47539,57449
+Canterbury,canterbury,Labor Party,25501,53.6,28602,47539,57449
+Canterbury,canterbury,Greens,5340,11.2,,47539,57449
+Canterbury,canterbury,Animal Justice Party,99,0.2,,47539,57449
+Canterbury,canterbury,Christian Democratic Party,2357,5.0,,47539,57449
+Canterbury,canterbury,Keep Sydney Open,108,0.2,,47539,57449
+Castle Hill,castle-hill,Liberal Party,34896,64.1,36390,54428,60570
+Castle Hill,castle-hill,Labor Party,10913,20.0,13882,54428,60570
+Castle Hill,castle-hill,Greens,4616,8.5,,54428,60570
+Castle Hill,castle-hill,Shooters and Fishers Party,102,0.2,,54428,60570
+Castle Hill,castle-hill,Animal Justice Party,900,1.7,,54428,60570
+Castle Hill,castle-hill,Christian Democratic Party,994,1.8,,54428,60570
+Castle Hill,castle-hill,Keep Sydney Open,139,0.3,,54428,60570
+Castle Hill,castle-hill,Sustainable Australia,1728,3.2,,54428,60570
+Castle Hill,castle-hill,Independent,140,0.3,,54428,60570
+Cessnock,cessnock,National Party,11356,23.9,12582,47456,56705
+Cessnock,cessnock,Country Labor,26003,54.8,28983,47456,56705
+Cessnock,cessnock,Greens,3839,8.1,,47456,56705
+Cessnock,cessnock,Animal Justice Party,3772,7.9,,47456,56705
+Cessnock,cessnock,Sustainable Australia,2486,5.2,,47456,56705
+Charlestown,charlestown,Liberal Party,16778,31.6,17811,53058,59852
+Charlestown,charlestown,Labor Party,26378,49.7,30483,53058,59852
+Charlestown,charlestown,Greens,5939,11.2,,53058,59852
+Charlestown,charlestown,Animal Justice Party,2648,5.0,,53058,59852
+Charlestown,charlestown,Others,1315,2.5,,53058,59852
+Clarence,clarence,National Party,22977,46.5,25998,49386,57016
+Clarence,clarence,Country Labor,10350,21.0,14336,49386,57016
+Clarence,clarence,Greens,3922,7.9,,49386,57016
+Clarence,clarence,Shooters and Fishers Party,8308,16.8,,49386,57016
+Clarence,clarence,Sustainable Australia,789,1.6,,49386,57016
+Clarence,clarence,Independent,3040,6.2,,49386,57016
+Coffs Harbour,coffs-harbour,National Party,20268,42.8,22375,47333,55449
+Coffs Harbour,coffs-harbour,Country Labor,8371,17.7,,47333,55449
+Coffs Harbour,coffs-harbour,Greens,3090,6.5,,47333,55449
+Coffs Harbour,coffs-harbour,Shooters and Fishers Party,3405,7.2,,47333,55449
+Coffs Harbour,coffs-harbour,Animal Justice Party,1278,2.7,,47333,55449
+Coffs Harbour,coffs-harbour,Liberal Democratic Party,1542,3.3,,47333,55449
+Coffs Harbour,coffs-harbour,Sally Townley (IND),9379,19.8,14730,47333,55449
+Coogee,coogee,Liberal Party,19663,40.4,20963,48618,58116
+Coogee,coogee,Labor Party,16762,34.5,22940,48618,58116
+Coogee,coogee,Greens,7275,15.0,,48618,58116
+Coogee,coogee,Shooters and Fishers Party,426,0.9,,48618,58116
+Coogee,coogee,Animal Justice Party,904,1.9,,48618,58116
+Coogee,coogee,Keep Sydney Open,2484,5.1,,48618,58116
+Coogee,coogee,Sustainable Australia,639,1.3,,48618,58116
+Coogee,coogee,Small Business Party,465,1.0,,48618,58116
+Cootamundra,cootamundra,Liberal Party,920,1.9,1018,49344,55020
+Cootamundra,cootamundra,National Party,30206,61.2,32504,49344,55020
+Cootamundra,cootamundra,Country Labor,7750,15.7,10241,49344,55020
+Cootamundra,cootamundra,Greens,1430,2.9,,49344,55020
+Cootamundra,cootamundra,Shooters and Fishers Party,7711,15.6,,49344,55020
+Cootamundra,cootamundra,Sustainable Australia,660,1.3,,49344,55020
+Cootamundra,cootamundra,Australia First,453,0.9,,49344,55020
+Cootamundra,cootamundra,Others,214,0.5,,49344,55020
+Cronulla,cronulla,Liberal Party,32484,63.5,33349,51141,57511
+Cronulla,cronulla,Labor Party,11866,23.2,14556,51141,57511
+Cronulla,cronulla,Greens,3789,7.4,,51141,57511
+Cronulla,cronulla,Keep Sydney Open,1738,3.4,,51141,57511
+Cronulla,cronulla,Sustainable Australia,1264,2.5,,51141,57511
+Davidson,davidson,Liberal Party,34510,64.5,36124,53540,60040
+Davidson,davidson,Labor Party,7568,14.1,,53540,60040
+Davidson,davidson,Greens,7214,13.5,12070,53540,60040
+Davidson,davidson,Keep Sydney Open,2022,3.8,,53540,60040
+Davidson,davidson,Sustainable Australia,1984,3.7,,53540,60040
+Davidson,davidson,Liberal Democratic Party,242,0.5,,53540,60040
+Drummoyne,drummoyne,Liberal Party,29062,57.5,30100,50554,57650
+Drummoyne,drummoyne,Labor Party,13433,26.6,17192,50554,57650
+Drummoyne,drummoyne,Greens,4748,9.4,,50554,57650
+Drummoyne,drummoyne,Animal Justice Party,1352,2.7,,50554,57650
+Drummoyne,drummoyne,Keep Sydney Open,1883,3.7,,50554,57650
+Drummoyne,drummoyne,Australian Conservatives,76,0.2,,50554,57650
+Dubbo,dubbo,National Party,18193,37.4,19999,48662,56536
+Dubbo,dubbo,Country Labor,7200,14.8,,48662,56536
+Dubbo,dubbo,Greens,1787,3.7,,48662,56536
+Dubbo,dubbo,Matthew Dickerson (IND),13771,28.3,18408,48662,56536
+Dubbo,dubbo,Shooters and Fishers Party,6681,13.7,,48662,56536
+Dubbo,dubbo,Australian Conservatives,681,1.4,,48662,56536
+Dubbo,dubbo,Flux,314,0.6,,48662,56536
+Dubbo,dubbo,Others,35,0.1,,48662,56536
+East Hills,east-hills,Liberal Party,20738,41.6,22495,49878,58874
+East Hills,east-hills,Labor Party,20304,40.7,22444,49878,58874
+East Hills,east-hills,Greens,2447,4.9,,49878,58874
+East Hills,east-hills,Animal Justice Party,932,1.9,,49878,58874
+East Hills,east-hills,Christian Democratic Party,2159,4.3,,49878,58874
+East Hills,east-hills,Keep Sydney Open,1773,3.6,,49878,58874
+East Hills,east-hills,Independent,1525,3.1,,49878,58874
+Epping,epping,Liberal Party,28177,54.3,29430,51875,57900
+Epping,epping,Labor Party,14758,28.4,18590,51875,57900
+Epping,epping,Greens,5132,9.9,,51875,57900
+Epping,epping,Keep Sydney Open,1108,2.1,,51875,57900
+Epping,epping,Others,1127,2.2,,51875,57900
+Epping,epping,Independent,1573,3.0,,51875,57900
+Fairfield,fairfield,Liberal Party,12862,26.9,14321,47781,57900
+Fairfield,fairfield,Labor Party,27190,56.9,28859,47781,57900
+Fairfield,fairfield,Greens,3426,7.2,,47781,57900
+Fairfield,fairfield,Christian Democratic Party,3593,7.5,,47781,57900
+Fairfield,fairfield,Independent,710,1.5,,47781,57900
+Gosford,gosford,Liberal Party,17696,36.2,18863,48940,57028
+Gosford,gosford,Labor Party,21585,44.1,25140,48940,57028
+Gosford,gosford,Greens,4447,9.1,,48940,57028
+Gosford,gosford,Shooters and Fishers Party,2307,4.7,,48940,57028
+Gosford,gosford,Animal Justice Party,1678,3.4,,48940,57028
+Gosford,gosford,Sustainable Australia,1213,2.5,,48940,57028
+Gosford,gosford,Australian Conservatives,14,0.0,,48940,57028
+Goulburn,goulburn,Liberal Party,19025,38.7,21326,49160,56128
+Goulburn,goulburn,Country Labor,14916,30.3,18845,49160,56128
+Goulburn,goulburn,Greens,4057,8.3,,49160,56128
+Goulburn,goulburn,Shooters and Fishers Party,4576,9.3,,49160,56128
+Goulburn,goulburn,Pauline Hanson's One Nation,4548,9.3,,49160,56128
+Goulburn,goulburn,Animal Justice Party,1228,2.5,,49160,56128
+Goulburn,goulburn,Liberal Democratic Party,810,1.6,,49160,56128
+Granville,granville,Liberal Party,17260,35.5,18242,48629,59438
+Granville,granville,Labor Party,25055,51.5,26753,48629,59438
+Granville,granville,Greens,2024,4.2,,48629,59438
+Granville,granville,Animal Justice Party,524,1.1,,48629,59438
+Granville,granville,Christian Democratic Party,1864,3.8,,48629,59438
+Granville,granville,Others,1902,3.9,,48629,59438
+Hawkesbury,hawkesbury,Liberal Party,23729,50.6,25508,46905,54759
+Hawkesbury,hawkesbury,Labor Party,9281,19.8,12813,46905,54759
+Hawkesbury,hawkesbury,Greens,2957,6.3,,46905,54759
+Hawkesbury,hawkesbury,Shooters and Fishers Party,4224,9.0,,46905,54759
+Hawkesbury,hawkesbury,Animal Justice Party,1295,2.8,,46905,54759
+Hawkesbury,hawkesbury,Keep Sydney Open,731,1.6,,46905,54759
+Hawkesbury,hawkesbury,Sustainable Australia,1183,2.5,,46905,54759
+Hawkesbury,hawkesbury,Independent,3505,7.5,,46905,54759
+Heathcote,heathcote,Liberal Party,21951,42.3,23144,51852,57540
+Heathcote,heathcote,Labor Party,19704,38.0,24756,51852,57540
+Heathcote,heathcote,Greens,6573,12.7,,51852,57540
+Heathcote,heathcote,Shooters and Fishers Party,1583,3.1,,51852,57540
+Heathcote,heathcote,Animal Justice Party,1516,2.9,,51852,57540
+Heathcote,heathcote,Others,525,1.0,,51852,57540
+Heffron,heffron,Liberal Party,11674,27.8,12807,41999,51784
+Heffron,heffron,Labor Party,17790,42.4,24154,41999,51784
+Heffron,heffron,Greens,7480,17.8,349,41999,51784
+Heffron,heffron,Animal Justice Party,1360,3.2,,41999,51784
+Heffron,heffron,Keep Sydney Open,3658,8.7,,41999,51784
+Heffron,heffron,Others,37,0.1,,41999,51784
+Holsworthy,holsworthy,Liberal Party,22586,47.1,24013,47973,56113
+Holsworthy,holsworthy,Labor Party,16872,35.2,18851,47973,56113
+Holsworthy,holsworthy,Greens,2220,4.6,,47973,56113
+Holsworthy,holsworthy,Pauline Hanson's One Nation,3369,7.0,,47973,56113
+Holsworthy,holsworthy,Animal Justice Party,1716,3.6,,47973,56113
+Holsworthy,holsworthy,Others,1210,2.5,,47973,56113
+Hornsby,hornsby,Liberal Party,29541,54.9,31783,53824,60113
+Hornsby,hornsby,Labor Party,11156,20.7,15759,53824,60113
+Hornsby,hornsby,Greens,5911,11.0,,53824,60113
+Hornsby,hornsby,Pauline Hanson's One Nation,1838,3.4,,53824,60113
+Hornsby,hornsby,Keep Sydney Open,1260,2.3,,53824,60113
+Hornsby,hornsby,Independent,2812,5.2,,53824,60113
+Hornsby,hornsby,Others,1306,2.4,,53824,60113
+Keira,keira,Liberal Party,13751,27.6,14625,49868,56289
+Keira,keira,Labor Party,26712,53.6,31343,49868,56289
+Keira,keira,Greens,6407,12.8,,49868,56289
+Keira,keira,Animal Justice Party,339,0.7,,49868,56289
+Keira,keira,Keep Sydney Open,182,0.4,,49868,56289
+Keira,keira,Sustainable Australia,2034,4.1,,49868,56289
+Keira,keira,Independent,443,0.9,,49868,56289
+Kellyville,kellyville,Liberal Party,30209,66.5,31115,45431,52891
+Kellyville,kellyville,Labor Party,9803,21.6,11469,45431,52891
+Kellyville,kellyville,Greens,3068,6.8,,45431,52891
+Kellyville,kellyville,Animal Justice Party,434,1.0,,45431,52891
+Kellyville,kellyville,Christian Democratic Party,532,1.2,,45431,52891
+Kellyville,kellyville,Sustainable Australia,1385,3.0,,45431,52891
+Kiama,kiama,Liberal Party,26230,53.6,28016,48946,56298
+Kiama,kiama,Country Labor,13803,28.2,17167,48946,56298
+Kiama,kiama,Greens,5815,11.9,,48946,56298
+Kiama,kiama,Christian Democratic Party,1671,3.4,,48946,56298
+Kiama,kiama,Sustainable Australia,1427,2.9,,48946,56298
+Kogarah,kogarah,Liberal Party,21711,43.6,22711,49817,58635
+Kogarah,kogarah,Labor Party,20407,41.0,22833,49817,58635
+Kogarah,kogarah,Greens,3195,6.4,,49817,58635
+Kogarah,kogarah,Pauline Hanson's One Nation,2937,5.9,,49817,58635
+Kogarah,kogarah,Keep Sydney Open,1465,2.9,,49817,58635
+Kogarah,kogarah,Others,102,0.2,,49817,58635
+Lake Macquarie,lake-macquarie,Liberal Party,7374,15.6,,47364,55592
+Lake Macquarie,lake-macquarie,Labor Party,9774,20.6,10971,47364,55592
+Lake Macquarie,lake-macquarie,Greens,2315,4.9,,47364,55592
+Lake Macquarie,lake-macquarie,Animal Justice Party,1368,2.9,,47364,55592
+Lake Macquarie,lake-macquarie,Sustainable Australia,734,1.5,,47364,55592
+Lake Macquarie,lake-macquarie,Independent,25799,54.5,29973,47364,55592
+Lane Cove,lane-cove,Liberal Party,25920,52.2,28465,49618,56905
+Lane Cove,lane-cove,Labor Party,9979,20.1,15562,49618,56905
+Lane Cove,lane-cove,Greens,5188,10.5,,49618,56905
+Lane Cove,lane-cove,Keep Sydney Open,1757,3.5,,49618,56905
+Lane Cove,lane-cove,Sustainable Australia,967,1.9,,49618,56905
+Lane Cove,lane-cove,Independent,5743,11.6,,49618,56905
+Lane Cove,lane-cove,Others,64,0.1,,49618,56905
+Leppington,leppington,Liberal Party,16863,40.1,17967,42045,51604
+Leppington,leppington,Labor Party,17513,41.7,19053,42045,51604
+Leppington,leppington,Greens,1860,4.4,,42045,51604
+Leppington,leppington,Pauline Hanson's One Nation,1414,3.4,,42045,51604
+Leppington,leppington,Keep Sydney Open,1100,2.6,,42045,51604
+Leppington,leppington,Others,1384,3.3,,42045,51604
+Leppington,leppington,Independent,1911,4.5,,42045,51604
+Lismore,lismore,National Party,19372,39.1,20989,49560,57928
+Lismore,lismore,Country Labor,12594,25.4,21843,49560,57928
+Lismore,lismore,Greens,12463,25.1,1022,49560,57928
+Lismore,lismore,Animal Justice Party,1230,2.5,,49560,57928
+Lismore,lismore,Keep Sydney Open,39,0.1,,49560,57928
+Lismore,lismore,Sustainable Australia,770,1.6,,49560,57928
+Lismore,lismore,Australian Conservatives,564,1.1,,49560,57928
+Lismore,lismore,Independent,2528,5.1,,49560,57928
+Liverpool,liverpool,Liberal Party,12557,26.4,13691,47635,58534
+Liverpool,liverpool,Labor Party,26245,55.1,28279,47635,58534
+Liverpool,liverpool,Greens,2592,5.4,,47635,58534
+Liverpool,liverpool,Keep Sydney Open,834,1.8,,47635,58534
+Liverpool,liverpool,Sustainable Australia,154,0.3,,47635,58534
+Liverpool,liverpool,Australian Conservatives,789,1.7,,47635,58534
+Liverpool,liverpool,Dai Le (IND),4464,9.4,,47635,58534
+Londonderry,londonderry,Liberal Party,16887,41.4,17716,40797,51607
+Londonderry,londonderry,Labor Party,18868,46.2,19995,40797,51607
+Londonderry,londonderry,Greens,1880,4.6,,40797,51607
+Londonderry,londonderry,Christian Democratic Party,1456,3.6,,40797,51607
+Londonderry,londonderry,Sustainable Australia,1523,3.7,,40797,51607
+Londonderry,londonderry,Others,183,0.4,,40797,51607
+Macquarie Fields,macquarie-fields,Liberal Party,12840,28.6,13880,44962,54387
+Macquarie Fields,macquarie-fields,Labor Party,24009,53.4,25661,44962,54387
+Macquarie Fields,macquarie-fields,Greens,1899,4.2,,44962,54387
+Macquarie Fields,macquarie-fields,Pauline Hanson's One Nation,276,0.6,,44962,54387
+Macquarie Fields,macquarie-fields,Animal Justice Party,107,0.2,,44962,54387
+Macquarie Fields,macquarie-fields,Keep Sydney Open,1841,4.1,,44962,54387
+Macquarie Fields,macquarie-fields,Liberal Democratic Party,36,0.1,,44962,54387
+Macquarie Fields,macquarie-fields,Independent,3954,8.8,,44962,54387
+Maitland,maitland,Liberal Party,11985,25.3,13491,47298,55130
+Maitland,maitland,Country Labor,21409,45.3,24770,47298,55130
+Maitland,maitland,Greens,2878,6.1,,47298,55130
+Maitland,maitland,Shooters and Fishers Party,2631,5.6,,47298,55130
+Maitland,maitland,Pauline Hanson's One Nation,5324,11.3,,47298,55130
+Maitland,maitland,Animal Justice Party,1361,2.9,,47298,55130
+Maitland,maitland,Keep Sydney Open,965,2.0,,47298,55130
+Maitland,maitland,Sustainable Australia,745,1.6,,47298,55130
+Manly,manly,Liberal Party,27484,52.6,28814,52295,59860
+Manly,manly,Labor Party,9537,18.2,,52295,59860
+Manly,manly,Greens,9623,18.4,16866,52295,59860
+Manly,manly,Animal Justice Party,1276,2.4,,52295,59860
+Manly,manly,Keep Sydney Open,2646,5.1,,52295,59860
+Manly,manly,Sustainable Australia,1605,3.1,,52295,59860
+Manly,manly,Independent,124,0.2,,52295,59860
+Maroubra,maroubra,Liberal Party,15680,32.0,17432,49043,57793
+Maroubra,maroubra,Labor Party,20525,41.9,24363,49043,57793
+Maroubra,maroubra,Greens,3587,7.3,,49043,57793
+Maroubra,maroubra,Keep Sydney Open,1264,2.6,,49043,57793
+Maroubra,maroubra,Sustainable Australia,934,1.9,,49043,57793
+Maroubra,maroubra,Australian Conservatives,532,1.1,,49043,57793
+Maroubra,maroubra,Independent,6521,13.2,,49043,57793
+Miranda,miranda,Liberal Party,27334,54.2,29257,50406,57679
+Miranda,miranda,Labor Party,13718,27.2,16160,50406,57679
+Miranda,miranda,Greens,3394,6.7,,50406,57679
+Miranda,miranda,Shooters and Fishers Party,128,0.3,,50406,57679
+Miranda,miranda,Pauline Hanson's One Nation,3220,6.4,,50406,57679
+Miranda,miranda,Animal Justice Party,167,0.3,,50406,57679
+Miranda,miranda,Christian Democratic Party,1463,2.9,,50406,57679
+Miranda,miranda,Sustainable Australia,982,1.9,,50406,57679
+Monaro,monaro,National Party,25868,52.3,27723,49448,57772
+Monaro,monaro,Country Labor,13431,27.2,17276,49448,57772
+Monaro,monaro,Greens,3913,7.9,,49448,57772
+Monaro,monaro,Shooters and Fishers Party,3848,7.8,,49448,57772
+Monaro,monaro,Animal Justice Party,1159,2.3,,49448,57772
+Monaro,monaro,Independent,1229,2.5,,49448,57772
+Mount Druitt,mount-druitt,Liberal Party,12715,26.2,13945,48598,60779
+Mount Druitt,mount-druitt,Labor Party,28649,59.0,30404,48598,60779
+Mount Druitt,mount-druitt,Greens,3256,6.7,,48598,60779
+Mount Druitt,mount-druitt,Christian Democratic Party,2298,4.7,,48598,60779
+Mount Druitt,mount-druitt,Sustainable Australia,361,0.7,,48598,60779
+Mount Druitt,mount-druitt,Australian Conservatives,1319,2.7,,48598,60779
+Murray,murray,Liberal Party,538,1.1,,48065,56747
+Murray,murray,National Party,16636,34.6,18597,48065,56747
+Murray,murray,Country Labor,4326,9.0,,48065,56747
+Murray,murray,Greens,1262,2.6,,48065,56747
+Murray,murray,Shooters and Fishers Party,18305,38.1,20825,48065,56747
+Murray,murray,Pauline Hanson's One Nation,3949,8.2,,48065,56747
+Murray,murray,Christian Democratic Party,715,1.5,,48065,56747
+Murray,murray,Keep Sydney Open,208,0.4,,48065,56747
+Murray,murray,Sustainable Australia,517,1.1,,48065,56747
+Murray,murray,Independent,1609,3.3,,48065,56747
+Myall Lakes,myall-lakes,National Party,24867,48.5,26527,51223,58556
+Myall Lakes,myall-lakes,Country Labor,14950,29.2,18219,51223,58556
+Myall Lakes,myall-lakes,Greens,2855,5.6,,51223,58556
+Myall Lakes,myall-lakes,Shooters and Fishers Party,3518,6.9,,51223,58556
+Myall Lakes,myall-lakes,Animal Justice Party,0,0.0,,51223,58556
+Myall Lakes,myall-lakes,Christian Democratic Party,0,0.0,,51223,58556
+Myall Lakes,myall-lakes,Sustainable Australia,864,1.7,,51223,58556
+Myall Lakes,myall-lakes,Liberal Democratic Party,0,0.0,,51223,58556
+Myall Lakes,myall-lakes,Independent,4169,8.1,,51223,58556
+Newcastle,newcastle,Liberal Party,12659,26.4,13631,47881,56959
+Newcastle,newcastle,Labor Party,21935,45.8,28326,47881,56959
+Newcastle,newcastle,Greens,7982,16.7,,47881,56959
+Newcastle,newcastle,Animal Justice Party,1409,2.9,,47881,56959
+Newcastle,newcastle,Keep Sydney Open,804,1.7,,47881,56959
+Newcastle,newcastle,Sustainable Australia,1149,2.4,,47881,56959
+Newcastle,newcastle,Socialist Alliance,837,1.7,,47881,56959
+Newcastle,newcastle,Small Business Party,1106,2.3,,47881,56959
+Newtown,newtown,Liberal Party,7095,14.5,,48799,58549
+Newtown,newtown,Labor Party,13954,28.6,15911,48799,58549
+Newtown,newtown,Greens,21565,44.2,25265,48799,58549
+Newtown,newtown,Animal Justice Party,1197,2.5,,48799,58549
+Newtown,newtown,Keep Sydney Open,3553,7.3,,48799,58549
+Newtown,newtown,Sustainable Australia,858,1.8,,48799,58549
+Newtown,newtown,Small Business Party,577,1.2,,48799,58549
+North Shore,north-shore,Liberal Party,22261,46.6,23917,47774,55380
+North Shore,north-shore,Labor Party,5900,12.3,,47774,55380
+North Shore,north-shore,Greens,5393,11.3,,47774,55380
+North Shore,north-shore,Animal Justice Party,827,1.7,,47774,55380
+North Shore,north-shore,Keep Sydney Open,1993,4.2,,47774,55380
+North Shore,north-shore,Sustainable Australia,661,1.4,,47774,55380
+North Shore,north-shore,Australian Conservatives,613,1.3,,47774,55380
+North Shore,north-shore,Liberal Democratic Party,785,1.6,,47774,55380
+North Shore,north-shore,Carolyn Corrigan (IND),9341,19.6,15209,47774,55380
+Northern Tablelands,northern-tablelands,National Party,37420,73.5,39429,50925,57278
+Northern Tablelands,northern-tablelands,Country Labor,5602,11.0,7814,50925,57278
+Northern Tablelands,northern-tablelands,Greens,2827,5.6,,50925,57278
+Northern Tablelands,northern-tablelands,Shooters and Fishers Party,4880,9.6,,50925,57278
+Northern Tablelands,northern-tablelands,Animal Justice Party,19,0.0,,50925,57278
+Northern Tablelands,northern-tablelands,Independent,177,0.3,281,50925,57278
+Oatley,oatley,Liberal Party,26134,50.8,27207,51410,57360
+Oatley,oatley,Labor Party,18385,35.8,20700,51410,57360
+Oatley,oatley,Greens,3322,6.5,,51410,57360
+Oatley,oatley,Shooters and Fishers Party,749,1.5,,51410,57360
+Oatley,oatley,Pauline Hanson's One Nation,2020,3.9,,51410,57360
+Oatley,oatley,Animal Justice Party,199,0.4,,51410,57360
+Oatley,oatley,Christian Democratic Party,409,0.8,,51410,57360
+Oatley,oatley,Keep Sydney Open,192,0.4,,51410,57360
+Orange,orange,National Party,12987,25.8,14821,50295,56897
+Orange,orange,Country Labor,5126,10.2,,50295,56897
+Orange,orange,Greens,2615,5.2,,50295,56897
+Orange,orange,Shooters and Fishers Party,24718,49.1,27746,50295,56897
+Orange,orange,Christian Democratic Party,1627,3.2,,50295,56897
+Orange,orange,Keep Sydney Open,416,0.8,,50295,56897
+Orange,orange,Sustainable Australia,0,0.0,,50295,56897
+Orange,orange,Australian Conservatives,873,1.7,,50295,56897
+Orange,orange,Liberal Democratic Party,1037,2.1,,50295,56897
+Orange,orange,Independent,896,1.8,,50295,56897
+Oxley,oxley,National Party,26524,52.4,28576,50584,59290
+Oxley,oxley,Country Labor,10256,20.3,15120,50584,59290
+Oxley,oxley,Greens,6304,12.5,,50584,59290
+Oxley,oxley,Shooters and Fishers Party,5644,11.2,,50584,59290
+Oxley,oxley,Sustainable Australia,1856,3.7,,50584,59290
+Parramatta,parramatta,Liberal Party,21623,50.1,22543,43192,52524
+Parramatta,parramatta,Labor Party,14678,34.0,17365,43192,52524
+Parramatta,parramatta,Greens,3427,7.9,,43192,52524
+Parramatta,parramatta,Keep Sydney Open,1025,2.4,,43192,52524
+Parramatta,parramatta,Sustainable Australia,490,1.1,,43192,52524
+Parramatta,parramatta,Socialist Alliance,245,0.6,,43192,52524
+Parramatta,parramatta,Independent,1582,3.7,,43192,52524
+Parramatta,parramatta,Others,122,0.3,,43192,52524
+Penrith,penrith,Liberal Party,19399,39.7,21011,48853,57334
+Penrith,penrith,Labor Party,18004,36.9,20531,48853,57334
+Penrith,penrith,Greens,2295,4.7,,48853,57334
+Penrith,penrith,Shooters and Fishers Party,1195,2.4,,48853,57334
+Penrith,penrith,Pauline Hanson's One Nation,3298,6.8,,48853,57334
+Penrith,penrith,Animal Justice Party,791,1.6,,48853,57334
+Penrith,penrith,Christian Democratic Party,1091,2.2,,48853,57334
+Penrith,penrith,Sustainable Australia,840,1.7,,48853,57334
+Penrith,penrith,Independent,1940,4.0,,48853,57334
+Pittwater,pittwater,Liberal Party,28170,57.4,29696,49119,56325
+Pittwater,pittwater,Labor Party,6168,12.6,,49119,56325
+Pittwater,pittwater,Greens,7518,15.3,12225,49119,56325
+Pittwater,pittwater,Animal Justice Party,1417,2.9,,49119,56325
+Pittwater,pittwater,Keep Sydney Open,1644,3.3,,49119,56325
+Pittwater,pittwater,Sustainable Australia,1832,3.7,,49119,56325
+Pittwater,pittwater,Australian Conservatives,1283,2.6,,49119,56325
+Pittwater,pittwater,Independent,1087,2.2,,49119,56325
+Port Macquarie,port-macquarie,National Party,31624,63.5,32715,49782,57662
+Port Macquarie,port-macquarie,Country Labor,11618,23.3,13948,49782,57662
+Port Macquarie,port-macquarie,Greens,3941,7.9,,49782,57662
+Port Macquarie,port-macquarie,Sustainable Australia,2599,5.2,,49782,57662
+Port Stephens,port-stephens,Liberal Party,19816,39.9,20446,49638,56889
+Port Stephens,port-stephens,Country Labor,23893,48.1,25763,49638,56889
+Port Stephens,port-stephens,Greens,1885,3.8,,49638,56889
+Port Stephens,port-stephens,Animal Justice Party,1303,2.6,,49638,56889
+Port Stephens,port-stephens,Sustainable Australia,984,2.0,,49638,56889
+Port Stephens,port-stephens,Independent,1757,3.5,,49638,56889
+Prospect,prospect,Liberal Party,17473,36.3,18414,48165,57483
+Prospect,prospect,Labor Party,24262,50.4,26019,48165,57483
+Prospect,prospect,Greens,2301,4.8,,48165,57483
+Prospect,prospect,Animal Justice Party,1203,2.5,,48165,57483
+Prospect,prospect,Independent,2455,5.1,,48165,57483
+Prospect,prospect,Others,471,1.0,,48165,57483
+Riverstone,riverstone,Liberal Party,23109,54.0,23376,42770,51810
+Riverstone,riverstone,Labor Party,17102,40.0,18224,42770,51810
+Riverstone,riverstone,Greens,2559,6.0,,42770,51810
+Rockdale,rockdale,Liberal Party,15446,33.2,16347,46461,55047
+Rockdale,rockdale,Labor Party,21393,46.0,24472,46461,55047
+Rockdale,rockdale,Greens,3743,8.1,,46461,55047
+Rockdale,rockdale,Animal Justice Party,1756,3.8,,46461,55047
+Rockdale,rockdale,Keep Sydney Open,2797,6.0,,46461,55047
+Rockdale,rockdale,Independent,1326,2.9,,46461,55047
+Ryde,ryde,Liberal Party,25099,49.7,27136,50543,58639
+Ryde,ryde,Labor Party,15374,30.4,18908,50543,58639
+Ryde,ryde,Greens,4415,8.7,,50543,58639
+Ryde,ryde,Christian Democratic Party,2015,4.0,,50543,58639
+Ryde,ryde,Keep Sydney Open,1417,2.8,,50543,58639
+Ryde,ryde,Sustainable Australia,813,1.6,,50543,58639
+Ryde,ryde,Australian Conservatives,833,1.6,,50543,58639
+Ryde,ryde,Liberal Democratic Party,402,0.8,,50543,58639
+Ryde,ryde,Independent,175,0.3,,50543,58639
+Shellharbour,shellharbour,Liberal Party,13794,27.2,14790,50787,57971
+Shellharbour,shellharbour,Labor Party,29285,57.7,31945,50787,57971
+Shellharbour,shellharbour,Greens,4778,9.4,,50787,57971
+Shellharbour,shellharbour,Sustainable Australia,2930,5.8,,50787,57971
+South Coast,south-coast,Liberal Party,27143,55.5,27902,48880,57524
+South Coast,south-coast,Country Labor,15256,31.2,18178,48880,57524
+South Coast,south-coast,Greens,6481,13.3,,48880,57524
+Strathfield,strathfield,Liberal Party,18547,38.5,19926,48135,56590
+Strathfield,strathfield,Labor Party,21541,44.8,24603,48135,56590
+Strathfield,strathfield,Greens,4211,8.7,,48135,56590
+Strathfield,strathfield,Animal Justice Party,965,2.0,,48135,56590
+Strathfield,strathfield,Christian Democratic Party,369,0.8,,48135,56590
+Strathfield,strathfield,Keep Sydney Open,1341,2.8,,48135,56590
+Strathfield,strathfield,Australian Conservatives,1161,2.4,,48135,56590
+Summer Hill,summer-hill,Liberal Party,11646,24.0,12524,48503,56994
+Summer Hill,summer-hill,Labor Party,22483,46.4,31572,48503,56994
+Summer Hill,summer-hill,Greens,9918,20.4,,48503,56994
+Summer Hill,summer-hill,Animal Justice Party,1136,2.3,,48503,56994
+Summer Hill,summer-hill,Christian Democratic Party,104,0.2,,48503,56994
+Summer Hill,summer-hill,Keep Sydney Open,2568,5.3,,48503,56994
+Summer Hill,summer-hill,Sustainable Australia,648,1.3,,48503,56994
+Swansea,swansea,Liberal Party,17007,32.9,18373,51757,59380
+Swansea,swansea,Labor Party,25680,49.6,28278,51757,59380
+Swansea,swansea,Greens,3713,7.2,,51757,59380
+Swansea,swansea,Animal Justice Party,2801,5.4,,51757,59380
+Swansea,swansea,Australian Conservatives,2556,4.9,,51757,59380
+Sydney,sydney,Liberal Party,13378,28.5,14751,46899,60229
+Sydney,sydney,Labor Party,7612,16.2,,46899,60229
+Sydney,sydney,Greens,6084,13.0,,46899,60229
+Sydney,sydney,Animal Justice Party,122,0.3,,46899,60229
+Sydney,sydney,Keep Sydney Open,608,1.3,,46899,60229
+Sydney,sydney,Sustainable Australia,791,1.7,,46899,60229
+Sydney,sydney,Small Business Party,1091,2.3,,46899,60229
+Sydney,sydney,Alex Greenwich (IND),17213,36.7,23826,46899,60229
+Tamworth,tamworth,National Party,27750,53.5,30682,51869,58492
+Tamworth,tamworth,Country Labor,4765,9.2,,51869,58492
+Tamworth,tamworth,Greens,1445,2.8,,51869,58492
+Tamworth,tamworth,Shooters and Fishers Party,8695,16.8,,51869,58492
+Tamworth,tamworth,Animal Justice Party,811,1.6,,51869,58492
+Tamworth,tamworth,Christian Democratic Party,75,0.1,,51869,58492
+Tamworth,tamworth,Sustainable Australia,72,0.1,,51869,58492
+Tamworth,tamworth,Liberal Democratic Party,138,0.3,,51869,58492
+Tamworth,tamworth,Mark Rodda (IND),8118,15.7,12678,51869,58492
+Terrigal,terrigal,Liberal Party,26580,52.9,27802,50284,57511
+Terrigal,terrigal,Labor Party,13134,26.1,16794,50284,57511
+Terrigal,terrigal,Greens,5073,10.1,,50284,57511
+Terrigal,terrigal,Animal Justice Party,1542,3.1,,50284,57511
+Terrigal,terrigal,Sustainable Australia,995,2.0,,50284,57511
+Terrigal,terrigal,Australian Conservatives,1202,2.4,,50284,57511
+Terrigal,terrigal,Independent,1758,3.5,,50284,57511
+The Entrance,the-entrance,Liberal Party,18936,37.7,20019,50239,58368
+The Entrance,the-entrance,Labor Party,21751,43.3,24776,50239,58368
+The Entrance,the-entrance,Greens,3922,7.8,,50239,58368
+The Entrance,the-entrance,Animal Justice Party,2034,4.0,,50239,58368
+The Entrance,the-entrance,Keep Sydney Open,1263,2.5,,50239,58368
+The Entrance,the-entrance,Sustainable Australia,1218,2.4,,50239,58368
+The Entrance,the-entrance,Australian Conservatives,1115,2.2,,50239,58368
+Tweed,tweed,National Party,22185,47.5,23243,46661,57412
+Tweed,tweed,Country Labor,14449,31.0,19040,46661,57412
+Tweed,tweed,Greens,6461,13.8,,46661,57412
+Tweed,tweed,Animal Justice Party,1790,3.8,,46661,57412
+Tweed,tweed,Sustainable Australia,1776,3.8,,46661,57412
+Upper Hunter,upper-hunter,Liberal Party,2138,4.0,2322,52826,59694
+Upper Hunter,upper-hunter,National Party,15570,29.5,18251,52826,59694
+Upper Hunter,upper-hunter,Country Labor,16302,30.9,20173,52826,59694
+Upper Hunter,upper-hunter,Greens,2908,5.5,,52826,59694
+Upper Hunter,upper-hunter,Shooters and Fishers Party,10084,19.1,,52826,59694
+Upper Hunter,upper-hunter,Liberal Democratic Party,1996,3.8,,52826,59694
+Upper Hunter,upper-hunter,Others,3828,7.2,,52826,59694
+Vaucluse,vaucluse,Liberal Party,27453,56.9,29484,48235,58603
+Vaucluse,vaucluse,Labor Party,6111,12.7,,48235,58603
+Vaucluse,vaucluse,Greens,6651,13.8,12995,48235,58603
+Vaucluse,vaucluse,Animal Justice Party,664,1.4,,48235,58603
+Vaucluse,vaucluse,Keep Sydney Open,3683,7.6,,48235,58603
+Vaucluse,vaucluse,Sustainable Australia,658,1.4,,48235,58603
+Vaucluse,vaucluse,Small Business Party,24,0.0,,48235,58603
+Vaucluse,vaucluse,Independent,2991,6.2,,48235,58603
+Wagga Wagga,wagga-wagga,National Party,12635,26.0,14169,48578,55533
+Wagga Wagga,wagga-wagga,Country Labor,7141,14.7,,48578,55533
+Wagga Wagga,wagga-wagga,Greens,1346,2.8,,48578,55533
+Wagga Wagga,wagga-wagga,Shooters and Fishers Party,4242,8.7,,48578,55533
+Wagga Wagga,wagga-wagga,Australian Conservatives,843,1.7,,48578,55533
+Wagga Wagga,wagga-wagga,Joe McGirr (IND),22371,46.1,26869,48578,55533
+Wahroonga,wahroonga,Liberal Party,29592,58.1,31422,50913,58521
+Wahroonga,wahroonga,Labor Party,9781,19.2,14140,50913,58521
+Wahroonga,wahroonga,Greens,6543,12.9,,50913,58521
+Wahroonga,wahroonga,Pauline Hanson's One Nation,408,0.8,,50913,58521
+Wahroonga,wahroonga,Keep Sydney Open,1500,2.9,,50913,58521
+Wahroonga,wahroonga,Sustainable Australia,1530,3.0,,50913,58521
+Wahroonga,wahroonga,Australian Conservatives,311,0.6,,50913,58521
+Wahroonga,wahroonga,Liberal Democratic Party,812,1.6,,50913,58521
+Wahroonga,wahroonga,Independent,436,0.9,,50913,58521
+Wakehurst,wakehurst,Liberal Party,29780,59.9,31274,49689,57744
+Wakehurst,wakehurst,Labor Party,8401,16.9,11057,49689,57744
+Wakehurst,wakehurst,Greens,5067,10.2,1162,49689,57744
+Wakehurst,wakehurst,Animal Justice Party,1596,3.2,,49689,57744
+Wakehurst,wakehurst,Keep Sydney Open,1944,3.9,,49689,57744
+Wakehurst,wakehurst,Sustainable Australia,1419,2.9,,49689,57744
+Wakehurst,wakehurst,Independent,1482,3.0,,49689,57744
+Wallsend,wallsend,Liberal Party,9946,20.0,11045,49757,57970
+Wallsend,wallsend,Labor Party,31137,62.6,34651,49757,57970
+Wallsend,wallsend,Greens,4577,9.2,,49757,57970
+Wallsend,wallsend,Animal Justice Party,2144,4.3,,49757,57970
+Wallsend,wallsend,Australian Conservatives,1884,3.8,,49757,57970
+Wallsend,wallsend,Others,69,0.1,,49757,57970
+Willoughby,willoughby,Liberal Party,29897,56.9,31930,52499,59983
+Willoughby,willoughby,Labor Party,7740,14.7,12839,52499,59983
+Willoughby,willoughby,Greens,5974,11.4,426,52499,59983
+Willoughby,willoughby,Animal Justice Party,1040,2.0,,52499,59983
+Willoughby,willoughby,Keep Sydney Open,1600,3.0,,52499,59983
+Willoughby,willoughby,Sustainable Australia,907,1.7,,52499,59983
+Willoughby,willoughby,Flux,384,0.7,,52499,59983
+Willoughby,willoughby,Independent,4957,9.4,,52499,59983
+Winston Hills,winston-hills,Liberal Party,26639,49.4,27847,53949,61349
+Winston Hills,winston-hills,Labor Party,19708,36.5,22108,53949,61349
+Winston Hills,winston-hills,Greens,3705,6.9,,53949,61349
+Winston Hills,winston-hills,Pauline Hanson's One Nation,600,1.1,,53949,61349
+Winston Hills,winston-hills,Christian Democratic Party,485,0.9,,53949,61349
+Winston Hills,winston-hills,Sustainable Australia,709,1.3,,53949,61349
+Winston Hills,winston-hills,Australian Conservatives,633,1.2,,53949,61349
+Winston Hills,winston-hills,Independent,1470,2.7,,53949,61349
+Wollondilly,wollondilly,Liberal Party,18849,38.5,20513,48970,56014
+Wollondilly,wollondilly,Country Labor,7371,15.1,,48970,56014
+Wollondilly,wollondilly,Greens,2759,5.6,,48970,56014
+Wollondilly,wollondilly,Shooters and Fishers Party,3083,6.3,,48970,56014
+Wollondilly,wollondilly,Pauline Hanson's One Nation,5432,11.1,,48970,56014
+Wollondilly,wollondilly,Animal Justice Party,1274,2.6,,48970,56014
+Wollondilly,wollondilly,Liberal Democratic Party,501,1.0,,48970,56014
+Wollondilly,wollondilly,Independent,9701,19.8,16099,48970,56014
+Wollongong,wollongong,Liberal Party,10115,21.1,11163,47853,56655
+Wollongong,wollongong,Labor Party,24708,51.6,29983,47853,56655
+Wollongong,wollongong,Greens,6404,13.4,,47853,56655
+Wollongong,wollongong,Animal Justice Party,1201,2.5,,47853,56655
+Wollongong,wollongong,Keep Sydney Open,854,1.8,,47853,56655
+Wollongong,wollongong,Sustainable Australia,2183,4.6,,47853,56655
+Wollongong,wollongong,Independent,2388,5.0,,47853,56655
+Wyong,wyong,Liberal Party,14366,31.5,15401,45665,55258
+Wyong,wyong,Labor Party,24004,52.6,26100,45665,55258
+Wyong,wyong,Greens,4278,9.4,,45665,55258
+Wyong,wyong,Australian Conservatives,3017,6.6,,45665,55258
