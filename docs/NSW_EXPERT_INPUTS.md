@@ -4,7 +4,7 @@
 
 ## MRP: tested on Victoria 2026, ready for NSW
 
-YouGov's Victorian "Megapoll" MRP (published 26 November 2026, two days before polling day) gave a projected winner and a chance of winning for all 88 districts (`data/shared/expert/vic2026_yougov_mrp.csv`, transcribed from The Count's page). Scored against the result, alongside the engine's S3 eve run (`model/data/engine_v2/staged_run/2026_S3_district_win.csv`, re-run from the staged eve inputs and matching the committed S3 scores exactly):
+YouGov's Victorian "Megapoll" MRP (published 26 November 2026, two days before polling day) gave a projected winner and a chance of winning for all 88 districts (`data/shared/expert/vic2026_yougov_mrp.csv`, transcribed from The Count's page). Scored against the result, alongside the engine's S3 eve run (`data/shared/expert/vic2026_s3_district_win.csv`, re-run from the staged eve inputs and matching the committed S3 scores exactly):
 
 | | Winners right | Brier | Log loss |
 |---|---|---|---|

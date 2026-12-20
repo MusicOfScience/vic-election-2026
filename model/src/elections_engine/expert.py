@@ -25,7 +25,7 @@ MRP_WEIGHT = 0.7
 PARTY_FAMILY = {"Liberal": "LIB_NAT", "National": "LIB_NAT", "Coalition": "LIB_NAT", "Labor": "ALP",
                 "Greens": "GRN", "One Nation": "ONP", "Independent": "OTH_IND", "Other": "OTH_IND"}
 VIC_MRP = "data/shared/expert/vic2026_yougov_mrp.csv"
-VIC_S3 = "model/data/engine_v2/staged_run/2026_S3_district_win.csv"
+VIC_S3 = "data/shared/expert/vic2026_s3_district_win.csv"
 VIC_RESULTS = "model/data/validation/postelection-2026/vec_2026_assembly_results.csv"
 VIC_WINNER_FAMILY = {"Liberal": "LIB_NAT", "The Nationals": "LIB_NAT", "Australian Labor Party": "ALP",
                      "The Greens": "GRN", "One Nation Victoria": "ONP"}

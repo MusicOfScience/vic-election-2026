@@ -20,4 +20,4 @@ L = affinity_matrix(fit_spatial_flows(rules.flow_dir(M), rules.federal_before(20
 res = simulate(cyc, cfg, sims=2000, seed=20260826, flow_affinity=L)
 s = score(cyc, res); print({k: s[k] for k in ("winner_accuracy", "brier", "log_loss")})
 out = pd.DataFrame(res.win, columns=list(res.families)); out.insert(0, "district_id", res.district_ids)
-out.to_csv("model/data/engine_v2/staged_run/2026_S3_district_win.csv", index=False)
+out.to_csv("data/shared/expert/vic2026_s3_district_win.csv", index=False)
