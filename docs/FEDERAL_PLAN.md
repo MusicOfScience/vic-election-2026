@@ -181,7 +181,7 @@ Continuing senators are counted by the party they were elected for in 2025, not 
   Bookkeeping is in `elections_engine/jurisdictions/federal/runs.py`, on the NSW pattern.
 
 ### Workflow (`.github/workflows/federal-weekly-forecast.yml`)
-- Mondays 08:00 AEDT: refresh the current term's polls from Wikipedia (`parse_federal_polls.py --fetch --cycles 2028`; the 2022 and 2025 pages are
+- Mondays at about 08:20 AEDT, with a backup slot at 11:17 AEDT that does nothing if the day's run was already raised: refresh the current term's polls from Wikipedia (`parse_federal_polls.py --fetch --cycles 2028`; the 2022 and 2025 pages are
   left alone so the backtest inputs stay fixed), run with `--skip-if-unchanged`, run the federal tests, and open a pull request with the polls and the run.
 - After the writs are issued: run the workflow by hand with "freeze" ticked (10,000 simulations, tag `federal-final`).
 
