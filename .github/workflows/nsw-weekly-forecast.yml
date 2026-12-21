@@ -1,14 +1,21 @@
 name: NSW 2027 weekly forecast
 
-# Every Monday at 07:00 AEDT: re-run the NSW 2027 forecast on the inputs committed to main.
+# Every Monday at about 07:20 AEDT: re-run the NSW 2027 forecast on the inputs committed to main.
 # When the inputs (polls, data or model code) have changed since the latest dated run, the
 # new run goes up as a pull request for review; when nothing changed, nothing is written.
-# On 12 March 2027 at 20:00 AEDT the frozen final run is written instead, tagged
+# On 12 March 2027 at about 20:15 AEDT the frozen final run is written instead, tagged
 # nsw-2027-final, and raised as a pull request. The tag records the freeze time on GitHub.
+#
+# GitHub starts scheduled runs late when it is busy, worst on the hour (the first Monday runs
+# started about 3 hours late), and can drop them. So the slots are off the hour, and each has a
+# backup slot three hours later. The backup does nothing when its slot's run was already raised
+# (see .github/scripts/raise-run-pr.sh) or when the inputs are unchanged.
 on:
   schedule:
-    - cron: "0 20 * * 0"   # Sunday 20:00 UTC = Monday 07:00 AEDT
-    - cron: "0 9 12 3 *"   # 12 March 09:00 UTC = 20:00 AEDT (acts only in 2027)
+    - cron: "17 20 * * 0"   # Sunday 20:17 UTC = Monday 07:17 AEDT
+    - cron: "17 23 * * 0"   # backup: Sunday 23:17 UTC = Monday 10:17 AEDT
+    - cron: "13 9 12 3 *"   # 12 March 09:13 UTC = 20:13 AEDT (acts only in 2027)
+    - cron: "13 11 12 3 *"  # backup: 12 March 11:13 UTC = 22:13 AEDT (acts only in 2027)
   workflow_dispatch:
     inputs:
       freeze:
@@ -29,25 +36,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: python -m pip install -c model/constraints.txt -e './model[dev]'
       - name: Decide the mode and cutoff
         id: mode
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           cutoff="$(TZ=Australia/Melbourne date +%F)"
           mode=weekly
-          if [[ "${{ github.event_name }}" == "schedule" && "${{ github.event.schedule }}" == "0 9 12 3 *" ]]; then
-            if [[ "$cutoff" != "2027-03-12" ]]; then echo "Freeze schedule fired outside 2027; nothing to do."; mode=none; else mode=freeze; fi
+          schedule="${{ github.event.schedule }}"
+          if [[ "${{ github.event_name }}" == "schedule" && ( "$schedule" == "13 9 12 3 *" || "$schedule" == "13 11 12 3 *" ) ]]; then
+            # The cutoff is pinned, so a run that GitHub starts after midnight still freezes 12 March.
+            if [[ "$(date -u +%Y)" != "2027" ]]; then echo "Freeze schedule fired outside 2027; nothing to do."; mode=none; else mode=freeze; cutoff=2027-03-12; fi
           fi
           if [[ "${{ inputs.freeze }}" == "true" ]]; then mode=freeze; fi
-          echo "cutoff=$cutoff" >> "$GITHUB_OUTPUT"
-          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          if [[ "$mode" == "freeze" ]]; then
+            branch="nsw-2027-final-run"; title="NSW 2027 frozen final run ($cutoff)"; tag="nsw-2027-final"
+          else
+            branch="nsw-weekly/$cutoff"; title="NSW 2027 weekly run ($cutoff)"; tag=""
+          fi
+          raised=false
+          if [[ "$mode" != "none" ]] && git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            echo "$branch was already pushed by an earlier run; only its pull request is checked."
+            raised=true
+          fi
+          { echo "cutoff=$cutoff"; echo "mode=$mode"; echo "branch=$branch"; echo "title=$title"; echo "tag=$tag"; echo "raised=$raised"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.mode != 'none' && steps.mode.outputs.raised != 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.mode.outputs.mode != 'none' && steps.mode.outputs.raised != 'true'
+        run: python -m pip install -c model/constraints.txt -e './model[dev]'
       - name: Run the forecast
-        if: steps.mode.outputs.mode != 'none'
+        if: steps.mode.outputs.mode != 'none' && steps.mode.outputs.raised != 'true'
         shell: bash
         run: |
           if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
@@ -56,6 +78,7 @@ jobs:
             python model/scripts/nsw_forecast.py --cutoff "${{ steps.mode.outputs.cutoff }}" --skip-if-unchanged --summary run-summary.md
           fi
       - name: Check for a new run
+        if: steps.mode.outputs.mode != 'none' && steps.mode.outputs.raised != 'true'
         id: changed
         shell: bash
         run: |
@@ -65,25 +88,10 @@ jobs:
         if: steps.changed.outputs.changed == 'true'
         run: python -m pytest model/tests/test_nsw_*.py -q
       - name: Open the pull request
-        if: steps.changed.outputs.changed == 'true'
+        if: steps.changed.outputs.changed == 'true' || steps.mode.outputs.raised == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          cutoff="${{ steps.mode.outputs.cutoff }}"
-          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
-            branch="nsw-2027-final-run"; title="NSW 2027 frozen final run ($cutoff)"
-          else
-            branch="nsw-weekly/$cutoff"; title="NSW 2027 weekly run ($cutoff)"
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git add -A data/nsw/forecast app/nsw/2027
-          git commit -m "$title"
-          git push origin "$branch"
-          if [[ "${{ steps.mode.outputs.mode }}" == "freeze" ]]; then
-            git tag -a nsw-2027-final -m "NSW 2027 frozen final run, cutoff $cutoff"
-            git push origin nsw-2027-final
-          fi
-          gh pr create --base main --head "$branch" --title "$title" --body-file run-summary.md
+        run: >-
+          .github/scripts/raise-run-pr.sh
+          "${{ steps.mode.outputs.branch }}" "${{ steps.mode.outputs.title }}" "${{ steps.mode.outputs.tag }}"
+          run-summary.md data/nsw/forecast app/nsw/2027
