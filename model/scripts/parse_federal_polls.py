@@ -19,6 +19,11 @@ Rows a table repeats (one per two-party-preferred variant) are kept once.
 Also written: state voting intention (``federal_<cycle>_state_polls.csv``, the state tables on
 the same pages) and seat polls and MRP seat estimates (``federal_<cycle>_seat_polls.csv``, from
 the electorate polling pages), with the same family columns.
+
+After parsing, ``federal_<cycle>_polls_fixes.csv`` and ``federal_<cycle>_polls_added.csv`` (corrections and
+additions checked at the pollsters' own releases) are applied; see ``apply_amendments``.
+
+    python3 model/scripts/parse_federal_polls.py --amend-only --cycles 2028   # apply them to the existing files
 """
 from __future__ import annotations
 
@@ -152,6 +157,46 @@ def parse_page(html: str, cycle: int, source: str) -> pd.DataFrame:
     return out.sort_values(["fieldwork_end", "pollster"], ascending=[False, True]).reset_index(drop=True)
 
 
+def apply_amendments(df: pd.DataFrame, cycle: int, polls_dir: Path) -> pd.DataFrame:
+    """Corrections and additions checked against the pollsters' own releases, kept beside the parsed files so the
+    weekly re-parse of Wikipedia does not undo them.
+
+    ``federal_<cycle>_polls_fixes.csv``: one field of one parsed poll (matched on pollster, fieldwork end and
+    sample size). The fix applies only while the parsed field still holds ``parsed_value``; once Wikipedia is
+    corrected it does nothing, and if Wikipedia changes to a third value the row is left alone with a warning.
+
+    ``federal_<cycle>_polls_added.csv``: polls missing from Wikipedia, in the poll-file columns plus ``note``.
+    A row is skipped once Wikipedia carries the same poll (same first word of the pollster, fieldwork end and
+    sample size), so it is never counted twice."""
+    df = df.copy()
+    fixes_path = Path(polls_dir) / f"federal_{cycle}_polls_fixes.csv"
+    if fixes_path.exists():
+        for fx in pd.read_csv(fixes_path, dtype=str).itertuples():
+            hit = (df.pollster == fx.pollster) & (df.fieldwork_end.astype(str) == fx.fieldwork_end) & \
+                  ((df.sample_size - float(fx.sample_size)).abs() < 0.5)
+            if hit.sum() != 1:
+                print(f"fix not applied ({hit.sum()} matches): {fx.pollster} {fx.fieldwork_end} {fx.field}")
+                continue
+            current = str(df.loc[hit, fx.field].iloc[0])
+            if current == fx.parsed_value:
+                df.loc[hit, fx.field] = fx.value
+            elif current != fx.value:
+                print(f"fix not applied (parsed {current!r}, expected {fx.parsed_value!r}): {fx.pollster} {fx.fieldwork_end} {fx.field}")
+    added_path = Path(polls_dir) / f"federal_{cycle}_polls_added.csv"
+    if added_path.exists():
+        add = pd.read_csv(added_path).drop(columns=["note"], errors="ignore")
+        first = df.pollster.astype(str).str.split().str[0]
+        keep = []
+        for _, r in add.iterrows():
+            dup = (first == str(r.pollster).split()[0]) & (df.fieldwork_end.astype(str) == str(r.fieldwork_end)) & \
+                  ((df.sample_size - float(r.sample_size)).abs() < 0.5)
+            if not dup.any():
+                keep.append(r)
+        if keep:
+            df = pd.concat([df, pd.DataFrame(keep)[df.columns]], ignore_index=True)
+    return df.sort_values(["fieldwork_end", "pollster"], ascending=[False, True]).reset_index(drop=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", type=Path, default=Path("/tmp/federal-polls-wiki"))
@@ -159,7 +204,16 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=REPO / "data/federal/polls")
     ap.add_argument("--cycles", type=int, nargs="+", default=list(PAGES),
                     help="cycles to refresh (the weekly run refreshes only the current term: --cycles 2028)")
+    ap.add_argument("--amend-only", action="store_true",
+                    help="apply federal_<cycle>_polls_fixes.csv and _polls_added.csv to the existing poll files, without parsing")
     args = ap.parse_args()
+    if args.amend_only:
+        for cycle in args.cycles:
+            path = args.out / f"federal_{cycle}_polls.csv"
+            df = apply_amendments(pd.read_csv(path), cycle, args.out)
+            df.to_csv(path, index=False)
+            print(cycle, len(df), "polls after amendments")
+        return
     args.cache.mkdir(parents=True, exist_ok=True)
     args.out.mkdir(parents=True, exist_ok=True)
     for cycle in args.cycles:
@@ -168,7 +222,8 @@ def main() -> None:
         if args.fetch or not path.exists():
             req = urllib.request.Request(f"https://en.wikipedia.org/wiki/{page}", headers={"User-Agent": "election-model/1.0"})
             path.write_bytes(urllib.request.urlopen(req, timeout=120).read())
-        df = parse_page(path.read_text(), cycle, f"https://en.wikipedia.org/wiki/{page}")
+        df = apply_amendments(parse_page(path.read_text(), cycle, f"https://en.wikipedia.org/wiki/{page}"),
+                              cycle, args.out)
         df.to_csv(args.out / f"federal_{cycle}_polls.csv", index=False)
         print(cycle, len(df), "polls,", df.fieldwork_end.min(), "to", df.fieldwork_end.max())
     main_sub(args.cache, args.out, args.fetch, args.cycles)
