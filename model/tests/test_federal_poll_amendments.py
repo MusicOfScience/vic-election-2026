@@ -55,6 +55,8 @@ def test_amendments_stand_down_once_wikipedia_is_corrected(tmp_path):
 def test_mrp_seat_file():
     s = pd.read_csv(POLLS / "federal_2028_mrp_seats.csv")
     assert set(s.party) <= {"alp", "lnp", "grn", "onp", "oth"}
-    assert ((s.seats_low <= s.seats) & (s.seats <= s.seats_high)).all()
+    assert s.seats.notna().any() and (s.seats.notna() | s.seats_low.notna()).all()
+    assert not ((s.seats < s.seats_low) | (s.seats > s.seats_high) | (s.seats_low > s.seats_high)).any()
     assert (s.groupby(["pollster", "fieldwork_end"]).seats.sum() <= 150).all()
+    assert set(s.groupby("pollster").fieldwork_end.nunique()) == {2}  # December and one earlier release each
     assert not s.duplicated(["pollster", "fieldwork_end", "party"]).any()

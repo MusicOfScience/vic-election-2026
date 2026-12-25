@@ -25,7 +25,7 @@ Written from the AEC flow downloads above by `elections_engine.jurisdictions.fed
 - `federal_2028_polls_fixes.csv`: one field of one parsed poll. It applies only while Wikipedia still prints `parsed_value`, so it stops on its own once Wikipedia is corrected. Current: Roy Morgan 30 Nov to 13 Dec 2026 (Wikipedia prints 1 Nov).
 - `federal_2028_polls_added.csv`: polls missing from Wikipedia, skipped once Wikipedia carries the same poll. Current: the RedBridge/Accent December MRP (16 Nov to 3 Dec 2026, n=4,461).
 
-`federal_2028_mrp_seats.csv` holds the national seat projections the MRPs publish (one row per pollster, release and party, with the published range). The model doesn't read it; it's there to set beside the forecast's own seat counts.
+`federal_2028_mrp_seats.csv` holds the national seat projections the MRPs publish (one row per pollster, release and party, with the published range): DemosAU's Q3 and Q4 MRPs and RedBridge/Accent's May and December MRPs. `seats` is blank where a release prints only a range, and the range is blank where it prints only the central figure; each row's note says which. The model doesn't read it; it's there to set beside the forecast's own seat counts.
 
 ## Not yet loaded
 
