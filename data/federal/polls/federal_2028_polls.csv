@@ -1,10 +1,11 @@
 fieldwork_start,fieldwork_end,pollster,sample_size,mode,alp,lnp,grn,onp,oth,und,tpp_alp,tpp_lnp,printed_total,source_page
 2026-12-08,2026-12-15,YouGov,1500.0,Online,23.0,24.0,16.0,27.0,10.0,,49.0,51.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-12-09,2026-12-14,Essential,1010.0,Online,27.0,26.0,12.0,27.0,9.0,,42.0,53.0,101.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
-2026-11-01,2026-12-13,Roy Morgan,2714.0,Online,22.5,27.5,16.0,23.0,11.0,,46.0,54.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-30,2026-12-13,Roy Morgan,2714.0,Online,22.5,27.5,16.0,23.0,11.0,,46.0,54.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-12-07,2026-12-10,Newspoll,1232.0,Online,25.0,26.0,15.0,26.0,8.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-12-01,2026-12-05,Resolve,2250.0,Telephone & online,25.0,26.0,12.0,26.0,11.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-11-23,2026-12-03,RedBridge,3007.0,Online,25.0,25.0,14.0,28.0,8.0,,44.0,56.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
+2026-11-16,2026-12-03,RedBridge,4461.0,Online,25.0,26.0,13.0,27.0,9.0,,,,100.0,https://redbridgeintel.substack.com/p/the-death-of-australias-two-party
 2026-10-13,2026-12-02,DemosAU (MRP),7874.0,Online,25.0,24.0,13.0,26.0,12.0,,,,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-11-24,2026-12-01,YouGov,1500.0,Online,24.0,23.0,14.0,27.0,12.0,,50.0,50.0,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
 2026-11-16,2026-11-29,Roy Morgan,2636.0,Online,23.5,26.5,15.5,21.5,13.0,,47.5,52.5,100.0,https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Australian_federal_election
