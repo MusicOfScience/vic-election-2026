@@ -33,5 +33,40 @@
    "GRN": 0.0,
    "OTH_IND": 0.0
   }
+ },
+ {
+  "cutoff": "2026-12-28",
+  "polls_used": 189,
+  "latest_poll": "2026-12-15",
+  "inputs_sha256": "ee636ac854560aa8bc4dcc5ab069222cd354909ca3105c12aa75362c7b3bb381",
+  "vote": {
+   "ALP": 24.7,
+   "LIB_NAT": 25.3,
+   "ONP": 25.7,
+   "GRN": 13.9,
+   "OTH_IND": 10.4
+  },
+  "seats": {
+   "ALP": 50.9,
+   "LIB_NAT": 25.0,
+   "ONP": 54.4,
+   "GRN": 7.1,
+   "OTH_IND": 12.5
+  },
+  "senate_chamber": {
+   "ALP": 26.6,
+   "LIB_NAT": 21.3,
+   "ONP": 13.7,
+   "GRN": 12.0,
+   "OTH_IND": 2.4
+  },
+  "no_majority": 0.912,
+  "most_seats": {
+   "ALP": 0.409,
+   "LIB_NAT": 0.047,
+   "ONP": 0.518,
+   "GRN": 0.0,
+   "OTH_IND": 0.0
+  }
  }
 ]
